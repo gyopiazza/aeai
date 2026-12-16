@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+runs
+data/cache
+**/__pycache__
+*.zip
+.ipynb_checkpoints
+.DS_Store
+*.egg-info

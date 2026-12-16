@@ -1,0 +1,21 @@
+services:
+  prepare:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./configs:/app/configs
+    command: ["python", "-m", "aeai.data.prepare"]
+  train:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./configs:/app/configs
+      - ./runs:/app/runs
+      - hf-cache:/root/.cache/huggingface
+    command: ["python", "-m", "aeai.train", "--config", "configs/train.toml"]
+volumes:
+  hf-cache:
