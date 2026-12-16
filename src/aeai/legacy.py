@@ -172,21 +172,17 @@ def episode_from_record(record: dict, episode_id: str) -> dict | None:
 def load_legacy(directory: Path) -> tuple[list[dict], int]:
     episodes = []
     skipped = 0
-    files = [
-        ("legacy-search", directory / "daw_mcp_train.jsonl"),
-        ("legacy-inspect", directory / "daw_mcp_train_no_search_param.jsonl"),
-    ]
-    for tag, path in files:
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8") as handle:
-            for index, line in enumerate(handle):
-                line = line.strip()
-                if not line:
-                    continue
-                episode = episode_from_record(json.loads(line), f"{tag}-{index:04d}")
-                if episode is None:
-                    skipped += 1
-                else:
-                    episodes.append(episode)
+    path = directory / "daw_mcp_train.jsonl"
+    if not path.exists():
+        return episodes, skipped
+    with path.open(encoding="utf-8") as handle:
+        for index, line in enumerate(handle):
+            line = line.strip()
+            if not line:
+                continue
+            episode = episode_from_record(json.loads(line), f"legacy-search-{index:04d}")
+            if episode is None:
+                skipped += 1
+            else:
+                episodes.append(episode)
     return episodes, skipped

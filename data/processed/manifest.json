@@ -1,31 +1,31 @@
 {
   "seed": 17,
   "notes": [
-    "legacy 288 skipped 0",
+    "legacy 251 skipped 0",
     "groove episodes 480"
   ],
   "counts": {
-    "train": 10422,
-    "val": 561,
-    "holdout": 808
+    "train": 10242,
+    "val": 555,
+    "holdout": 800
   },
   "sources": {
     "train": {
-      "legacy": 1356,
+      "legacy": 1176,
       "synth_plugin": 3558,
       "synth_music": 2562,
       "synth_mix": 1746,
       "groove": 1200
     },
     "val": {
-      "legacy": 39,
+      "legacy": 33,
       "synth_plugin": 195,
       "synth_music": 153,
       "synth_mix": 54,
       "groove": 120
     },
     "holdout": {
-      "legacy": 114,
+      "legacy": 106,
       "synth_plugin": 274,
       "synth_music": 190,
       "synth_mix": 150,
