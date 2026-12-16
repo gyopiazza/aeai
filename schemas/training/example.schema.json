@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/gyopiazza/aeai/schemas/training/example.schema.json",
+  "title": "Training row",
+  "description": "One supervised turn. The trainer reads tools, history, and output. binding and target are for checks and are not shown to the model.",
+  "type": "object",
+  "required": ["id", "episode_id", "source", "split", "tools", "history", "output"],
+  "properties": {
+    "id": {"type": "string"},
+    "episode_id": {"type": "string"},
+    "source": {"type": "string"},
+    "split": {"enum": ["train", "val", "holdout"]},
+    "tools": {
+      "type": "array",
+      "description": "OpenAI-style function declarations for this session only.",
+      "items": {"type": "object"}
+    },
+    "history": {
+      "type": "array",
+      "items": {"type": "object"}
+    },
+    "output": {
+      "type": "object",
+      "required": ["calls"],
+      "properties": {
+        "calls": {"type": "array"},
+        "text": {"type": "string"}
+      }
+    },
+    "target": {
+      "type": "array",
+      "description": "Abstract actions this turn must achieve."
+    },
+    "binding": {
+      "type": "object",
+      "description": "The session binding used to encode target into calls."
+    }
+  }
+}

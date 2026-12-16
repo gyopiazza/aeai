@@ -1,0 +1,110 @@
+{
+  "id": "aeai.capabilities.v1",
+  "description": "Stable actions the model is trained to perform. Live MCP tools are a per-session binding of these actions. Tool names, key names, nesting, and units are not part of this contract.",
+  "notes": {
+    "description": "A note event. Pitch is MIDI (C4 = 60). Start and duration are beats from the start of the clip. Velocity is 1-127. The session binding may expose pitch as a note name, a drum role, or a remapped drum number.",
+    "fields": ["pitch", "start", "duration", "velocity", "role"]
+  },
+  "capabilities": [
+    {
+      "id": "session.list_tracks",
+      "args": [],
+      "summary": "List tracks in the session."
+    },
+    {
+      "id": "session.list_devices",
+      "args": ["track"],
+      "summary": "List devices on a track."
+    },
+    {
+      "id": "plugin.params.find",
+      "args": ["track", "device", "query"],
+      "summary": "Find plugin parameters by a short keyword."
+    },
+    {
+      "id": "plugin.params.inspect",
+      "args": ["track", "device"],
+      "summary": "Read the current parameters of one plugin."
+    },
+    {
+      "id": "plugin.params.set",
+      "args": ["track", "device", "changes"],
+      "summary": "Set plugin parameters. Each change has the parameter's exact name and a value. The binding says whether the value is normalized 0-1 or a physical value."
+    },
+    {
+      "id": "plugin.insert",
+      "args": ["track", "role", "position"],
+      "summary": "Insert a device by role (synth, eq, compressor, reverb, delay, saturator, limiter, utility)."
+    },
+    {
+      "id": "plugin.bypass",
+      "args": ["track", "device", "bypass"],
+      "summary": "Bypass or enable a device."
+    },
+    {
+      "id": "plugin.automation.write",
+      "args": ["track", "device", "name", "points"],
+      "summary": "Write automation breakpoints. Each point has a beat and a value in the binding's unit."
+    },
+    {
+      "id": "clip.create",
+      "args": ["track", "slot", "length_beats"],
+      "summary": "Create an empty MIDI clip."
+    },
+    {
+      "id": "clip.notes.write",
+      "args": ["track", "slot", "mode", "notes"],
+      "summary": "Write note events into a clip. mode is replace or merge. This is the music-writing action. It is not a MIDI file."
+    },
+    {
+      "id": "clip.notes.edit",
+      "args": ["track", "slot", "op", "amount"],
+      "summary": "Edit notes already in a clip. op is one of quantize, transpose, humanize, velocity."
+    },
+    {
+      "id": "clip.clear",
+      "args": ["track", "slot"],
+      "summary": "Clear a clip."
+    },
+    {
+      "id": "track.gain",
+      "args": ["track", "db"],
+      "summary": "Set track fader in dB, unity at 0."
+    },
+    {
+      "id": "track.pan",
+      "args": ["track", "pan"],
+      "summary": "Set pan from -1 (left) to 1 (right)."
+    },
+    {
+      "id": "track.mute",
+      "args": ["track", "mute"],
+      "summary": "Mute or unmute a track."
+    },
+    {
+      "id": "track.solo",
+      "args": ["track", "solo"],
+      "summary": "Solo or unsolo a track."
+    },
+    {
+      "id": "track.send",
+      "args": ["track", "bus", "amount"],
+      "summary": "Set a send level from 0 to 1."
+    },
+    {
+      "id": "transport.set_tempo",
+      "args": ["bpm"],
+      "summary": "Set the session tempo."
+    },
+    {
+      "id": "transport.set_meter",
+      "args": ["numerator", "denominator"],
+      "summary": "Set the time signature."
+    },
+    {
+      "id": "session.report",
+      "args": ["code", "detail"],
+      "summary": "Report that the request cannot be done with the current device. Used when the session exposes this function."
+    }
+  ]
+}

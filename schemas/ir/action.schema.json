@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/gyopiazza/aeai/schemas/ir/action.schema.json",
+  "title": "Abstract DAW action",
+  "type": "object",
+  "required": ["capability", "args"],
+  "additionalProperties": false,
+  "properties": {
+    "capability": {
+      "type": "string",
+      "description": "One id from schemas/capabilities.json."
+    },
+    "args": {
+      "type": "object",
+      "description": "Arguments for that capability. Keys are the abstract names, never a live tool's names."
+    }
+  }
+}

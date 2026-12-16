@@ -1,0 +1,492 @@
+{
+  "jsonrpc": "2.0",
+  "id": "tools/list",
+  "result": {
+    "tools": [
+      {
+        "name": "session_list_tracks",
+        "description": "List the tracks in this session.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "session_list_devices",
+        "description": "List devices on a track. track is the track number.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "track"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "plugin_params_find",
+        "description": "Find parameters on a plugin by a short keyword. track and device select the plugin. query is the keyword.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "device": {
+              "type": "integer"
+            },
+            "query": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "track",
+            "device",
+            "query"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "plugin_params_inspect",
+        "description": "Read every parameter on a plugin. track and device select the plugin.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "device": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "track",
+            "device"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "plugin_params_set",
+        "description": "Set parameters on a plugin. changes is a list of objects with param (the plugin's exact control name) and value (normalized from 0 to 1).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "device": {
+              "type": "integer"
+            },
+            "changes": {
+              "type": "array",
+              "description": "Objects with param and value.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "param": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "param",
+                  "value"
+                ]
+              }
+            }
+          },
+          "required": [
+            "track",
+            "device",
+            "changes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "plugin_insert",
+        "description": "Insert a device. role is synth, eq, compressor, reverb, delay, saturator, limiter, or utility. position is the insert index.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "role": {
+              "type": "string"
+            },
+            "position": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "track",
+            "role",
+            "position"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "plugin_bypass",
+        "description": "Bypass or enable a device. bypass is true or false.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "device": {
+              "type": "integer"
+            },
+            "bypass": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "track",
+            "device",
+            "bypass"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "plugin_automation_write",
+        "description": "Write automation. points is a list of objects with beat and value. value is normalized from 0 to 1. name is the plugin's exact control name.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "device": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            },
+            "points": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "beat": {
+                    "type": "number"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "beat",
+                  "value"
+                ]
+              }
+            }
+          },
+          "required": [
+            "track",
+            "device",
+            "name",
+            "points"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "clip_create",
+        "description": "Create an empty clip. length_beats is the length in quarter notes.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "slot": {
+              "type": "integer"
+            },
+            "length_beats": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "track",
+            "slot",
+            "length_beats"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "clip_notes_write",
+        "description": "Write notes into a clip. mode is replace or merge. notes is a list of objects with pitch (MIDI, C4 is 60), start_beat, duration_beats, and velocity (1 to 127). Drum reference: kick 36, snare 38, closed hat 42, open hat 46, clap 39.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "slot": {
+              "type": "integer"
+            },
+            "mode": {
+              "type": "string"
+            },
+            "notes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "pitch": {
+                    "type": "integer"
+                  },
+                  "start_beat": {
+                    "type": "number"
+                  },
+                  "duration_beats": {
+                    "type": "number"
+                  },
+                  "velocity": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "pitch",
+                  "start_beat",
+                  "duration_beats",
+                  "velocity"
+                ]
+              }
+            }
+          },
+          "required": [
+            "track",
+            "slot",
+            "mode",
+            "notes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "clip_notes_edit",
+        "description": "Edit the notes in a clip. op is quantize, transpose, humanize, or velocity. amount is a string: a division such as 1/16, a semitone count such as 3, a depth from 0 to 1, or a velocity multiplier such as 1.1.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "slot": {
+              "type": "integer"
+            },
+            "op": {
+              "type": "string"
+            },
+            "amount": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "track",
+            "slot",
+            "op",
+            "amount"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "clip_clear",
+        "description": "Clear a clip.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "slot": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "track",
+            "slot"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "track_gain",
+        "description": "Set the track fader in dB. 0 is unity.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "db": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "track",
+            "db"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "track_pan",
+        "description": "Set pan. -1 is left, 0 is center, 1 is right.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "pan": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "track",
+            "pan"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "track_mute",
+        "description": "Mute a track. mute is true or false.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "mute": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "track",
+            "mute"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "track_solo",
+        "description": "Solo a track. solo is true or false.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "solo": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "track",
+            "solo"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "track_send",
+        "description": "Set a send. amount is from 0 to 1. bus is the return number.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "track": {
+              "type": "integer"
+            },
+            "bus": {
+              "type": "integer"
+            },
+            "amount": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "track",
+            "bus",
+            "amount"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "transport_set_tempo",
+        "description": "Set the tempo in beats per minute.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "bpm": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "bpm"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "transport_set_meter",
+        "description": "Set the time signature. numerator is the top number, denominator the bottom.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "numerator": {
+              "type": "integer"
+            },
+            "denominator": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "numerator",
+            "denominator"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "session_report",
+        "description": "Report that the request cannot be done. code is a short token such as missing_control. detail is one short sentence.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "code",
+            "detail"
+          ],
+          "additionalProperties": false
+        }
+      }
+    ]
+  }
+}

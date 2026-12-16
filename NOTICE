@@ -1,0 +1,14 @@
+Third-party data
+
+Groove MIDI Dataset
+Copyright Google LLC, Magenta.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://magenta.tensorflow.org/datasets/groove
+
+The prepare step downloads the MIDI-only archive (about 3 MB) and converts
+performances into abstract clip-note actions. The archive itself is cached
+under data/cache and is not part of this repository. Credit the Groove MIDI
+Dataset if you redistribute converted groove examples.
+
+The legacy JSONL files under data/raw/legacy were generated in this project.
+Synthetic plugin, mix, and music examples are original to this project.
