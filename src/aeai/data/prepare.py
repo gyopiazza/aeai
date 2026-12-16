@@ -11,7 +11,7 @@ from pathlib import Path
 
 from aeai.binding import sample_binding
 from aeai.groove import load_groove
-from aeai.legacy import load_legacy
+from aeai.daw_episodes import load_daw_episodes
 from aeai.render import render_episode
 from aeai.synth import mix_episodes, music_episodes, plugin_episodes
 
@@ -26,7 +26,7 @@ def default_config() -> dict:
         "canonical_fraction": 0.08,
         "holdout_fraction": 0.10,
         "val_fraction": 0.05,
-        "legacy": True,
+        "daw": True,
         "plugin_episodes": 800,
         "music_episodes": 1000,
         "mix_episodes": 600,
@@ -65,10 +65,10 @@ def _cap(episodes: list[dict], limit: int) -> list[dict]:
 def collect_episodes(config: dict, root: Path) -> tuple[list[dict], list[str]]:
     notes = []
     episodes = []
-    if config.get("legacy", True):
-        legacy, skipped = load_legacy(root / "data" / "raw" / "legacy")
-        notes.append(f"legacy {len(legacy)} skipped {skipped}")
-        episodes.extend(_cap(legacy, config["max_per_source"]))
+    if config.get("daw", True):
+        daw, skipped = load_daw_episodes(root / "data" / "raw" / "daw")
+        notes.append(f"daw {len(daw)} skipped {skipped}")
+        episodes.extend(_cap(daw, config["max_per_source"]))
     rng = random.Random(config["seed"])
     if config.get("plugin_episodes", 0):
         produced = plugin_episodes(rng, config["plugin_episodes"])

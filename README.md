@@ -72,7 +72,7 @@ tool_format = "auto"
 | Path | What it is |
 | --- | --- |
 | `data/processed/` | Train, val, and holdout rows |
-| `data/raw/legacy/` | The original episodes, kept as one source |
+| `data/raw/daw/` | Generated DAW episodes, one training source |
 | `schemas/capabilities.json` | The stable actions |
 | `schemas/mcp/canonical.tools.json` | One reference MCP `tools/list` |
 | `docs/DATASETS.md` | Which datasets are in, and which were left out |

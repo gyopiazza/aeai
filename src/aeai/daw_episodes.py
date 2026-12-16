@@ -1,4 +1,4 @@
-"""Convert the original Grok-authored DAW episodes into abstract actions.
+"""Convert generated DAW episodes into abstract actions.
 
 The musical and engineering decisions stay. Tool names from that pass are dropped
 and assigned again at render time.
@@ -156,7 +156,7 @@ def episode_from_record(record: dict, episode_id: str) -> dict | None:
                 note_kind = "tonal"
     return {
         "id": episode_id,
-        "source": "legacy",
+        "source": "daw",
         "request": request,
         "context": context,
         "turns": turns,
@@ -169,7 +169,7 @@ def episode_from_record(record: dict, episode_id: str) -> dict | None:
     }
 
 
-def load_legacy(directory: Path) -> tuple[list[dict], int]:
+def load_daw_episodes(directory: Path) -> tuple[list[dict], int]:
     episodes = []
     skipped = 0
     path = directory / "daw_mcp_train.jsonl"
@@ -180,7 +180,7 @@ def load_legacy(directory: Path) -> tuple[list[dict], int]:
             line = line.strip()
             if not line:
                 continue
-            episode = episode_from_record(json.loads(line), f"legacy-search-{index:04d}")
+            episode = episode_from_record(json.loads(line), f"daw-{index:04d}")
             if episode is None:
                 skipped += 1
             else:

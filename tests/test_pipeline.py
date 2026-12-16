@@ -1,4 +1,4 @@
-"""Round-trips, disjoint surfaces, legacy conversion, and a tiny prepare."""
+"""Round-trips, disjoint surfaces, DAW episode conversion, and a tiny prepare."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from aeai.canonical import CAPABILITIES, canonical_mcp_document, write_canonical
 from aeai.data.prepare import build_rows, collect_episodes, write_splits
 from aeai.dsp import change_for, physical_to_norm, build_device
 from aeai.eval_holdout import check
-from aeai.legacy import load_legacy
+from aeai.daw_episodes import load_daw_episodes
 from aeai.midi_read import parse_smf
 from aeai.model_gate import assert_small_enough, estimate_transformer_params
 from aeai.wire import parse_json_calls, parse_xml_calls, render_output
@@ -169,8 +169,8 @@ class PipelineTest(unittest.TestCase):
             decoded = decode_calls(binding, encode_actions(binding, actions))
             self.assertEqual(decoded[0]["args"]["notes"][0]["velocity"], velocity)
 
-    def test_legacy_loads(self):
-        episodes, skipped = load_legacy(ROOT / "data" / "raw" / "legacy")
+    def test_daw_episodes_load(self):
+        episodes, skipped = load_daw_episodes(ROOT / "data" / "raw" / "daw")
         self.assertGreater(len(episodes), 200)
         self.assertLess(skipped, 5)
         kinds = {episode["note_kind"] for episode in episodes}
@@ -225,7 +225,7 @@ class PipelineTest(unittest.TestCase):
             "canonical_fraction": 0.5,
             "holdout_fraction": 0.2,
             "val_fraction": 0.2,
-            "legacy": True,
+            "daw": True,
             "plugin_episodes": 12,
             "music_episodes": 12,
             "mix_episodes": 12,
