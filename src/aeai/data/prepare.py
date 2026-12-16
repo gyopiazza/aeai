@@ -10,10 +10,12 @@ import tomllib
 from pathlib import Path
 
 from aeai.binding import sample_binding
+from aeai.engineer import engineer_episodes
 from aeai.groove import load_groove
 from aeai.daw_episodes import load_daw_episodes
 from aeai.render import render_episode
-from aeai.synth import mix_episodes, music_episodes, plugin_episodes
+from aeai.repertoire import repertoire_episodes
+from aeai.synth import bank_episodes, mix_episodes, music_episodes, plugin_episodes
 
 ROOT = Path(__file__).resolve().parents[3]
 
@@ -28,8 +30,11 @@ def default_config() -> dict:
         "val_fraction": 0.05,
         "daw": True,
         "plugin_episodes": 800,
-        "music_episodes": 1000,
+        "banks": True,
+        "music_episodes": 0,
         "mix_episodes": 600,
+        "repertoire_episodes": 800,
+        "engineer_episodes": 500,
         "groove": True,
         "groove_train": 400,
         "groove_validation": 40,
@@ -73,11 +78,23 @@ def collect_episodes(config: dict, root: Path) -> tuple[list[dict], list[str]]:
     if config.get("plugin_episodes", 0):
         produced = plugin_episodes(rng, config["plugin_episodes"])
         episodes.extend(_cap(produced, config["max_per_source"]))
+    if config.get("banks", True):
+        produced = bank_episodes()
+        notes.append(f"banks {len(produced)}")
+        episodes.extend(_cap(produced, config["max_per_source"]))
     if config.get("music_episodes", 0):
         produced = music_episodes(rng, config["music_episodes"])
         episodes.extend(_cap(produced, config["max_per_source"]))
     if config.get("mix_episodes", 0):
         produced = mix_episodes(rng, config["mix_episodes"])
+        episodes.extend(_cap(produced, config["max_per_source"]))
+    if config.get("engineer_episodes", 0):
+        produced = engineer_episodes(rng, config["engineer_episodes"])
+        notes.append(f"engineer {len(produced)}")
+        episodes.extend(_cap(produced, config["max_per_source"]))
+    if config.get("repertoire_episodes", 0):
+        produced, note = repertoire_episodes(root / "data" / "cache", config["repertoire_episodes"])
+        notes.append(note)
         episodes.extend(_cap(produced, config["max_per_source"]))
     if config.get("groove", True):
         groove, note = load_groove(

@@ -6,19 +6,31 @@ The model is trained on commands and the tool calls that carry them out. Caption
 
 | Source | Rows (train) | Why it is here |
 | --- | --- | --- |
-| `daw` | 1149 | Episodes in `data/raw/daw/daw_mcp_train.jsonl`. A teacher model chose plugin values against a mock device, and wrote note lists for short musical commands. Those decisions are kept. The original tool names are thrown away and assigned again at render time. |
-| `synth_plugin` | 3558 | Original programs for a synth, EQ, compressor, reverb, delay, saturator, and limiter. Each command has a determined parameter target, including the normalized value implied by the control's curve. Some turns are a search or an inspect, then a write. Some turns refuse because the control is not on the device. |
-| `synth_music` | 2562 | Original drum patterns, basslines, chord progressions, clip edits (quantize, transpose, humanize, velocity), and a few two-bar stacks. The label is an abstract note list or an edit operation, not a MIDI file. |
-| `synth_mix` | 1746 | Fader, pan, mute, solo, sends, device insert, tempo, meter, and filter automation. Some turns have to list tracks before they know which number the vocal is. |
-| `groove` | 1200 | Human drum performances from the Groove MIDI Dataset, clipped to two bars. The prompt lists role, beat, duration, and velocity. The model has to write that performance through the session's note encoding. |
+| `synth_plugin` | 4194 | Plugin writes against devices whose parameter lists differ. One slice is a short Helm patch (the command names the patch and the controls, and the values are the ones in that file). Another is the original subtractive, EQ, and dynamics recipes. The rest are FM (DX7 parameter names), wavetable and granular (Surge names), and sampler (SFZ opcodes). If the request names a control the device did not return, the model sets the controls that exist and reports only the missing ones. |
+| `synth_bank` | 10599 | Real patches, one section at a time so a row stays inside the training length. 822 Helm sections, 1354 Surge XT sections, and 607 Serum sections (167 Serum 1 presets and 53 Serum 2 presets). The command names the synth, the patch, and the controls. The numbers are only in the action. |
+| `repertoire` | 2055 | Public-domain Bach chorales (Boulanger-Lewandowski pitch sequences, [czhuang/JSB-Chorales-dataset](https://github.com/czhuang/JSB-Chorales-dataset)). The prompt states the key and the length. The notes are the phrase. Some rows are the bass under named chords, a `clip.notes.edit`, or a merge that doubles the soprano. A phrase is kept only when every pitch fits the key in the prompt. |
+| `daw` | 2046 | `data/raw/daw/daw_mcp_train.jsonl`, regenerated offline. Numbers come from `physical_to_norm`. Edits are `clip.notes.edit`, added notes use `merge`, drums keep their roles, and a missing control is reported only when that device does not have it. |
+| `engineer` | 1890 | Relative moves from the current value, a dotted-eighth delay computed from the tempo, an EQ-then-compressor insert plus a send, and several automation shapes. The published numbers are the Android Open Source Project equalizer and preset-reverb tables (Apache-2.0), in `data/raw/effects/`. |
+| `synth_mix` | 1746 | Fader, pan, mute, solo, sends, device insert, tempo, meter, and one filter automation. Some turns have to list tracks before they know which number the vocal is. |
+| `groove` | 1200 | Human drum performances from the Groove MIDI Dataset, clipped to two bars. The prompt is style, tempo, meter, and which roles occur. The performance itself is only the label. |
 
 Val and holdout use the same sources. Holdout sessions use a disjoint set of tool names and argument keys. `python -m aeai.eval_holdout` checks that.
 
 Counts move if you change `configs/prepare.toml` and run `python -m aeai.data.prepare`.
 
-## Groove MIDI
+## Sources and licenses
 
 [Groove MIDI](https://magenta.tensorflow.org/datasets/groove) (Google Magenta) is CC BY 4.0. The prepare step downloads the MIDI-only zip (3.1 MB, sha256 `651cbc524ffb891be1a3e46d89dc82a1cecb09a57c748c7b45b844c4841dcc1e`) into `data/cache/`, which is not committed. Credit the Groove MIDI Dataset if you redistribute the converted rows. The official test split is placed in our holdout so those performances are not also in train.
+
+Helm factory presets under `data/raw/helm/` come from [mtytel/helm](https://github.com/mtytel/helm), commit `abdedd52`. 269 patches are CC BY 4.0. Five Cris Owl Alvarez bass patches in that same bank are GPL-3.0-or-later. Authors are listed in `data/raw/helm/CREDITS.txt`. A `synth_bank` episode sets one section of the file (oscillators, filter, or amp and effects), not a handwritten recipe.
+
+Surge XT factory patches are extracted into `data/raw/surge/patches.jsonl` from [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge) `resources/data/patches_factory` at commit `93d4e2b1`. That bank is GPL-3.0-or-later. The license text is `data/raw/surge/LICENSE`. `patches_3rdparty` is not included, and neither is the wavetable audio. An episode sets scene A oscillators or scene A's filter and amp envelope. Scene B is included only when the patch is split or layered. Display values follow Surge's own curves (cutoff is `440 * 2^(semitones/12)`, envelope time is `2^raw` seconds, level is `18 * log2(amplitude)` dB). These files are not covered by the MIT license at the repository root.
+
+Serum patches under `data/raw/serum/` are parameter extracts of a local Azpex folder: 167 Serum 1 `.fxp` files and 53 Serum 2 `.SerumPreset` files. Serum 1 menus in that folder are Serum Bank Vol 1, Ultraviolet, Serum Bank V2, and Serum Bank IV. Authors are listed in `data/raw/serum/CREDITS.txt`. A Serum 1 episode sets oscillators, the filter and amp envelope, or the effect rack. A Serum 2 episode sets oscillators or the filter and amp envelope. Cutoff is `8 * (22050/8)^n` Hz and envelope time is `32 * n^5` seconds. Wavetable audio is not included, including the loose files in that folder's `sounds/` directory. These presets are commercial and are not covered by the MIT license at the repository root.
+
+The chorale pickle is downloaded into `data/cache/jsb-chorales-16th.pkl` on the first prepare. The compositions are public domain. The 16th-note encoding is the Boulanger-Lewandowski split redistributed by czhuang/JSB-Chorales-dataset. Velocity is not in the file; every note is written at velocity 80.
+
+`data/raw/effects/aosp_presets.json` is the Android equalizer and preset-reverb parameter table, Apache-2.0. See `data/raw/effects/CREDITS.txt`. Soft-preset gains are the published dB values. The header stores Q times 100, so 96 is used as Q 0.96.
 
 ## Considered and left out
 
@@ -30,7 +42,9 @@ These are the sets people usually reach for. They are the wrong object for this 
 - **Slakh2100.** Multitrack audio rendered from Lakh. Same copyright problem, plus about 145 GB of audio this model cannot hear.
 - **MusicCaps, MusicBench, MagnaTagATune.** Captions and tags. That is prose about sound, which this project does not train.
 - **MUSDB18, MedleyDB.** Stem audio for separation and remixing. Same limit: no audio encoder.
-- **Serum, Vital, and DX7 factory banks.** Preset copyright is unclear, and an unlabeled preset dump does not pair a command with an action.
-- **Surge XT factory presets.** The synth is GPL. Shipping the banks as training text is a murkier right than writing our own parameter programs, which already name the target in the command.
+- **Vital factory presets.** The synth source is GPL-3.0. The presets that ship with Vital are under a separate license. The Vital README says not to distribute them. Relicensing this project does not change that.
+- **Yamaha DX7 ROM cartridges.** Those voice dumps are Yamaha's copyright. A GPL license on this repository does not license them, and a third party putting a CC0 badge on a collection of other people's cartridges does not either. The FM episodes still use the published DX7 parameter names.
 
-The synthetic programs are the main set because each command has one checkable action. Groove adds real velocities and microtiming. The DAW episodes add plugin decisions that were checked against a live parameter list.
+The inverse-fx Hugging Face set was inspected and skipped: its card is licensed as MUSDB18, and the rows name copyrighted recordings.
+
+The template music generator (`music_episodes` in `src/aeai/synth.py`) is still in the tree. `configs/prepare.toml` sets `music_episodes` to 0 so those four drum grids and four chord loops are not in the splits. The chorales and Groove are the composition set.
