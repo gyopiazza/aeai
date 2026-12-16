@@ -91,6 +91,17 @@ def _clip(notes: list[dict], meter: tuple[int, int], bars: int) -> list[dict]:
     return clipped
 
 
+def groove_request(style: str, bpm: float, meter: tuple[int, int], roles: list[str]) -> str:
+    seen: list[str] = []
+    for role in roles:
+        if role not in seen:
+            seen.append(role)
+    return (
+        f"Write two bars of {style} drums at {bpm:g} BPM in {meter[0]}/{meter[1]}. "
+        f"Roles: {', '.join(seen)}."
+    )
+
+
 def load_groove(cache: Path, limits: dict[str, int]) -> tuple[list[dict], str]:
     try:
         archive_path = download_groove(cache)
@@ -124,14 +135,7 @@ def load_groove(cache: Path, limits: dict[str, int]) -> tuple[list[dict], str]:
                 bpm = round(float(row.get("bpm") or 120), 2)
             except ValueError:
                 bpm = 120
-            lines = [
-                f"{note['role']} {note['start']:.4f} {note['duration']:.4f} {note['velocity']}"
-                for note in clipped
-            ]
-            request = (
-                f"Write this {style} drum performance at {bpm} BPM into the clip. "
-                "Each line is role, start beat, duration in beats, velocity:\n" + "\n".join(lines)
-            )
+            request = groove_request(style, bpm, meter, [note["role"] for note in clipped])
             episode_index = counts[gmd_split]
             counts[gmd_split] += 1
             episodes.append(
