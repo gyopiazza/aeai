@@ -1,0 +1,279 @@
+Helm factory presets from https://github.com/mtytel/helm
+Commit: abdedd527e6e1cf86636f0f1e8a3e75b06ed166a
+Path: patches/Factory Presets
+269 patches are CC BY 4.0. Five Cris Owl Alvarez bass patches in this bank are GPL-3.0-or-later; the GPL text is in data/raw/surge/LICENSE. Each file carries its own license string.
+
+CM Kleer Arp, Mikolis, CC BY 4.0, patches/Factory Presets/Arp/CM Kleer Arp.helm
+CM Tremolo, Mikolis, CC BY 4.0, patches/Factory Presets/Arp/CM Tremolo.helm
+COA Running Toy, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Arp/COA Running Toy.helm
+MT On the Run, Matt Tytel, CC BY 4.0, patches/Factory Presets/Arp/MT On the Run.helm
+OZ Prarie Arp, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Arp/OZ Prarie Arp.helm
+SF Arp 1, SF, CC BY 4.0, patches/Factory Presets/Arp/SF Arp 1.helm
+SF Arp 2, SF, CC BY 4.0, patches/Factory Presets/Arp/SF Arp 2.helm
+CM Diddly, Mikolis, CC BY 4.0, patches/Factory Presets/Bass/CM Diddly.helm
+CM Electro Bass, Mikolis, CC BY 4.0, patches/Factory Presets/Bass/CM Electro Bass.helm
+CM Grit Bass, Mikolis, CC BY 4.0, patches/Factory Presets/Bass/CM Grit Bass.helm
+CM Subsine, Mikolis, CC BY 4.0, patches/Factory Presets/Bass/CM Subsine.helm
+COA Hard Bass 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 1.helm
+COA Hard Bass 10, Cris Owl Alvarez, GPL-3.0-or-later, patches/Factory Presets/Bass/COA Hard Bass 10.helm
+COA Hard Bass 11, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 11.helm
+COA Hard Bass 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 2.helm
+COA Hard Bass 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 3.helm
+COA Hard Bass 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 4.helm
+COA Hard Bass 5, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 5.helm
+COA Hard Bass 6, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 6.helm
+COA Hard Bass 7, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 7.helm
+COA Hard Bass 8, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 8.helm
+COA Hard Bass 9, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Hard Bass 9.helm
+COA Killer Chipsound Pluck 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Killer Chipsound Pluck 1.helm
+COA Killer Chipsound Pluck 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Killer Chipsound Pluck 2.helm
+COA Scary Rotten DNB, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Scary Rotten DNB.helm
+COA Stab Bass Vocal Sound, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Stab Bass Vocal Sound.helm
+COA Stab Bass, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Stab Bass.helm
+COA Sub-Layer for Trap Kick 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Sub-Layer for Trap Kick 1.helm
+COA Sub-Layer for Trap Kick 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Sub-Layer for Trap Kick 2.helm
+COA Sub-Layer for Trap Kick 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Sub-Layer for Trap Kick 3.helm
+COA Sub-Layer for Trap Kick 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Sub-Layer for Trap Kick 4.helm
+COA Sub-Layer for Trap Kick 5, Cris Owl Alvarez, GPL-3.0-or-later, patches/Factory Presets/Bass/COA Sub-Layer for Trap Kick 5.helm
+COA Terror Bass 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Terror Bass 1.helm
+COA Terror Bass 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Terror Bass 2.helm
+COA Terror Bass 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Terror Bass 3.helm
+COA Terror Bass 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Terror Bass 4.helm
+COA Timpani Digital Bass, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Timpani Digital Bass.helm
+COA Trap Bass 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Trap Bass 1.helm
+COA Trap Bass 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Trap Bass 2.helm
+COA Trap Bass 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Trap Bass 3.helm
+COA Trap Bass 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Trap Bass 4.helm
+COA Trap Bass 5, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Trap Bass 5.helm
+COA Trap Bass 6, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Bass/COA Trap Bass 6.helm
+COA Trap Bass 7, Cris Owl Alvarez, GPL-3.0-or-later, patches/Factory Presets/Bass/COA Trap Bass 7.helm
+COA Trap Bass 8, Cris Owl Alvarez, GPL-3.0-or-later, patches/Factory Presets/Bass/COA Trap Bass 8.helm
+COA Trap Bass 9, Cris Owl Alvarez, GPL-3.0-or-later, patches/Factory Presets/Bass/COA Trap Bass 9.helm
+MT Cracklette, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Cracklette.helm
+MT Filtered Bass 1, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Filtered Bass 1.helm
+MT Filtered Bass 2, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Filtered Bass 2.helm
+MT Spectrum, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Spectrum.helm
+MT Stinky Bass 1, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Stinky Bass 1.helm
+MT Stinky Bass 2, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Stinky Bass 2.helm
+MT Stinky Bass 3, Matt Tytel, CC BY 4.0, patches/Factory Presets/Bass/MT Stinky Bass 3.helm
+SF Bass Formant, SF, CC BY 4.0, patches/Factory Presets/Bass/SF Bass Formant.helm
+SF Bass Picked, SF, CC BY 4.0, patches/Factory Presets/Bass/SF Bass Picked.helm
+SF Bass, SF, CC BY 4.0, patches/Factory Presets/Bass/SF Bass.helm
+SF Contrabass, SF, CC BY 4.0, patches/Factory Presets/Bass/SF Contrabass.helm
+SF Double Bass, SF, CC BY 4.0, patches/Factory Presets/Bass/SF Double Bass.helm
+COA Insane Gamer, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Chip/COA Insane Gamer.helm
+COA Random Chip Bass, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Chip/COA Random Chip Bass.helm
+MT Bounce, Matt Tytel, CC BY 4.0, patches/Factory Presets/Chip/MT Bounce.helm
+MT Chip Waltz, Matt Tytel, CC BY 4.0, patches/Factory Presets/Chip/MT Chip Waltz.helm
+MT Easy Vibrato, Matt Tytel, CC BY 4.0, patches/Factory Presets/Chip/MT Easy Vibrato.helm
+MT Octaves, Matt Tytel, CC BY 4.0, patches/Factory Presets/Chip/MT Octaves.helm
+MT Punch, Matt Tytel, CC BY 4.0, patches/Factory Presets/Chip/MT Punch.helm
+MT Wind Up, Matt Tytel, CC BY 4.0, patches/Factory Presets/Chip/MT Wind Up.helm
+CM Hard (Style), Mikolis, CC BY 4.0, patches/Factory Presets/Harsh/CM Hard (Style).helm
+CM Skreech Bass, Mikolis, CC BY 4.0, patches/Factory Presets/Harsh/CM Skreech Bass.helm
+CM Ugly Mess, Mikolis, CC BY 4.0, patches/Factory Presets/Harsh/CM Ugly Mess.helm
+CM Bells, Mikolis, CC BY 4.0, patches/Factory Presets/Keys/CM Bells.helm
+CM Pluck Time, Mikolis, CC BY 4.0, patches/Factory Presets/Keys/CM Pluck Time.helm
+CM Xylo, Mikolis, CC BY 4.0, patches/Factory Presets/Keys/CM Xylo.helm
+COA 90 Videogame Pluck, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA 90 Videogame Pluck.helm
+COA Alien Ocarina 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Alien Ocarina 1.helm
+COA Alien Ocarina 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Alien Ocarina 2.helm
+COA Broken Digital Organ, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Broken Digital Organ.helm
+COA Pluck Digital String 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Pluck Digital String 1.helm
+COA Pluck Digital String 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Pluck Digital String 2.helm
+COA Pluck Digital String 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Pluck Digital String 3.helm
+COA Plucked Digital String, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Plucked Digital String.helm
+COA Post Funk Keys 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Post Funk Keys 1.helm
+COA Post Funk Keys 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Post Funk Keys 2.helm
+COA Steampunk Phantom of the Opera, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Keys/COA Steampunk Phantom of the Opera.helm
+MT Duper Saw, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Duper Saw.helm
+MT Eighties Science Movie, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Eighties Science Movie.helm
+MT Organ 1, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Organ 1.helm
+MT Organ 2, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Organ 2.helm
+MT Striking Discovery, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Striking Discovery.helm
+MT Stuttering Organ, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Stuttering Organ.helm
+MT Toy Piano, Matt Tytel, CC BY 4.0, patches/Factory Presets/Keys/MT Toy Piano.helm
+OZ Drifter 1, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Drifter 1.helm
+OZ Drifter 2, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Drifter 2.helm
+OZ Drifter 3, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Drifter 3.helm
+OZ Homebase, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Homebase.helm
+OZ Natures Best, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Natures Best.helm
+OZ Portamento One, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Portamento One.helm
+OZ Prarie, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Prarie.helm
+OZ Skewd with Noise, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Skewd with Noise.helm
+OZ Skewd, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Keys/OZ Skewd.helm
+SF Brass CC2 A, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Brass CC2 A.helm
+SF Brass CC2, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Brass CC2.helm
+SF Brass Soft Stutter, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Brass Soft Stutter.helm
+SF Brass Soft, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Brass Soft.helm
+SF Celesta, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Celesta.helm
+SF Formant 1, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Formant 1.helm
+SF Formant 2, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Formant 2.helm
+SF Piano 1, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Piano 1.helm
+SF Piano 2, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Piano 2.helm
+SF Piano 3, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Piano 3.helm
+SF Piano 4, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Piano 4.helm
+SF Piano Tremolo 1, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Piano Tremolo 1.helm
+SF Piano Tremolo 2, SF, CC BY 4.0, patches/Factory Presets/Keys/SF Piano Tremolo 2.helm
+CM Hoboe, Mikolis, CC BY 4.0, patches/Factory Presets/Lead/CM Hoboe.helm
+CM Monstah Lead, Mikolis, CC BY 4.0, patches/Factory Presets/Lead/CM Monstah Lead.helm
+CM Super(er) Saw, Mikolis, CC BY 4.0, patches/Factory Presets/Lead/CM Super(er) Saw.helm
+CM Supersaw Gate, Mikolis, CC BY 4.0, patches/Factory Presets/Lead/CM Supersaw Gate.helm
+CM Supersaw, Mikolis, CC BY 4.0, patches/Factory Presets/Lead/CM Supersaw.helm
+COA Acid Distorted Lead, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Acid Distorted Lead.helm
+COA Alien Lead Guitar, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Alien Lead Guitar.helm
+COA Arabian Android Flute, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Arabian Android Flute.helm
+COA Convolution, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Convolution.helm
+COA Digital Reflected Glass 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Digital Reflected Glass 1.helm
+COA Digital Reflected Glass 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Digital Reflected Glass 2.helm
+COA Digital Reflected Glass 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Digital Reflected Glass 3.helm
+COA Electro Bell, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Electro Bell.helm
+COA Hard Lead 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Hard Lead 1.helm
+COA Hard Lead 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Hard Lead 2.helm
+COA Hard Lead 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Hard Lead 3.helm
+COA Hard Terror Lead, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Hard Terror Lead.helm
+COA Leadgun, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Leadgun.helm
+COA Tension 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Tension 1.helm
+COA Tension 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Tension 2.helm
+COA Tension 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Tension 3.helm
+COA Tension 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Tension 4.helm
+COA Trumpet, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Trumpet.helm
+COA Witchy Lead 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Witchy Lead 1.helm
+COA Witchy Lead 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Witchy Lead 2.helm
+COA Witchy Lead 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Witchy Lead 3.helm
+COA Zap Hard, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Lead/COA Zap Hard.helm
+MT Formantish, Matt Tytel, CC BY 4.0, patches/Factory Presets/Lead/MT Formantish.helm
+OZ Freedom, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Lead/OZ Freedom.helm
+OZ Gold, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Lead/OZ Gold.helm
+OZ Platinum Poly, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Lead/OZ Platinum Poly.helm
+OZ Platinum, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Lead/OZ Platinum.helm
+OZ Silverrr, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Lead/OZ Silverrr.helm
+SF Brass_Portamento, SF, CC BY 4.0, patches/Factory Presets/Lead/SF Brass_Portamento.helm
+SF Clarinet, Sf, CC BY 4.0, patches/Factory Presets/Lead/SF Clarinet.helm
+SF Nasty, SF, CC BY 4.0, patches/Factory Presets/Lead/SF Nasty.helm
+SF Pizz, SF, CC BY 4.0, patches/Factory Presets/Lead/SF Pizz.helm
+CM Epic, Mikolis, CC BY 4.0, patches/Factory Presets/Pad/CM Epic.helm
+CM Soothing, Mikolis, CC BY 4.0, patches/Factory Presets/Pad/CM Soothing.helm
+CM Stars, Mikolis, CC BY 4.0, patches/Factory Presets/Pad/CM Stars.helm
+COA Ambient Metallic, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Ambient Metallic.helm
+COA Broken Old Analog, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Broken Old Analog.helm
+COA Crispy Pad Organ, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Crispy Pad Organ.helm
+COA Digital Enigma, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Digital Enigma.helm
+COA Digital Wind Ensemble 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Digital Wind Ensemble 1.helm
+COA Digital Wind Ensemble 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Digital Wind Ensemble 2.helm
+COA Hard Brass Synth Ensemble, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Hard Brass Synth Ensemble.helm
+COA Lofi Soft Pad 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Lofi Soft Pad 1.helm
+COA Lofi Soft Pad 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Lofi Soft Pad 2.helm
+COA Lofi Soft Pad 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Lofi Soft Pad 3.helm
+COA Pulsating Pad, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Pulsating Pad.helm
+COA Resonant Pad, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Resonant Pad.helm
+COA Sad Scifi Strings 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Sad Scifi Strings 1.helm
+COA Sad Scifi Strings 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Sad Scifi Strings 2.helm
+COA Sad Scifi Strings 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Sad Scifi Strings 3.helm
+COA Scifi Interference, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Scifi Interference.helm
+COA Soft Neo Church Organ, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Neo Church Organ.helm
+COA Soft Scifi Pad 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Scifi Pad 1.helm
+COA Soft Scifi Pad 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Scifi Pad 2.helm
+COA Soft Scifi Pad 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Scifi Pad 3.helm
+COA Soft Scifi Pad 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Scifi Pad 4.helm
+COA Soft Scifi Pad 5, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Scifi Pad 5.helm
+COA Soft Scifi Pad 6, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Pad/COA Soft Scifi Pad 6.helm
+MT Chamber Chatter, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Chamber Chatter.helm
+MT Electrobike Cruise, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Electrobike Cruise.helm
+MT Fluffy Landscape, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Fluffy Landscape.helm
+MT Hypnotizing Pulse, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Hypnotizing Pulse.helm
+MT Pulsing Daisies, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Pulsing Daisies.helm
+MT Stuck in the Basement, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Stuck in the Basement.helm
+MT Talk Radio, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Talk Radio.helm
+MT Waiting for Takeoff, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Waiting for Takeoff.helm
+MT Wandering Lost, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Wandering Lost.helm
+MT Watching the Clock, Matt Tytel, CC BY 4.0, patches/Factory Presets/Pad/MT Watching the Clock.helm
+SF Mandolin, SF, CC BY 4.0, patches/Factory Presets/Pad/SF Mandolin.helm
+SF OSC 2, SF, CC BY 4.0, patches/Factory Presets/Pad/SF OSC 2.helm
+SF Soft Pulse 1, SF, CC BY 4.0, patches/Factory Presets/Pad/SF Soft Pulse 1.helm
+SF Soft Pulse 2, SF, CC BY 4.0, patches/Factory Presets/Pad/SF Soft Pulse 2.helm
+CM House Pluck, Mikolis, CC BY 4.0, patches/Factory Presets/Percussion/CM House Pluck.helm
+CM Lo-Fi Pluck, Mikolis, CC BY 4.0, patches/Factory Presets/Percussion/CM Lo-Fi Pluck.helm
+COA Broken Digital Snare, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Broken Digital Snare.helm
+COA Cinematic Hit, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Cinematic Hit.helm
+COA Closed Hat, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Closed Hat.helm
+COA Dark Perc 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Dark Perc 1.helm
+COA Dark Perc 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Dark Perc 2.helm
+COA Electro Clsd HH, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Clsd HH.helm
+COA Electro Crash Ride, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Crash Ride.helm
+COA Electro Kick 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Kick 1.helm
+COA Electro Kick 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Kick 2.helm
+COA Electro Kick 3, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Kick 3.helm
+COA Electro Kick 4, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Kick 4.helm
+COA Electro Metal Perc 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Metal Perc 1.helm
+COA Electro Metal Perc 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Metal Perc 2.helm
+COA Electro Open HH, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Open HH.helm
+COA Electro Semiopen HH, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Semiopen HH.helm
+COA Electro Tom 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Tom 1.helm
+COA Electro Tom 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Electro Tom 2.helm
+COA Fat HH Clsd, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Fat HH Clsd.helm
+COA Kung Fu Crash, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Kung Fu Crash.helm
+COA Kung Fu Fight Crash, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Kung Fu Fight Crash.helm
+COA Pluck Tom, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Pluck Tom.helm
+COA Toy Snare 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Toy Snare 1.helm
+COA Toy Snare 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/Percussion/COA Toy Snare 2.helm
+OZ Bass 1, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Bass 1.helm
+OZ Hat 1, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Hat 1.helm
+OZ Hat 2, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Hat 2.helm
+OZ Kick 1, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Kick 1.helm
+OZ Kick 2, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Kick 2.helm
+OZ Snare 1, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Snare 1.helm
+OZ Some Kind of Percussion, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Some Kind of Percussion.helm
+OZ Some Kinda Dubby Cycle, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Some Kinda Dubby Cycle.helm
+OZ Some Kinda Stab, Ones & Zeros, CC BY 4.0, patches/Factory Presets/Percussion/OZ Some Kinda Stab.helm
+SF AD2 4 Toms, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF AD2 4 Toms.helm
+SF Cowbell 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Cowbell 1.helm
+SF Cowbell 2, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Cowbell 2.helm
+SF HH High, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF HH High.helm
+SF HH Low Eco 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF HH Low Eco 1.helm
+SF HH Low Eco 2, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF HH Low Eco 2.helm
+SF HH Low, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF HH Low.helm
+SF HH Silver, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF HH Silver.helm
+SF Horse 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Horse 1.helm
+SF Horse 2, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Horse 2.helm
+SF Kick 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Kick 1.helm
+SF Kick 2, unknown, CC BY 4.0, patches/Factory Presets/Percussion/SF Kick 2.helm
+SF Kick 3, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Kick 3.helm
+SF Nocky, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Nocky.helm
+SF Snare 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Snare 1.helm
+SF Snare 2, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Snare 2.helm
+SF Snare 3, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Snare 3.helm
+SF Snare 4, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Snare 4.helm
+SF Snare Brush, Sf, CC BY 4.0, patches/Factory Presets/Percussion/SF Snare Brush.helm
+SF Tom 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Tom 1.helm
+SF Tom 2, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Tom 2.helm
+SF Tom 3, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Tom 3.helm
+SF Toms Nock 1, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Toms Nock 1.helm
+SF Toms Nock 2, SF, CC BY 4.0, patches/Factory Presets/Percussion/SF Toms Nock 2.helm
+CM Downfall, Mikolis, CC BY 4.0, patches/Factory Presets/SFX/CM Downfall.helm
+CM Riser, Mikolis, CC BY 4.0, patches/Factory Presets/SFX/CM Riser.helm
+COA Alien Creature Crying, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Alien Creature Crying.helm
+COA Alien Radio Interferences, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Alien Radio Interferences.helm
+COA Another Angry Robot, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Another Angry Robot.helm
+COA Chiptune Automatic Gun 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Chiptune Automatic Gun 1.helm
+COA Chiptune Automatic Gun 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Chiptune Automatic Gun 2.helm
+COA Digital Cello Arp, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Digital Cello Arp.helm
+COA Digital Waterdrops, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Digital Waterdrops.helm
+COA Lasersword, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Lasersword.helm
+COA Satan in Your Headphones 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Satan in Your Headphones 1.helm
+COA Satan in Your Headphones 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Satan in Your Headphones 2.helm
+COA Scifi Gunshot, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Scifi Gunshot.helm
+COA Sinister Ambient 1, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Sinister Ambient 1.helm
+COA Sinister Ambient 2, Cris Owl Alvarez, CC BY 4.0, patches/Factory Presets/SFX/COA Sinister Ambient 2.helm
+MT Elven Door Stop, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Elven Door Stop.helm
+MT Game Show Clock, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Game Show Clock.helm
+MT Glitch Power, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Glitch Power.helm
+MT Powering On 1, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Powering On 1.helm
+MT Powering On 2, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Powering On 2.helm
+MT Pulse Alarm, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Pulse Alarm.helm
+MT Rotary Slingshot, Matt Tytel, CC BY 4.0, patches/Factory Presets/SFX/MT Rotary Slingshot.helm
+SF Stutter Teeth, SF, CC BY 4.0, patches/Factory Presets/SFX/SF Stutter Teeth.helm
+SF Whistle 1, SF, CC BY 4.0, patches/Factory Presets/SFX/SF Whistle 1.helm
+SF Whistle 2, SF, CC BY 4.0, patches/Factory Presets/SFX/SF Whistle 2.helm
+SF Whistle 3, SF, CC BY 4.0, patches/Factory Presets/SFX/SF Whistle 3.helm
+SF Wind, SF, CC BY 4.0, patches/Factory Presets/SFX/SF Wind.helm

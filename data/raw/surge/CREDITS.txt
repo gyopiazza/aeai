@@ -1,0 +1,648 @@
+Surge XT factory patches, GPL-3.0-or-later.
+Source: https://github.com/surge-synthesizer/surge
+Commit: 93d4e2b14cdb7c1cef254d29bf61af690d17d1ca
+Path: resources/data/patches_factory
+These lines are parameter extracts of the factory bank only. patches_3rdparty is not included.
+Wavetable audio is not included. This directory is not covered by the MIT license at the repository root.
+
+Attacky, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Attacky.fxp
+Bass one, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Bass 1.fxp
+Bass two, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Bass 2.fxp
+Bass three, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Bass 3.fxp
+Bass four, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Bass 4.fxp
+Bass 10, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Bass 5.fxp
+Behemoth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Behemoth.fxp
+Crush bass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Crush Bass.fxp
+Deep end, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Deep End.fxp
+Digibass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Digibass.fxp
+Distbass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Dist Bass 1.fxp
+Distbass 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Dist Bass 2.fxp
+Distorted bass 01, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Distorted Bass.fxp
+Distorted FM, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Distorted FM.fxp
+Distorted MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Distorted MW.fxp
+Doomsday, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Doomsday.fxp
+E Bass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/E-Bass.fxp
+Eighties Drone, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Eighties Drone.fxp
+Evilous, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Evilous.fxp
+FM bass 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Bass 1.fxp
+FM bass 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Bass 2.fxp
+FM bass 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Bass 3.fxp
+FM bass 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Bass 4.fxp
+FM bass 5, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Bass 5.fxp
+FM bass 6, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Bass 6.fxp
+FM combo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Combo.fxp
+FM Slap 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/FM Slap.fxp
+Fingered, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Fingered.fxp
+Helmeto, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Helmeto.fxp
+Lord Sawtooth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Lord Sawtooth.fxp
+Mellow, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Mellow.fxp
+Metalsquare, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Metal Square.fxp
+Mmm.. pointy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Mmm... Pointy!.fxp
+Pianobass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Piano Bass.fxp
+Plain, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Plain.fxp
+Ring mayhem, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Ring Mayhem.fxp
+Rubber bass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Rubber Bass.fxp
+Rumble, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Rumble.fxp
+Saw Lofi, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Saw Lo-Fi.fxp
+Schnell, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Schnell.fxp
+Slow, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Slow.fxp
+Smootie, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Smoothie.fxp
+Square Bass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Square Bass.fxp
+Squared, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Squared.fxp
+Stable, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Stable.fxp
+Static 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Static 1.fxp
+Static 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Static 2.fxp
+Stone, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Stone.fxp
+Sub 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Sub 1.fxp
+Sub 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Sub 2.fxp
+Sub 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Sub 3.fxp
+Sub 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Sub 4.fxp
+Sub Square 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Sub Square.fxp
+Tacky 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Tacky 1.fxp
+Tacky 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Tacky 2.fxp
+Theme, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Theme.fxp
+WTbass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/WT Bass.fxp
+Bassline (wide), Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Wide Bassline.fxp
+Width, Claes, GPL-3.0-or-later, resources/data/patches_factory/Basses/Width.fxp
+Buggy Brass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Brassy.fxp
+Buggy Brass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Buggy Brass.fxp
+Crisp noise brass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Crisp Noise Brass.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/JX-10 Double Brass.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/OB-8 Jump.fxp
+Plasticbrass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Plastic Brass.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Reso Brassy.fxp
+Synth Brass 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Synth Brass 1.fxp
+Synth Brass 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Synth Brass 2.fxp
+Synth Brass 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Synth Brass 3.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Brass/Toto Brass.fxp
+Inharmonic Stab, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Inharmonic Stab.fxp
+Maj-Min Saw, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Maj-Min Saw.fxp
+Maj-Min Stab, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Maj-Min Stab.fxp
+Major 7, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Major 7 MkI.fxp
+Major 7 mk2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Major 7 MkII.fxp
+Minor 7, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Minor 7.fxp
+Minor chord retro stab, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Minor Chord Retro Stab.fxp
+Tek stab, Claes, GPL-3.0-or-later, resources/data/patches_factory/Chords/Tek Stab.fxp
+Aggero, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Aggero.fxp
+Alarm, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Alarm.fxp
+Aliens, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Aliens.fxp
+Bork, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Bork.fxp
+Busy, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Busy.fxp
+Chaotry, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Chaotry.fxp
+Crackling, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Crackling.fxp
+DTMF, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/DTMF.fxp
+Damage Dealer, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Damage Dealer.fxp
+Die-ie-ie, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Die-ie-ie.fxp
+Dishonest, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Dishonest.fxp
+Evil suckerseq, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Evil Sucker Seq.fxp
+Fireworks, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Fireworks.fxp
+Fry's holophoner, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Fry's Holophoner.fxp
+Geiger, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Geiger.fxp
+Harm, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Harm.fxp
+Healthcare, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Health Care.fxp
+Metalpluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Metal Pluck.fxp
+Radio noise, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Radio Noise.fxp
+Rather low, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Rather Low.fxp
+Space adventure 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Space Adventure 1.fxp
+Space adventure 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Space Adventure 2.fxp
+Space Cadet, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Space Cadet.fxp
+Spookyfish, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Spooky Fish.fxp
+Unsettler, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Unsettler.fxp
+Vinyl, Claes, GPL-3.0-or-later, resources/data/patches_factory/FX/Vinyl.fxp
+XG Stardust, EvilDragon, GPL-3.0-or-later, resources/data/patches_factory/FX/XG Stardust.fxp
+Artificial, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Artificial 1.fxp
+Artificial 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Artificial 2.fxp
+Church, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Church.fxp
+Circus, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Circus 1.fxp
+Circus 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Circus 2.fxp
+DX EP 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/DX EP.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Digi Harpsi.fxp
+Dirt, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Dirt.fxp
+EP, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/EP 1.fxp
+EP2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/EP 2.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Experiment.fxp
+House Organ, Arty, GPL-3.0-or-later, resources/data/patches_factory/Keys/House Organ.fxp
+Organ 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Organ 1.fxp
+Organ 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Organ 2.fxp
+Organ 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Organ 3.fxp
+Softsuit, Claes, GPL-3.0-or-later, resources/data/patches_factory/Keys/Soft Suitcase.fxp
+Acidofil, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Acidofil.fxp
+Agroculture, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Agroculture.fxp
+Asymptote, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Asymptote.fxp
+Bad childhood, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Bad Childhood.fxp
+Banjo remains, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Banjo Remains.fxp
+Banter, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Banter.fxp
+Bee, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Bee.fxp
+Bitten, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Bitten.fxp
+Boll, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Boll.fxp
+Broken one, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Broken One.fxp
+Butter, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Butter.fxp
+Caveman, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Caveman.fxp
+Cell, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Cell.fxp
+Chatter, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Chatter.fxp
+Classic lead 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Classic Lead 1.fxp
+Classic lead 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Classic Lead 2.fxp
+Classical, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Classical.fxp
+Clean Shit, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Clean Shit.fxp
+Condom, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Condom.fxp
+Cottage, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Cottage.fxp
+Cray, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Cray.fxp
+Crisp PWM, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Crisp PWM.fxp
+DNA Sequencer, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/DNA Sequencer.fxp
+Digi it, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Digi It.fxp
+Digi portalead, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Digi Portalead.fxp
+Distortionworks, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Distortionworks.fxp
+Dome, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Dome.fxp
+Duck and Cover, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Duck and Cover.fxp
+Eight, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Eight.fxp
+Etwas, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Etwas.fxp
+FM is growing on me, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/FM Is Growing On Me.fxp
+FM Rock, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/FM Rock.fxp
+Fairy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Fairy.fxp
+Flawed Science, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Flawed Science.fxp
+Fluff, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Fluff.fxp
+Formantpulse, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Formant Pulse.fxp
+Fuji, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Fuji.fxp
+Fundament, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Fundament.fxp
+fyllo dual, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Fyllo Dual.fxp
+Galliumarsenic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Gallium Arsenic.fxp
+Generic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Generic.fxp
+Glisslead, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Gliss Lead.fxp
+Harsh, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Harsh.fxp
+Harsher, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Harsher.fxp
+Hippo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Hippo.fxp
+Hof, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Hof.fxp
+In the distance, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/In The Distance.fxp
+Kilkenny, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Kilkenny.fxp
+Koala, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Koala 1.fxp
+Koala 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Koala 2.fxp
+Kurasu, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Kurasu.fxp
+Labcoat, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Labcoat.fxp
+Later, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Later.fxp
+Legoland, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Legoland.fxp
+Lera, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Lera.fxp
+Light, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Light.fxp
+Log Log, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Log Log.fxp
+Longstocking, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Long Stocking.fxp
+Markov, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Markov.fxp
+Moogy saw, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Moogy Saw.fxp
+Mosquito, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Mosquito.fxp
+Motion, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Motion.fxp
+Mundane, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Mundane.fxp
+Nastyfication, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Nastyfication.fxp
+Not nearly as harsh, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Not Nearly As Harsh.fxp
+Octavedodger, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Octave Dodger.fxp
+Oldest Trick in the Book MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Oldest Trick In The Book MW.fxp
+Organ Donor, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Organ Donor.fxp
+Owl, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Owl.fxp
+Panda, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Panda.fxp
+Pet, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Pet.fxp
+Phasepass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Phase Pass.fxp
+Photon, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Photon.fxp
+Play Nice, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Play Nice.fxp
+Probability, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Probability.fxp
+Qealchee, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Qealchee.fxp
+Quickbasic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Quick Basic.fxp
+Quirp, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Quirp.fxp
+Quiz, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Quiz.fxp
+Radon, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Radon.fxp
+Resofest 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Resofest 1.fxp
+Resofest 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Resofest 2.fxp
+Resofest 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Resofest 3.fxp
+Resofest 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Resofest 4.fxp
+Riemann, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Riemann.fxp
+Rough, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Rough.fxp
+Rundfunk-funk, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Rundfunk Funk.fxp
+Saw octaves, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Saw Octaves.fxp
+Scooped, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Scooped.fxp
+Screamlead, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Scream Lead.fxp
+Screamer, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Screamer.fxp
+Screamy verby, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Screamy Verby.fxp
+Semiclip, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Semi-clip.fxp
+Serial, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Serial.fxp
+Shanai, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Shanai.fxp
+Sharpish, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sharpish.fxp
+Sheep Clothing MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sheep Clothing MW.fxp
+Simple ATC, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Simple ATC.fxp
+Simpler times, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Simpler Times.fxp
+Sinlead, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sine Lead.fxp
+Sinesaw Acidish, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sine-Saw Acidish.fxp
+Smoothness World Cup, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Smoothness World Cup.fxp
+Smoothy Hollow, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Smoothy Hollow.fxp
+Somewhere MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Somewhere MW.fxp
+Square, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Square.fxp
+Squelch, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Squelch.fxp
+Squiggly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Squiggly.fxp
+Stepmother, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Stepmother.fxp
+Sweepy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sweepy.fxp
+Syncharmonics, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sync Harmonics.fxp
+Sync Lead 1A, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Sync Lead.fxp
+Synth Guitar, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Synth Guitar 1.fxp
+Synth Guitar 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Synth Guitar 2.fxp
+Talky MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Talky 1 MW.fxp
+Talky MW 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Talky 2 MW.fxp
+Tanktop, thynctank, GPL-3.0-or-later, resources/data/patches_factory/Leads/Tank Top.fxp
+Bassline (tight), Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Tight Bassline.fxp
+Tok, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Tok.fxp
+Tolk, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Tolk.fxp
+Triple, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Triple.fxp
+Turbosolo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Turbo Solo.fxp
+Turbo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Turbo.fxp
+Untamed, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Untamed.fxp
+UpDown, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Up Down.fxp
+Very chorus, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Very Chorus.fxp
+Violini Solo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Violini Solo.fxp
+Vocal lead, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Vocal Lead.fxp
+WG 01, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/WG 01.fxp
+Wombat, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Wombat.fxp
+Zerozeroone, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/Zero Zero One.fxp
+�computer, Claes, GPL-3.0-or-later, resources/data/patches_factory/Leads/µcomputer.fxp
+Baritonosaurus Saxus, Fred Cormier, GPL-3.0-or-later, resources/data/patches_factory/MPE/Baritonosaurus Saxus.fxp
+Bloom, Fred Cormier, GPL-3.0-or-later, resources/data/patches_factory/MPE/Bloom.fxp
+Coteaux du Giennois, Fred Cormier, GPL-3.0-or-later, resources/data/patches_factory/MPE/Coteaux du Giennois.fxp
+Lead with a Bell Attack, baconpaul, GPL-3.0-or-later, resources/data/patches_factory/MPE/Lead With A Bell Attack.fxp
+Moving Day in the Caves, baconpaul, GPL-3.0-or-later, resources/data/patches_factory/MPE/Moving Day In The Caves.fxp
+Pad Plink n Move, baconpaul, GPL-3.0-or-later, resources/data/patches_factory/MPE/Pad Plink 'n' Move.fxp
+Sticky, Fred Cormier, GPL-3.0-or-later, resources/data/patches_factory/MPE/Sticky.fxp
+The Elephant Told You, Fred Cormier, GPL-3.0-or-later, resources/data/patches_factory/MPE/The Elephant Told You.fxp
+The Shoebox, Fred Cormier, GPL-3.0-or-later, resources/data/patches_factory/MPE/The Shoebox.fxp
+Alias pornography, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Alias Pornography.fxp
+Assymetry 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Assymetry.fxp
+Bell pad, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Bell Pad.fxp
+Bells and Sweep, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Bells and Sweep.fxp
+Bright, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Bright.fxp
+Burden, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Burden.fxp
+Canadians, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Canadians.fxp
+Choirpad thing, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Choir Pad Thing.fxp
+Chowning, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Chowning.fxp
+Communication, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Communication.fxp
+Computers in Space, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Computers In Space.fxp
+Death to Gator, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Death To Gator.fxp
+Distant, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Distant.fxp
+Distorted Choir 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Distorted Choir 1.fxp
+Distorted Choir 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Distorted Choir 2.fxp
+Endgame, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Endgame.fxp
+FM Pad, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/FM Pad.fxp
+Flux capacitor, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Flux Capacitor.fxp
+Formants MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Formants MW.fxp
+Ghost pad, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Ghost Pad.fxp
+Gliss movement, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Gliss Movement.fxp
+Growth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Growth.fxp
+Harmonics sweep, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Harmonic Sweep.fxp
+HarshSaw, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Harsh Saw.fxp
+Hmm..., Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Hmm....fxp
+Legacy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Legacy.fxp
+Louder, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Louder.fxp
+Buggy Brass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/MKS-70 Warm Pad.fxp
+MW pulsating, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/MW Pulsating.fxp
+Moody statement, Macc, GPL-3.0-or-later, resources/data/patches_factory/Pads/Moody Statement.fxp
+Newton was evil, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Newton Was Evil.fxp
+Ooh, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Ooh.fxp
+Pad 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 1.fxp
+Pad 2 MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 2 MW.fxp
+Pad 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 3.fxp
+Pad 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 4.fxp
+Pad 5, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 5.fxp
+Pad 6, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 6.fxp
+Pad 7, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 7.fxp
+Pad 8, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Pad 8.fxp
+Primes, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Primes.fxp
+Retrochoir, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Retro Choir.fxp
+Ringing, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Ringing.fxp
+Robochoir 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Robochoir 1.fxp
+Robochoir 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Robochoir 2.fxp
+Safety, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Safety.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Sawteeth.fxp
+Semiconductor, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Semiconductor.fxp
+Semihaunt, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Semihaunt.fxp
+Smoothdist, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Smooth Dist.fxp
+Sparkly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Sparkly.fxp
+Sprinkly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Sprinkly.fxp
+Still, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Still.fxp
+Stretch, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Stretch.fxp
+Subtle Comb Strings, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Subtle Comb Strings.fxp
+Sunday, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Sunday.fxp
+Super, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Super.fxp
+Synth Choir MW O-Ah, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Synth Choir MW O-Ah.fxp
+Verb Pad, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Verb Pad.fxp
+Well, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Well.fxp
+Winter warmer, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Winter Warmer.fxp
+Worried, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Worried.fxp
+Xbox, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Xbox 1.fxp
+Xbox 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Xbox 2.fxp
+Yeti funeral, Claes, GPL-3.0-or-later, resources/data/patches_factory/Pads/Yeti Funeral.fxp
+Drum 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Drum One.fxp
+Kick 909ish, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Kick 909ish.fxp
+Kick Tech 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Kick Tech 1.fxp
+Kick tech 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Kick Tech 2.fxp
+SnareTight, Taron, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Snare Tight.fxp
+Synthom 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Synth Tom 1.fxp
+Synthom 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Synth Tom 2.fxp
+Synthom 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Synth Tom 3.fxp
+Verber, Claes, GPL-3.0-or-later, resources/data/patches_factory/Percussion/Verber.fxp
+80s Gliss, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/80s Gliss.fxp
+Acme 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/ACME.fxp
+Agropop, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Agropop.fxp
+Ambient E-Guitar, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Ambient E-Guitar.fxp
+Artificial, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Artificial.fxp
+Assymetry, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Asymmetry.fxp
+Battered Beauty, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Battered Beauty.fxp
+Bell 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Bell 1.fxp
+Bell 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Bell 2.fxp
+Belle, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Belle.fxp
+Bite, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Bite.fxp
+Blekinge, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Blekinge.fxp
+Brut de Bollebygd, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Brut de Bollebygd.fxp
+CLRKSWRD, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/CLRKSWRD.fxp
+Clean, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Clean.fxp
+Combpluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Comb Pluck.fxp
+Convex, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Convex.fxp
+Cuto, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Cuto.fxp
+Delaydancer, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Delay Dancer.fxp
+Delay pops 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Delay Pops 1.fxp
+Delay pops 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Delay Pops 2.fxp
+Delay pops 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Delay Pops 3.fxp
+Delay pops 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Delay Pops 4.fxp
+Delay pops 5, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Delay Pops 5.fxp
+Diamonds, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Diamonds.fxp
+EGuitar, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/E-Guitar.fxp
+East, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/East.fxp
+Enhanced Forest, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Enhanced Forest.fxp
+FM pluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/FM Pluck.fxp
+FM poops, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/FM Poops.fxp
+Falling Down, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Falling Down.fxp
+Fantasy Bell, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Fantasy Bell.fxp
+Fluortant, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Fluortant.fxp
+Fog, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Fog.fxp
+Forever, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Forever.fxp
+Freedom Fries, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Freedom Fries.fxp
+Friendly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Friendly.fxp
+Frog, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Frog.fxp
+Glisspluck distorted, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Gliss Pluck Distorted.fxp
+Glisspluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Gliss Pluck.fxp
+Good childhood, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Good Childhood.fxp
+Gt1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Guitar.fxp
+Half FM, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Half FM.fxp
+Happy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Happy.fxp
+Harmonics 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Harmonics 1.fxp
+Harmonics 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Harmonics 2.fxp
+Hasselhoff, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Hasselhoff.fxp
+Hybrid 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Hybrid 1.fxp
+Hybrid 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Hybrid 2.fxp
+Icebreaker, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Icebreaker.fxp
+Late Fall, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Late Fall.fxp
+Light 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Light 1.fxp
+Light 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Light 2.fxp
+Lighter, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Lighter.fxp
+Lil' Exploders, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Lil' Exploders.fxp
+Lofipluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Lo-Fi Pluck.fxp
+MW morph, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/MW Morph.fxp
+Magic musicbox, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Magic Music Box.fxp
+Magical Guitar, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Magical Guitar.fxp
+Man machine, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Man Machine.fxp
+Messy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Messy.fxp
+Metallic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Metallic.fxp
+Mol, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Mol.fxp
+Molusk, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Mollusk.fxp
+Mr Sparkle, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Mr. Sparkle.fxp
+Mystic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Mystic.fxp
+Nice pluck 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Nice Pluck 1.fxp
+Nice pluck 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Nice Pluck 2.fxp
+Nice pluck 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Nice Pluck 3.fxp
+Nice pluck 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Nice Pluck 4.fxp
+Nice pluck 5, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Nice Pluck 5.fxp
+Nolla, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Nolla.fxp
+Norrland, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Norrland.fxp
+Piano remains 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Piano Remains 1.fxp
+Piano remains 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Piano Remains 2.fxp
+Pie, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Pie.fxp
+Pinkerton Tinfurter, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Pinkerton Tinfurter.fxp
+Pol Pot, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Pol Pot.fxp
+Pulsar, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Pulsar.fxp
+Pulsii, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Pulsii.fxp
+Pure square, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Pure Square.fxp
+Retrofit, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Retrofit.fxp
+Reverend B, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Reverend B.fxp
+Rutherford Menskin MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Rutherford Menskin MW.fxp
+Saw pluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Saw Pluck.fxp
+Scrapepluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Scrape Pluck.fxp
+Sharpness, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Sharpness.fxp
+Simple PW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Simple PW.fxp
+Simple Waveguide, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Simple Waveguide.fxp
+Sinus Verby Pops, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Sinus Verby Pops.fxp
+Snap, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Snap.fxp
+Soft Space Oboe Pops, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Soft Space Oboe Pops.fxp
+Softsyncsaw, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Soft Sync Saw.fxp
+Soift, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Soift.fxp
+Spell, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Spell.fxp
+Squareblinks, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Square Blinks.fxp
+Squarepop, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Square Pop.fxp
+Syncecho, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Sync Echo.fxp
+Sync pluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Sync Pluck.fxp
+Syncsquare pluck, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Sync Square Pluck.fxp
+That Comb Magic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/That Comb Magic.fxp
+The 1980s, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/The 1980s.fxp
+Thingamajob, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Thingamajob.fxp
+Tinker, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Tinker.fxp
+Trancy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Trancy.fxp
+Ultra Violet, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Ultra Violet.fxp
+VHS Soundtrack, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/VHS Soundtrack.fxp
+Wire MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Wire MW.fxp
+Wire, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Wire.fxp
+Woody 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/Woody.fxp
+You Fairy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Plucks/You Fairy.fxp
+1804, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/1804.fxp
+Ahhpolly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ahh Polly.fxp
+Analyse, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Analyse.fxp
+Anthemish 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Anthemish 1.fxp
+Anthemish 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Anthemish 2.fxp
+Anthemish 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Anthemish 3.fxp
+Bolibompa, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Bolibompa.fxp
+Boss, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Boss.fxp
+Call, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Call.fxp
+Concave, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Concave.fxp
+Dirty Hole, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Dirty Hole.fxp
+Disturbing Resonance, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Disturbing Resonance.fxp
+Embrrass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Embarrass.fxp
+Eyan, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Eyan.fxp
+FM Poly 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/FM Poly.fxp
+Failure, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Failure.fxp
+Fastpoly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Fast Poly.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Fat Curtis.fxp
+FiltMod, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Filter Mod.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Filter Sweep.fxp
+Fonk, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Fonk.fxp
+Formant Sweep, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Formant Sweep.fxp
+Fun with Feedback, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Fun With Feedback.fxp
+Gentle, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Gentle.fxp
+Havoc, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Havoc.fxp
+Hombre, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Hombre.fxp
+Hugeness, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Hugeness.fxp
+Instant Coffee PWM, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Instant Coffee PWM.fxp
+Japanese Space-ulation Wheel, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Japanese Space-ulation Wheel.fxp
+Japanese Unison, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Japanese Unison.fxp
+Jim, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Jim.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Juno-60 Strings.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Jupiter-8.fxp
+Keep em coming, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Keep 'em Coming.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Korg Triton.fxp
+Larger, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Larger.fxp
+Licht, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Licht.fxp
+MG, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/MG.fxp
+MacLaurin, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/MacLaurin.fxp
+Megamega, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Mega Mega.fxp
+Megasynth 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Megasynth 1.fxp
+Megasynth 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Megasynth 2.fxp
+Megasynth 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Megasynth 3.fxp
+Megasynth 4, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Megasynth 4.fxp
+Melon, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Melon.fxp
+Messy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Messy.fxp
+Metalchonk, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Metal Chonk.fxp
+Noisetone, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Noise Tone.fxp
+Notched Saws, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Notched Saws.fxp
+Buggy Brass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Oberheim Dreams.fxp
+Oiro, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Oiro.fxp
+Ol' Sampler, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ol' Sampler.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Old Square.fxp
+Oldie, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Oldie.fxp
+PPG Choir, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/PPG Choir.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/PPG Dreams.fxp
+PWM avenger, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/PWM Avenger.fxp
+Past Tense, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Past Tense.fxp
+Phasey 01, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Phasey.fxp
+Play Louder, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Play Louder.fxp
+Ploppy, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ploppy.fxp
+Poly Ahs, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Poly Ahhs.fxp
+Poly Lala, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Poly Lala.fxp
+Buggy Brass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Polymoog.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Prophet VS.fxp
+Quantization Choice, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Quantization Choice.fxp
+Quasi, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Quasi.fxp
+Quote, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Quote.fxp
+Ralph, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ralph.fxp
+Reset, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Reset.fxp
+Retrofit, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Retrofit.fxp
+Retrograde, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Retrograde.fxp
+Rez, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Rez.fxp
+Ringsweep, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ring Sweep.fxp
+Ringo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ringo.fxp
+Ruler, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Ruler.fxp
+Rusty, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Rusty.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Separate Ways.fxp
+Serious Distortion, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Serious Distortion.fxp
+Shenanigans, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Shenanigans.fxp
+Simplistic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Simplistic.fxp
+Sinesaw7, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Sine Saw 7.fxp
+Sinesaw, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Sine Saw.fxp
+Sizzling sweep, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Sizzling Sweep.fxp
+Skatteverket, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Skatteverket.fxp
+Slowpoly MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Slow Poly MW.fxp
+Smooth stabs, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Smooth Stabs.fxp
+Space FM, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Space FM.fxp
+Spacematron, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Spacematron.fxp
+Spik, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Spik.fxp
+Stepportamento, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Step Portamento.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Super Jupiter.fxp
+Taikonaut, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Taikonaut.fxp
+Tarnce, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Tarnce.fxp
+Thynchronization, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Thynchronization.fxp
+Uni 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Uni 1.fxp
+Uni 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Uni 2.fxp
+Unisaw FB, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Uni Saw FB.fxp
+Vel2Cutoff, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Vel 2 Cutoff.fxp
+Violini Poly, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Violini Poly.fxp
+Waver, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Waver.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Xpander 1.fxp
+Sawteeth, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Xpander 2.fxp
+Zizzly Saw, Claes, GPL-3.0-or-later, resources/data/patches_factory/Polysynths/Zizzly Saw.fxp
+Acid Seq 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Acid Seq 1.fxp
+Acid Seq 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Acid Seq 2.fxp
+Acid Seq 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Acid Seq 3.fxp
+Barrelish, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Barrelish.fxp
+Bell Seq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Bell Seq.fxp
+Bit Seq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Bit Seq.fxp
+Burial Ground, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Burial Ground.fxp
+Calm, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Calm.fxp
+Combseq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Comb Seq.fxp
+Damn aliens, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Damn Aliens.fxp
+Distorted Glassyish Seq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Distorted Glassy Seq.fxp
+Evilish, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Evilish.fxp
+FB Seq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/FB Seq.fxp
+FM Motion Sweep, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/FM Motion Sweep.fxp
+FM Seq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/FM Seq.fxp
+Fifthseq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Fifth Seq.fxp
+Filter buildup, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Filter Buildup.fxp
+Foldseq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Fold Sseq.fxp
+Game on 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Game On 1.fxp
+Game on 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Game On 2.fxp
+Game on 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Game On 3.fxp
+Gatechord, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Gate Chord.fxp
+Hovercar championship, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Hovercar Championship.fxp
+I want to get well, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/I Want To Get Well.fxp
+Madness, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Madness.fxp
+Multiseq 01, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Multi Seq.fxp
+Noisebass, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Noise Bass.fxp
+Noise seq 01, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Noise Seq.fxp
+Octave Arp, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Octave Arp.fxp
+One Key Wonder, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/One Key Wonder.fxp
+Phase 3, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Phase 1.fxp
+Phase 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Phase 2.fxp
+Retrig Me, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Retrig Me.fxp
+Ripping Sequence, EvilDragon, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Ripping Sequence.fxp
+S&H Classic, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/S&H Classic.fxp
+Sq 1234, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Seq 1234.fxp
+Sin sequencer 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Sine Sequencer 1.fxp
+Stepphaser, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Step Phaser.fxp
+Sync acident, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Sync Accident.fxp
+Sync Arp, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Sync Arp.fxp
+Tableseq, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Table Seq.fxp
+Tyskland, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Tyskland.fxp
+Wabbit MW, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Wabbit MW.fxp
+Waveseq 01, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/Wavesequence 01.fxp
+When good combs go bad, Claes, GPL-3.0-or-later, resources/data/patches_factory/Sequences/When Good Combs Go Bad.fxp
+Bass+Drums, Claes, GPL-3.0-or-later, resources/data/patches_factory/Splits/Bass+Drums.fxp
+Future Split, Claes, GPL-3.0-or-later, resources/data/patches_factory/Splits/Future Split.fxp
+Game on 4 MW split, Claes, GPL-3.0-or-later, resources/data/patches_factory/Splits/Game On 4 MW Split.fxp
+Sine Sequencer 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Splits/Sine Sequencer 2.fxp
+Split personality, Claes, GPL-3.0-or-later, resources/data/patches_factory/Splits/Split Personality.fxp
+Audio In Left Osc 1 + Right Osc 2, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Audio In Left Osc 1 + Right Osc 2.fxp
+Audio In Left Scene A + Right Scene B, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Audio In Left Scene A + Right Scene B.fxp
+Audio In Mono Osc 1, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Audio In Mono Osc 1.fxp
+Audio In Stereo Osc 1, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Audio In Stereo Osc 1.fxp
+Init Arpeggiator, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Arpeggiator.fxp
+Init Duophonic, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Duophonic.fxp
+Init Env Per Osc, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Env Per Osc.fxp
+Init Experimental, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Experimental.fxp
+Init FM2, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init FM2.fxp
+Init Karplus-Strong, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Karplus-Strong.fxp
+Init Modern, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Modern.fxp
+Init Paraphonic, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Paraphonic.fxp
+Init Saw, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Saw.fxp
+Init Sine, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Sine.fxp
+Init Square, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Square.fxp
+Init Wavetable, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Templates/Init Wavetable.fxp
+01 A Simple Formula, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/01 A Simple Formula.fxp
+02 Interacting With LFO Parameters, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/02 Interacting With LFO Parameters.fxp
+03 The Init Function And State, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/03 The Init Function And State.fxp
+04 Vector Valued Formulae, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/04 Vector Valued Formulae.fxp
+05 The Envelope And Its Parameters, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/05 The Envelope And Its Parameters.fxp
+06 Macros And Voice Parameters, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/06 Macros And Voice Parameters.fxp
+07 The Prelude, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/07 The Prelude.fxp
+08 Quis Modulatiet Ipsos Modulates, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/08 Quis Modulatiet Ipsos Modulates.fxp
+09 Example - Crossfading Oscillators, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/09 Example - Crossfading Oscillators.fxp
+10 Example - Both Time And Space, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/10 Example - Both Time And Space.fxp
+11 Example - Reich - Piano Phase, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/11 Example - Reich - Piano Phase.fxp
+12 A Slew Limiter, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/12 A Slew Limiter.fxp
+13 Duophony, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/13 Duophony.fxp
+14 Portamento Using The Shared Table, Surge Synth Team, GPL-3.0-or-later, resources/data/patches_factory/Tutorials/Formula Modulator/14 Portamento Using The Shared Table.fxp
+Noise, Claes, GPL-3.0-or-later, resources/data/patches_factory/Vocoder/Noise.fxp
+Pop, Claes, GPL-3.0-or-later, resources/data/patches_factory/Vocoder/Pop.fxp
+Solo, Claes, GPL-3.0-or-later, resources/data/patches_factory/Vocoder/Solo.fxp
+Clarinet, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Clarinet.fxp
+Cyberflute, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Cyber Flute.fxp
+Dreamy flutee, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Dreamy Flute.fxp
+Fake ethno, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Fake Ethno.fxp
+Flute 1, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Flute 1.fxp
+Flute 2, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Flute 2.fxp
+Low, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Low.fxp
+Tragic winds, Claes, GPL-3.0-or-later, resources/data/patches_factory/Winds/Tragic Winds.fxp

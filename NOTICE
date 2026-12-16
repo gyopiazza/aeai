@@ -12,3 +12,15 @@ Dataset if you redistribute converted groove examples.
 
 The legacy JSONL files under data/raw/legacy were generated in this project.
 Synthetic plugin, mix, and music examples are original to this project.
+
+Helm factory presets
+Most files under data/raw/helm are CC BY 4.0 patches from https://github.com/mtytel/helm.
+Five bass patches by Cris Owl Alvarez in that bank are GPL-3.0-or-later.
+See data/raw/helm/CREDITS.txt.
+
+Surge XT factory patches
+data/raw/surge/patches.jsonl is derived from the Surge XT factory bank
+(resources/data/patches_factory) at https://github.com/surge-synthesizer/surge,
+GPL-3.0-or-later. The license text is data/raw/surge/LICENSE.
+That directory is not covered by the MIT license above.
+Third-party Surge banks and wavetable audio are not included.
