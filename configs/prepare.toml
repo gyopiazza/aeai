@@ -1,0 +1,15 @@
+seed = 17
+bindings_per_episode = 3
+holdout_bindings = 2
+canonical_fraction = 0.08
+holdout_fraction = 0.10
+val_fraction = 0.05
+legacy = true
+plugin_episodes = 800
+music_episodes = 1000
+mix_episodes = 600
+groove = true
+groove_train = 400
+groove_validation = 40
+groove_test = 40
+max_per_source = 0

@@ -1,0 +1,25 @@
+# Swap the checkpoint here. It must stay at or under max_parameters.
+# tool_format "auto" uses MiniCPM XML for MiniCPM names, and a JSON calls
+# object for anything else.
+model_name = "openbmb/MiniCPM5-1B"
+max_parameters = 2000000000
+tool_format = "auto"
+quantization = "auto"
+precision = "auto"
+lora_r = 16
+lora_alpha = 32
+lora_dropout = 0.05
+learning_rate = 0.0002
+num_train_epochs = 2
+per_device_train_batch_size = 1
+gradient_accumulation_steps = 8
+max_length = 2048
+warmup_ratio = 0.03
+logging_steps = 10
+save_steps = 200
+eval_steps = 200
+output_dir = "runs/default"
+train_file = "data/processed/train.jsonl"
+val_file = "data/processed/val.jsonl"
+seed = 17
+report_to = "none"
