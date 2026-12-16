@@ -1,0 +1,226 @@
+Azpex Serum banks supplied from a local preset folder.
+Serum 1 files were .fxp. Serum 2 files were .SerumPreset.
+Menus seen in the Serum 1 files: Serum Bank Vol 1, Ultraviolet, Serum Bank V2, Serum Bank IV.
+These lines are parameter extracts only. Wavetable audio is not included.
+The presets are commercial. This directory is not covered by the MIT license at the repository root.
+
+808 - all you need, azpex, Serum 2, Wavetable, Embedded-Data, Mono, BASS/808 - all you need.SerumPreset
+808 - Crxp, Azpex, Serum, Serum Banl Vol 1, BASS/808 - Crxp.fxp
+808 - Earth, Azpex, Serum, Serum Bank Vol 1, BASS/808 - Earth.fxp
+808 - Tape, Azpex, Serum, Serum Bank Vol 1, BASS/808 - Tape.fxp
+BASS -  TRIGGER, AZPEX, Serum, SERUM BANK IV, BASS/BASS -  TRIGGER.fxp
+Bass - 80s, Azpex, Serum, Serum Bank Vol 1, BASS/Bass - 80s.fxp
+bass - better, azpex, Serum 2, Wavetable, Embedded-Data, Poly, BASS/bass - better.SerumPreset
+Bass - Brasil, Azpex, Serum, Serum Bank Vol 1, BASS/Bass - Brasil.fxp
+BASS - CALIBRE, AZPEX, Serum, SERUM BANK V2, BASS/BASS - CALIBRE.fxp
+bass - clean reese, azpex, Serum 2, Wavetable, Embedded-Data, Mono, BASS/bass - clean reese.SerumPreset
+BASS - CLEAN WAY, AZPEX, Serum, ULTRAVIOLET, BASS/BASS - CLEAN WAY.fxp
+Bass - Clean, Azpex, Serum, Serum Bank Vol 1, BASS/Bass - Clean.fxp
+BASS - DEEP GRIND, AZPEX, Serum, murda, BASS/BASS - DEEP GRIND.fxp
+bass - down, azpex, Serum 2, Wavetable, Mono, BASS/bass - down.SerumPreset
+BASS - ELIXIR, AZPEX, Serum, much better, BASS/BASS - ELIXIR.fxp
+BASS - EVIL, AZPEX, Serum, SERUM BANK V2, BASS/BASS - EVIL.fxp
+bass - feel, azpex, Serum 2, Wavetable, Embedded-Data, Poly, BASS/bass - feel.SerumPreset
+BASS - FOX, AZPEX, Serum, k, BASS/BASS - FOX.fxp
+BASS - FRESH, AZPEX, Serum, ULTRAVIOLET, BASS/BASS - FRESH.fxp
+BASS - GO FOR IT, AZPEX, Serum, YK  THIS IS THE REAL ONE, BASS/BASS - GO FOR IT.fxp
+BASS - HIGH, AZPEX, Serum, COOL, BASS/BASS - HIGH.fxp
+bass - lie, azpex, Serum 2, Wavetable, Multisample, Mono, BASS/bass - lie.SerumPreset
+bass - lies, azpex, Serum 2, Wavetable, Mono, BASS/bass - lies.SerumPreset
+BASS - LONELY, AZPEX, Serum, SERUM BANK V2, BASS/BASS - LONELY.fxp
+BASS - LUCKY, AZPEX, Serum, SERUM BANK IV, BASS/BASS - LUCKY.fxp
+BASS - MATRIX, AZPEX, Serum, SERUM BANK V2, BASS/BASS - MATRIX.fxp
+BASS - MIX ME BETTER!, AZPEX, Serum, ULTRAVIOLET, BASS/BASS - MIX ME BETTER!.fxp
+bass - nothing, azpex, Serum 2, Wavetable, Embedded-Data, Poly, BASS/bass - nothing.SerumPreset
+BASS - PLUCKY, Azpex, Serum, SERUM BANK IV, BASS/BASS - PLUCKY.fxp
+BASS - REESE, AZPEX, Serum, SERUM BANK V2, BASS/BASS - REESE.fxp
+BASS - ROAR, AZPEX, Serum, ULTRAVIOLET, BASS/BASS - ROAR.fxp
+BASS - ROLEX, AZPEX, Serum, ULTRAVIOLET, BASS/BASS - ROLEX.fxp
+BASS - SLAP HOUSE SHIT, AZPEX, Serum, SERUM BANK V2, BASS/BASS - SLAP HOUSE SHIT.fxp
+BASS - TAP THAT, AZPEX, Serum, MHMMM, BASS/BASS - TAP THAT.fxp
+BASS - TIER, AZPEX, Serum, idk, BASS/BASS - TIER.fxp
+BASS - TRICK, Azpex, Serum, SERUM BANK IV, BASS/BASS - TRICK.fxp
+BASS - TRILL, AZPEX, Serum, murda, BASS/BASS - TRILL.fxp
+bass - tuff, azpex, Serum 2, Wavetable, Embedded-Data, Poly, BASS/bass - tuff.SerumPreset
+BASS - VALHALLA, AZPEX, Serum, parallel, BASS/BASS - VALHALLA.fxp
+BASS - VENOM, AZPEX, Serum, SERUM BANK IV, BASS/BASS - VENOM.fxp
+BASS - VIBEZ, AZPEX, Serum, VIBEZZ, BASS/BASS - VIBEZ.fxp
+Bell - Crxss, Azpex, Serum, Serum Bank Vol 1, BELL/Bell - Crxss.fxp
+BELL - CURSE, AZPEX, Serum, SERUM BANK IV, BELL/BELL - CURSE.fxp
+BELL - DEREK, AZPEX, Serum, SERUM BANK V2, BELL/BELL - DEREK.fxp
+BELL - DEVIL, AZPEX, Serum, WHISPERS, BELL/BELL - DEVIL.fxp
+BELL - DREAM, AZPEX, Serum, SERUM BANK IV, BELL/BELL - DREAM.fxp
+BELL - DRIP, AZPEX, Serum, SERUM BANK IV, BELL/BELL - DRIP.fxp
+BELL - ENERGY, AZPEX, Serum, QUANTUM V2, BELL/BELL - ENERGY.fxp
+Bell - Feel, Azpex, Serum, Serum Bank Vol 1, BELL/Bell - Feel.fxp
+BELL - FLY, AZPEX, Serum, SERUM BANK IV, BELL/BELL - FLY.fxp
+BELL - HOARSE, AZPEX, Serum, SERUM BANK IV, BELL/BELL - HOARSE.fxp
+Bell - Hype, Azpex, Serum, Serum Bank Vol 1, BELL/Bell - Hype.fxp
+BELL - OUT, AZPEX, Serum, cut, BELL/BELL - OUT.fxp
+BELL - QUANTUM, AZPEX, Serum, SERUM BANK V2, BELL/BELL - QUANTUM.fxp
+Bell - Real Trap, Azpex, Serum, Serum Bank Vol 1, BELL/Bell - Real Trap.fxp
+Bell - Sweety, Azpex, Serum, Serum Bank Vol 1, BELL/Bell - Sweety.fxp
+BELL - TABLE, AZPEX, Serum, SERUM BANK V2, BELL/BELL - TABLE.fxp
+Bell - Trouble, Azpex, Serum, Serum Bank Vol 1, BELL/Bell - Trouble.fxp
+Drums - Boost Ur Kick, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Boost Ur Kick.fxp
+Drums - Clap, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Clap.fxp
+Drums - Drill Hi Hat, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Drill Hi Hat.fxp
+Drums - Hi Hat II, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Hi Hat II.fxp
+Drums - Hi Hat, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Hi Hat.fxp
+Drums - Kick - EDM, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Kick - EDM.fxp
+Drums - Rim Shot, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Rim Shot.fxp
+Drums - Snare, Azpex, Serum, Serum Bank Vol 1, DRUMS/Drums - Snare.fxp
+KEY - ALIEN, AZPEX, Serum, ULTRAVIOLET SERUM BANK, KEYS/KEY - ALIEN.fxp
+KEY - ALL EYEZ ON ME, AZPEX, Serum, ULTRAVIOLET, KEYS/KEY - ALL EYEZ ON ME.fxp
+key - all i need, azpex, Serum 2, Wavetable, Embedded-Data, Poly, KEYS/key - all i need.SerumPreset
+Key - Angel, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Angel.fxp
+KEY - BALANCE, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - BALANCE.fxp
+KEY - BELIEVE, AZPEX, Serum, num inte umquam ante credidisti?, KEYS/KEY - BELIEVE.fxp
+KEY - BIPOLAR, AZPEX, Serum, SERUM BANK IV, KEYS/KEY - BIPOLAR.fxp
+Key - Brxken, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Brxken.fxp
+Key - Cartoon, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Cartoon.fxp
+KEY - CHAOS, AZPEX, Serum, SERUM BANK IV, KEYS/KEY - CHAOS.fxp
+Key - Chill, Azpex, Serum, Serum  Bank Vol 1, KEYS/Key - Chill.fxp
+KEY - CLONE, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - CLONE.fxp
+KEY - COLD HEART, AZPEX, Serum, SERUM BANK IV, KEYS/KEY - COLD HEART.fxp
+KEY - CRANBERRY, AZPEX, Serum, ., KEYS/KEY - CRANBERRY.fxp
+key - day by day, azpex, Serum 2, Wavetable, Multisample, Poly, KEYS/key - day by day.SerumPreset
+key - destiny, azpex, Serum 2, Wavetable, Spectral, Embedded-Data, Poly, KEYS/key - destiny.SerumPreset
+Key - Dream, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Dream.fxp
+key - earth, azpex, Serum 2, Wavetable, Sample, Embedded-Data, Poly, KEYS/key - earth.SerumPreset
+KEY - FALLIN, AZPEX, Serum, ULTRAVIOLET, KEYS/KEY - FALLIN.fxp
+Key - Fear, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Fear.fxp
+key - feel, azpex, Serum 2, Wavetable, Poly, KEYS/key - feel.SerumPreset
+key - flashback, azpex, Serum 2, Wavetable, Embedded-Data, Poly, KEYS/key - flashback.SerumPreset
+KEY - FRESH, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - FRESH.fxp
+KEY - FULL, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - FULL.fxp
+key - glow, azpex, Serum 2, Wavetable, Poly, KEYS/key - glow.SerumPreset
+key - gone, azpex, Serum 2, Wavetable, Spectral, Poly, KEYS/key - gone.SerumPreset
+KEY - HOTBOX, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - HOTBOX.fxp
+Key - Hxspital, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Hxspital.fxp
+key - it's just a dream, azpex, Serum 2, Wavetable, Granular, Poly, KEYS/key - it's just a dream.SerumPreset
+key - it's reality, azpex, Serum 2, Wavetable, Poly, KEYS/key - it's reality.SerumPreset
+KEY - LIFE, AZPEX, Serum, life is being life, KEYS/KEY - LIFE.fxp
+Key - Like Flute, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Like Flute.fxp
+Key - Like Guitar, Azpex, Serum, Serum Bank Vol 1, KEYS/Key - Like Guitar.fxp
+KEY - LOFI VIBEZ, AZPEX, Serum, SERUM BANK IV, KEYS/KEY - LOFI VIBEZ.fxp
+KEY - LONELY NIGHTS, AZPEX, Serum, ULTRAVIOLET, KEYS/KEY - LONELY NIGHTS.fxp
+KEY - LONELY, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - LONELY.fxp
+KEY - LOST IN SPACE, AZPEX, Serum, ULTRAVIOLET, KEYS/KEY - LOST IN SPACE.fxp
+key - lost time, azpex, Serum 2, Wavetable, Multisample, Poly, KEYS/key - lost time.SerumPreset
+key - lost, azpex, Serum 2, Wavetable, Multisample, Poly, KEYS/key - lost.SerumPreset
+KEY - LULLABY, AZPEX, Serum, SERUM BANK IV, KEYS/KEY - LULLABY.fxp
+key - lust, azpex, Serum 2, Wavetable, Sample, Embedded-Data, Poly, KEYS/key - lust.SerumPreset
+key - night, azpex, Serum 2, Wavetable, Multisample, Poly, KEYS/key - night.SerumPreset
+key - old feelings, azpex, Serum 2, Wavetable, Poly, KEYS/key - old feelings.SerumPreset
+key - paradise, azpex, Serum 2, Wavetable, Multisample, Poly, KEYS/key - paradise.SerumPreset
+key - rain, azpex, Serum 2, Wavetable, Multisample, Poly, KEYS/key - rain.SerumPreset
+KEY - RETHINK, AZPEX, Serum, rethink, KEYS/KEY - RETHINK.fxp
+KEY - RHODES, AZPEX, Serum, ULTRAVIOLET, KEYS/KEY - RHODES.fxp
+KEY - SPAZ, SERUM, Serum, ULTRAVIOLET, KEYS/KEY - SPAZ.fxp
+KEY - STORM, AZPEX, Serum, SERUM BANK IV, KEYS/KEY - STORM.fxp
+KEY - THREAT, AZPEX, Serum, threat, KEYS/KEY - THREAT.fxp
+key - top lofi, azpex, Serum 2, Wavetable, Sample, Poly, KEYS/key - top lofi.SerumPreset
+KEY - TROUBLES, AZPEX, Serum, ULTRAVIOLET, KEYS/KEY - TROUBLES.fxp
+KEY - TWIST, AZPEX, Serum, SERUM BANK V2, KEYS/KEY - TWIST.fxp
+key - wine, azpex, Serum 2, Wavetable, Spectral, Embedded-Data, Poly, KEYS/key - wine.SerumPreset
+KEYS - DREAMS, AZPEX, Serum, :))), KEYS/KEYS - DREAMS.fxp
+KEYS - FLY HIGH, AZPEX, Serum, OFF, KEYS/KEYS - FLY HIGH.fxp
+KEYS - LIGHT, AZPEX, Serum, PURE, KEYS/KEYS - LIGHT.fxp
+KEYS - LONELY V2, AZPEX, Serum, YOU LOOK LONELY, KEYS/KEYS - LONELY V2.fxp
+KEYS - OXYGEN, AZPEX, Serum, freshhh, KEYS/KEYS - OXYGEN.fxp
+KEYS - PRIME, AZPEX, Serum, LESSGOO, KEYS/KEYS - PRIME.fxp
+KEYS - WATER, AZPEX, Serum, GO TO SLEEP, KEYS/KEYS - WATER.fxp
+LEAD - CJ, AZPEX, Serum, SERUM BANK V2, LEADS/LEAD - CJ.fxp
+LEAD - DANCIN IN THE DESERT, AZPEX, Serum, ULTRAVIOLET, LEADS/LEAD - DANCIN IN THE DESERT.fxp
+LEAD - ELIXIR, AZPEX, Serum, wha in the hell, LEADS/LEAD - ELIXIR.fxp
+LEAD - FAKE FLUTE, AZPEX, Serum, SERUM BANK V2, LEADS/LEAD - FAKE FLUTE.fxp
+LEAD - I PROVED MYSELF, AZPEX, Serum, ULRAVIOLET, LEADS/LEAD - I PROVED MYSELF.fxp
+LEAD - PARALYZED, AZPEX, Serum, SERUM BANK V2, LEADS/LEAD - PARALYZED.fxp
+LEAD - PRAYER, AZPEX, Serum, ULTRAVIOLET, LEADS/LEAD - PRAYER.fxp
+LEAD - REBEL, AZPEX, Serum, ULTRAVIOLET, LEADS/LEAD - REBEL.fxp
+LEAD - SHARK, AZPEX, Serum, SERUM BANK V2, LEADS/LEAD - SHARK.fxp
+LEAD - SPOOKY, AZPEX, Serum, spooky, LEADS/LEAD - SPOOKY.fxp
+LEAD - TRIP, AZPEX, Serum, freestyle, LEADS/LEAD - TRIP.fxp
+pad - breath, azpex, Serum 2, Wavetable, Poly, PADS/pad - breath.SerumPreset
+pad - creepy, azpex, Serum 2, Wavetable, Spectral, Embedded-Data, Poly, PADS/pad - creepy.SerumPreset
+pad - crowd, azpex, Serum 2, Wavetable, Sample, Poly, PADS/pad - crowd.SerumPreset
+pad - darkest memory, azpex, Serum 2, Wavetable, Multisample, Embedded-Data, Poly, PADS/pad - darkest memory.SerumPreset
+pad - drowned, azpex, Serum 2, Wavetable, Sample, Poly, PADS/pad - drowned.SerumPreset
+PAD - FAILURE, AZPEX, Serum, failure, PADS/PAD - FAILURE.fxp
+pad - failure, azpex, Serum 2, Wavetable, Multisample, Embedded-Data, Poly, PADS/pad - failure.SerumPreset
+PAD - FEAR, AZPEX, Serum, SERUM BANK IV, PADS/PAD - FEAR.fxp
+PAD - FOGGY NIGHT, AZPEX, Serum, ULTRAVIOLET, PADS/PAD - FOGGY NIGHT.fxp
+pad - heaven, azpex, Serum 2, Wavetable, Embedded-Data, Poly, PADS/pad - heaven.SerumPreset
+PAD - HOPPER, AZPEX, Serum, hopper, PADS/PAD - HOPPER.fxp
+pad - japan, azpex, Serum 2, Wavetable, Multisample, Poly, PADS/pad - japan.SerumPreset
+PAD - LOST IN SPACE, AZPEX, Serum, ULTRAVIOLET, PADS/PAD - LOST IN SPACE.fxp
+PAD - LOST, AZPEX, Serum, lsot, PADS/PAD - LOST.fxp
+pad - lust, azpex, Serum 2, Wavetable, Granular, Poly, PADS/pad - lust.SerumPreset
+PAD - MEMORIES, AZPEX, Serum, SERUM BANK IV, PADS/PAD - MEMORIES.fxp
+pad - miss you, azpex, Serum 2, Wavetable, Multisample, Embedded-Data, Poly, PADS/pad - miss you.SerumPreset
+pad - missery, azpex, Serum 2, Multisample, Poly, PADS/pad - missery.SerumPreset
+PAD - NOTHING TO LOOSE, AZPEX, Serum, SERUM BANK V2, PADS/PAD - NOTHING TO LOOSE.fxp
+pad - pain, azpex, Serum 2, Multisample, Poly, PADS/pad - pain.SerumPreset
+PAD - PURE, AZPEX, Serum, pıree, PADS/PAD - PURE.fxp
+PAD - QUANTUM, AZPEX, Serum, SERUM BANK V2, PADS/PAD - QUANTUM.fxp
+PAD - SEA, AZPEX, Serum, ULTRAVIOLET, PADS/PAD - SEA.fxp
+PAD - SHY, AZPEX, Serum, ULTRAVIOLET, PADS/PAD - SHY.fxp
+PAD - SOULFULL, AZPEX, Serum, SERUM BANK V2, PADS/PAD - SOULFULL.fxp
+PAD - SPACE, AZPEX, Serum, SERUM BANK IV, PADS/PAD - SPACE.fxp
+pad - trust, azpex, Serum 2, Wavetable, Sample, Poly, PADS/pad - trust.SerumPreset
+pluck - bit, azpex, Serum 2, Wavetable, Sample, Granular, Poly, PLUCKS/pluck - bit.SerumPreset
+PLUCK - BLESSED, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - BLESSED.fxp
+PLUCK - BLOODY EYEZ, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - BLOODY EYEZ.fxp
+Pluck - Brxken Heart, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Brxken Heart.fxp
+PLUCK - CHILL, AZPEX, Serum, SERUM BANK V2, PLUCKS/PLUCK - CHILL.fxp
+pluck - chill, azpex, Serum 2, Wavetable, Multisample, Embedded-Data, Poly, PLUCKS/pluck - chill.SerumPreset
+pluck - clouds, azpex, Serum 2, Wavetable, Multisample, Embedded-Data, Poly, PLUCKS/pluck - clouds.SerumPreset
+PLUCK - CRIME, AZPEX, Serum, SERUM BANK V2, PLUCKS/PLUCK - CRIME.fxp
+Pluck - Dracula, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Dracula.fxp
+Pluck - Dream, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Dream.fxp
+Pluck - Drip, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Drip.fxp
+pluck - earn, azpex, Serum 2, Wavetable, Granular, Poly, PLUCKS/pluck - earn.SerumPreset
+pluck - fine, azpex, Serum 2, Wavetable, Multisample, Granular, Embedded-Data, Poly, PLUCKS/pluck - fine.SerumPreset
+PLUCK - FLIP, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - FLIP.fxp
+Pluck - Flowers of Hell, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Flowers of Hell.fxp
+PLUCK - GAME, AZPEX, Serum, SERUM BANK IV, PLUCKS/PLUCK - GAME.fxp
+PLUCK - GHOST, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - GHOST.fxp
+Pluck - Harman, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Harman.fxp
+PLUCK - INFINITY, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - INFINITY.fxp
+pluck - lemon, azpex, Serum 2, Wavetable, Poly, PLUCKS/pluck - lemon.SerumPreset
+PLUCK - LIE, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - LIE.fxp
+PLUCK - LOST IN YOUR EYES, AZPEX, Serum, locus, PLUCKS/PLUCK - LOST IN YOUR EYES.fxp
+PLUCK - MAGE, AZPEX, Serum, SERUM BANK IV, PLUCKS/PLUCK - MAGE.fxp
+PLUCK - MAGICAL EYES, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - MAGICAL EYES.fxp
+Pluck - Medisxn, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - Medisxn.fxp
+PLUCK - NO LOVE, AZPEX, Serum, no love, PLUCKS/PLUCK - NO LOVE.fxp
+PLUCK - PATIENCE, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - PATIENCE.fxp
+PLUCK - PRESSURE, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - PRESSURE.fxp
+pluck - proud, azpex, Serum 2, Wavetable, Sample, Poly, PLUCKS/pluck - proud.SerumPreset
+pluck - pure, azpex, Serum 2, Sample, Poly, PLUCKS/pluck - pure.SerumPreset
+PLUCK - REENCARNE, AZPEX, Serum, reencarne, PLUCKS/PLUCK - REENCARNE.fxp
+PLUCK - SEA, AZPEX, Serum, ULTRAVIOLET, PLUCKS/PLUCK - SEA.fxp
+pluck - shine, azpex, Serum 2, Wavetable, Poly, PLUCKS/pluck - shine.SerumPreset
+pluck - soft, azpex, Serum 2, Wavetable, Granular, Poly, PLUCKS/pluck - soft.SerumPreset
+PLUCK - SUN, APZEX, Serum, untagged, PLUCKS/PLUCK - SUN.fxp
+PLUCK - SWEATY, AZPEX, Serum, SERUM BANK IV, PLUCKS/PLUCK - SWEATY.fxp
+pluck - tired, azpex, Serum 2, Wavetable, Spectral, Granular, Embedded-Data, Poly, PLUCKS/pluck - tired.SerumPreset
+PLUCK - TODAY, AZPEX, Serum, hodie est durius quam cras, PLUCKS/PLUCK - TODAY.fxp
+pluck - wanna be me, azpex, Serum 2, Wavetable, Poly, PLUCKS/pluck - wanna be me.SerumPreset
+PLUCK - WEB V2, AZPEX, Serum, most liked :))))), PLUCKS/PLUCK - WEB V2.fxp
+PLUCK - WEB, AZPEX, Serum, SERUM BANK V2, PLUCKS/PLUCK - WEB.fxp
+PLUCK - WINDMILL, AZPEX, Serum, niceee, PLUCKS/PLUCK - WINDMILL.fxp
+PLUCK - WISE, AZPEX, Serum, SERUM BANK IV, PLUCKS/PLUCK - WISE.fxp
+Pluck - xnx, Azpex, Serum, Serum Bank Vol 1, PLUCKS/Pluck - xnx.fxp
+SYNTH - CONTROL, AZPEX, Serum, SHII, SYNTH/SYNTH - CONTROL.fxp
+SYNTH - DESTINY, AZPEX, Serum, SERUM BANK V2, SYNTH/SYNTH - DESTINY.fxp
+SYNTH - DRY, AZPEX, Serum, ULTRAVIOLET, SYNTH/SYNTH - DRY.fxp
+SYNTH - FATALISTIC, AZPEX, Serum, SERUM BANK V2, SYNTH/SYNTH - FATALISTIC.fxp
+SYNTH - LIFE IS GOOD, AZPEX, Serum, THIS IS MY DREAM SOUND, SYNTH/SYNTH - LIFE IS GOOD.fxp
+SYNTH - METAL, AZPEX, Serum, ULTRAVIOLET, SYNTH/SYNTH - METAL.fxp
+SYNTH - PRESS, AZPEX, Serum, ULTRAVIOLET, SYNTH/SYNTH - PRESS.fxp
+SYNTH - RAIN, AZPEX, Serum, ULTRAVIOLET, SYNTH/SYNTH - RAIN.fxp
+SYNTH - SHADY V2, AZPEX, Serum, DELICIOUS, SYNTH/SYNTH - SHADY V2.fxp
+SYNTH - SHADY, AZPEX, Serum, SERUM BANK V2, SYNTH/SYNTH - SHADY.fxp
+SYNTH - TAKE A DEEP BREATH, AZPEX, Serum, ULTRAVIOLET, SYNTH/SYNTH - TAKE A DEEP BREATH.fxp

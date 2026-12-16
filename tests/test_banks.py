@@ -1,4 +1,4 @@
-"""Helm and Surge XT factory bank parsing. No network."""
+"""Helm, Surge XT, and Serum bank parsing. No network."""
 
 from __future__ import annotations
 
@@ -7,6 +7,9 @@ import unittest
 from pathlib import Path
 
 from aeai.banks import changes_for, patches, section_changes, SECTIONS
+from aeai.serum_bank import decode as serum_decode
+from aeai.serum_bank import patches as serum_patches
+from aeai.serum_bank import sections as serum_sections
 from aeai.surge_bank import decode, patches as surge_patches
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,3 +65,24 @@ class BanksTest(unittest.TestCase):
         attack = decode("a_env1_attack", patch["params"]["a_env1_attack"], "seconds")
         self.assertEqual(attack["phys"], 0.0039)
         self.assertEqual(attack["unit"], "s")
+
+    def test_serum_curves_and_committed_banks(self):
+        self.assertEqual(serum_decode("Fil Cutoff", 0.5)["phys"], 420)
+        self.assertEqual(serum_decode("Fil Cutoff", 0.5)["unit"], "Hz")
+        self.assertEqual(serum_decode("Env1 Atk", 0.5)["phys"], 1)
+        self.assertEqual(serum_decode("Env1 Atk", 0.5)["unit"], "s")
+        self.assertEqual(serum_decode("A Unison", 0.0)["phys"], 1)
+        self.assertEqual(serum_decode("A Octave", 0.5)["phys"], 0)
+        bank = serum_patches()
+        self.assertGreaterEqual(sum(1 for item in bank if item["synth"] == "Serum"), 160)
+        self.assertGreaterEqual(sum(1 for item in bank if item["synth"] == "Serum 2"), 50)
+        patch = next(item for item in bank if item["file"] == "DRUMS/Drums - Hi Hat II.fxp")
+        grouped = dict(serum_sections(patch))
+        cutoff = next(change for change in grouped["filter and amp"] if change["name"] == "Fil Cutoff")
+        self.assertEqual(cutoff, serum_decode("Fil Cutoff", patch["params"]["Fil Cutoff"]))
+        self.assertNotEqual(cutoff["phys"], 420)
+        for title in ("oscillators", "filter and amp", "effects"):
+            self.assertGreaterEqual(len(grouped[title]), 4)
+            self.assertLessEqual(len(grouped[title]), 12)
+        serum2 = next(item for item in bank if item["synth"] == "Serum 2")
+        self.assertGreaterEqual(len(serum_sections(serum2)), 2)

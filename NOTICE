@@ -24,3 +24,10 @@ data/raw/surge/patches.jsonl is derived from the Surge XT factory bank
 GPL-3.0-or-later. The license text is data/raw/surge/LICENSE.
 That directory is not covered by the MIT license above.
 Third-party Surge banks and wavetable audio are not included.
+
+Serum presets
+data/raw/serum/patches.jsonl is a parameter extract of commercial Azpex
+Serum 1 and Serum 2 banks supplied from a local folder.
+See data/raw/serum/CREDITS.txt.
+That directory is not covered by the MIT license above.
+Wavetable audio is not included.
