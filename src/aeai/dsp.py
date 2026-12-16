@@ -88,6 +88,43 @@ DSP_ARCHETYPES: dict[str, dict] = {
         "ceiling": {"aliases": ["Ceiling", "Out_Ceiling", "Max_Peak", "True_Peak_Max"], "scale": (-6.0, 0.0), "unit": "dB", "curve": "linear"},
         "release": {"aliases": ["Release", "Rel_ms", "Recovery_Time"], "scale": (5.0, 500.0), "unit": "ms", "curve": "exp"},
     },
+    # DX7 voice edit: algorithm 1–32, feedback 0–7, operator output level, coarse, EG rate.
+    "fm_synth": {
+        "algorithm": {"aliases": ["Algorithm"], "scale": (1.0, 32.0), "unit": "alg", "curve": "linear"},
+        "fm_feedback": {"aliases": ["Feedback"], "scale": (0.0, 7.0), "unit": "level", "curve": "linear"},
+        "op1_level": {"aliases": ["OP1 Output Level"], "scale": (0.0, 99.0), "unit": "level", "curve": "linear"},
+        "op1_coarse": {"aliases": ["OP1 Freq Coarse"], "scale": (0.0, 31.0), "unit": "coarse", "curve": "linear"},
+        "op1_eg_rate": {"aliases": ["OP1 EG Rate 1"], "scale": (0.0, 99.0), "unit": "rate", "curve": "linear"},
+        "op2_level": {"aliases": ["OP2 Output Level"], "scale": (0.0, 99.0), "unit": "level", "curve": "linear"},
+        "op2_coarse": {"aliases": ["OP2 Freq Coarse"], "scale": (0.0, 31.0), "unit": "coarse", "curve": "linear"},
+        "op2_eg_rate": {"aliases": ["OP2 EG Rate 1"], "scale": (0.0, 99.0), "unit": "rate", "curve": "linear"},
+    },
+    # Surge XT: osc type list includes Wavetable; Morph is the wavetable position (also labeled WT Pos).
+    "wavetable_synth": {
+        "osc_type": {"aliases": ["Type"], "scale": ["Classic", "Sine", "Wavetable", "S&H Noise", "Audio Input", "FM3", "FM2", "Window", "Modern", "String", "Twist", "Alias"], "unit": "enum", "curve": "stepped"},
+        "wt_position": {"aliases": ["WT Pos", "Morph"], "scale": (0.0, 100.0), "unit": "%", "curve": "linear"},
+        "unison_detune": {"aliases": ["Unison Detune"], "scale": (0.0, 100.0), "unit": "cents", "curve": "linear"},
+        "unison_voices": {"aliases": ["Unison Voices"], "scale": (1.0, 16.0), "unit": "voices", "curve": "linear"},
+        "skew_vertical": {"aliases": ["Skew Vertical"], "scale": (-100.0, 100.0), "unit": "%", "curve": "linear"},
+        "saturate": {"aliases": ["Saturate"], "scale": (0.0, 100.0), "unit": "%", "curve": "linear"},
+    },
+    # SFZ v1 opcodes. cutoff's published max is sample-rate/2; 22050 is that bound at 44.1 kHz.
+    "sampler": {
+        "ampeg_attack": {"aliases": ["ampeg_attack"], "scale": (0.0, 100.0), "unit": "s", "curve": "linear"},
+        "ampeg_release": {"aliases": ["ampeg_release"], "scale": (0.0, 100.0), "unit": "s", "curve": "linear"},
+        "cutoff": {"aliases": ["cutoff"], "scale": (0.0, 22050.0), "unit": "Hz", "curve": "linear"},
+        "resonance": {"aliases": ["resonance"], "scale": (0.0, 40.0), "unit": "dB", "curve": "linear"},
+        "fil_veltrack": {"aliases": ["fil_veltrack"], "scale": (-9600.0, 9600.0), "unit": "cents", "curve": "linear"},
+    },
+    # Surge Window oscillator (windowed/granular): Window, Formant, Low Cut, High Cut.
+    "granular": {
+        "grain_window": {"aliases": ["Window"], "scale": ["Triangle", "Cosine", "Blend 1", "Blend 2", "Blend 3", "Sawtooth", "Sine", "Square", "Rectangle"], "unit": "enum", "curve": "stepped"},
+        "grain_formant": {"aliases": ["Formant"], "scale": (-60.0, 60.0), "unit": "semitones", "curve": "linear"},
+        "grain_low_cut": {"aliases": ["Low Cut"], "scale": (13.75, 25087.71), "unit": "Hz", "curve": "log"},
+        "grain_high_cut": {"aliases": ["High Cut"], "scale": (13.75, 25087.71), "unit": "Hz", "curve": "log"},
+        "unison_detune": {"aliases": ["Unison Detune"], "scale": (0.0, 100.0), "unit": "cents", "curve": "linear"},
+        "unison_voices": {"aliases": ["Unison Voices"], "scale": (1.0, 16.0), "unit": "voices", "curve": "linear"},
+    },
 }
 
 ROLES = ("synth", "eq", "compressor", "reverb", "delay", "saturator", "limiter", "utility")

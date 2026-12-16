@@ -1,8 +1,9 @@
-"""Helm, Surge XT, and Serum bank parsing. No network."""
+"""Helm patch parsing and fault-tolerant plugin episodes. No network."""
 
 from __future__ import annotations
 
 import json
+import random
 import unittest
 from pathlib import Path
 
@@ -11,9 +12,19 @@ from aeai.serum_bank import decode as serum_decode
 from aeai.serum_bank import patches as serum_patches
 from aeai.serum_bank import sections as serum_sections
 from aeai.surge_bank import decode, patches as surge_patches
+from aeai.synth import bank_episodes, plugin_episodes
 
 ROOT = Path(__file__).resolve().parents[1]
 HELM = ROOT / "data" / "raw" / "helm"
+
+
+def _sets(episode: dict) -> list[str]:
+    names = []
+    for turn in episode["turns"]:
+        for action in turn["actions"]:
+            if action["capability"] == "plugin.params.set":
+                names.extend(change["name"] for change in action["args"]["changes"])
+    return names
 
 
 class BanksTest(unittest.TestCase):
@@ -86,3 +97,58 @@ class BanksTest(unittest.TestCase):
             self.assertLessEqual(len(grouped[title]), 12)
         serum2 = next(item for item in bank if item["synth"] == "Serum 2")
         self.assertGreaterEqual(len(serum_sections(serum2)), 2)
+
+    def test_bank_episodes_hide_the_numbers(self):
+        first = bank_episodes()
+        second = bank_episodes()
+        self.assertGreater(len(first), 800)
+        self.assertEqual(first, second)
+        surge = [episode for episode in first if 'Surge XT Basses patch "FM bass 1"' in episode["request"]]
+        self.assertTrue(surge)
+        for episode in surge:
+            self.assertNotIn("213.4285", episode["request"])
+            self.assertLessEqual(len(_sets(episode)), 12)
+            self.assertGreaterEqual(len(_sets(episode)), 4)
+
+    def test_plugin_episodes_count_and_seed(self):
+        first = plugin_episodes(random.Random(0), 8)
+        second = plugin_episodes(random.Random(0), 8)
+        self.assertEqual(len(first), 8)
+        self.assertEqual(first, second)
+
+    def test_one_episode_sets_a_committed_helm_name(self):
+        helm_names = {change["name"] for patch in patches() for change in patch["changes"]}
+        episodes = plugin_episodes(random.Random(0), 8)
+        self.assertTrue(any(set(_sets(episode)) & helm_names and "Helm" in episode["request"] for episode in episodes))
+
+    def test_partial_reports_only_missing_controls(self):
+        episodes = plugin_episodes(random.Random(0), 8)
+        found = False
+        for episode in episodes:
+            set_names = []
+            reported = False
+            for turn in episode["turns"]:
+                for action in turn["actions"]:
+                    if action["capability"] == "plugin.params.set":
+                        self.assertFalse(reported)
+                        set_names.extend(change["name"] for change in action["args"]["changes"])
+                if turn.get("code") == "missing_control":
+                    reported = True
+                    self.assertTrue(set_names)
+                    self.assertEqual(turn["actions"], [])
+                    for name in set_names:
+                        self.assertNotIn(name, turn["text"])
+            found = found or reported
+        self.assertTrue(found)
+
+    def test_owned_controls_are_not_reported_missing(self):
+        episodes = plugin_episodes(random.Random(0), 8)
+        owned = [
+            episode
+            for episode in episodes
+            if episode["request"].startswith(("Set the wavetable controls", "Set the FM controls"))
+        ]
+        self.assertTrue(owned)
+        for episode in owned:
+            self.assertTrue(_sets(episode))
+            self.assertFalse(any(turn.get("code") == "missing_control" for turn in episode["turns"]))

@@ -8,8 +8,10 @@ from __future__ import annotations
 
 import random
 
+from aeai import serum_bank, surge_bank
+from aeai.banks import SECTIONS, focus_changes, patches, section_changes
 from aeai.binding import pitch_name
-from aeai.dsp import build_device, change_for, surface_params
+from aeai.dsp import DSP_ARCHETYPES, build_device, change_for, surface_params
 
 _PRESETS = [
     ("subtractive_synth", "a short pluck", [("amp_attack", 8), ("amp_decay", 180), ("amp_sustain", 0), ("amp_release", 90), ("cutoff", 2200), ("resonance", 28)]),
@@ -30,15 +32,8 @@ _PRESETS = [
     ("limiter", "a quiet ceiling", [("ceiling", -1), ("threshold", -3), ("release", 50)]),
 ]
 
-_NEGATIVES = [
-    "Enable the sidechain key from the kick.",
-    "Load a convolution impulse of a stairwell.",
-    "Turn on the wavetable oscillator and scan it with an LFO.",
-    "Switch this EQ to mid-side and cut the sides.",
-    "Freeze the track in place.",
-    "Open the spectral editor and remove the hiss.",
-    "Enable MPE so each finger bends on its own.",
-]
+_FAULT_FAMILIES = ("subtractive_synth", "fm_synth", "wavetable_synth", "sampler", "granular")
+_MATCH_FAMILIES = ("wavetable_synth", "fm_synth")
 
 
 def _episode(episode_id, source, request, turns, **flags):
@@ -96,65 +91,214 @@ def _set_turn(track, device, changes, params, discovery, rng):
     ], None
 
 
+def _phrase(change: dict) -> str:
+    return f"{change['name']} to {change['phys']} {change['unit']}".rstrip()
+
+
+def _sample_phys(rng: random.Random, spec: dict):
+    if spec["curve"] == "stepped":
+        return rng.choice(spec["scale"])
+    lo, hi = spec["scale"]
+    if spec["curve"] == "log":
+        return lo * ((hi / lo) ** rng.random())
+    value = lo + (hi - lo) * rng.uniform(0.2, 0.8)
+    if float(lo).is_integer() and float(hi).is_integer() and hi - lo <= 99:
+        return int(min(hi, max(lo, round(value))))
+    return value
+
+
+def _alias_set(family: str) -> set[str]:
+    return {alias.lower() for spec in DSP_ARCHETYPES[family].values() for alias in spec["aliases"]}
+
+
+def _absent(device: str, other: str) -> list[str]:
+    have = _alias_set(device)
+    keys = DSP_ARCHETYPES[device]
+    found = []
+    for concept, spec in DSP_ARCHETYPES[other].items():
+        if concept in keys:
+            continue
+        if any(alias.lower() in have for alias in spec["aliases"]):
+            continue
+        found.append(concept)
+    return found
+
+
+def _preset_episode(rng: random.Random, index: int) -> dict | None:
+    archetype, label, targets = _PRESETS[index % len(_PRESETS)]
+    params = build_device(rng, archetype, omit_prob=0.05)
+    changes = [change for concept, phys in targets if (change := change_for(params, concept, phys))]
+    if not changes:
+        return None
+    track, device = rng.randint(1, 16), rng.randint(0, 4)
+    discovery = rng.choice(["prefetch", "find", "inspect"])
+    if index % 2 == 0:
+        request = f"Make this {label}."
+    else:
+        request = "Set " + ", ".join(_phrase(change) for change in changes[:3]) + "."
+    turns, prefetch = _set_turn(track, device, changes, params, discovery, rng)
+    episode = _episode("plugin-tmp", "synth_plugin", request, turns, allow_phys=True)
+    episode["context"] = {"track": track, "device": device}
+    if prefetch:
+        episode["context"]["prefetch"] = prefetch
+    return episode
+
+
+def _helm_surface(changes: list[dict]) -> dict:
+    surface = {}
+    for change in changes:
+        text = str(change["phys"]) if change["unit"] == "enum" else f"{change['phys']} {change['unit']}".rstrip()
+        surface[change["name"]] = {"value": change["norm"], "display": text, "range": change["unit"]}
+    return surface
+
+
+def _helm_episode(rng: random.Random, index: int) -> dict | None:
+    bank = patches()
+    if not bank:
+        return None
+    patch = bank[index % len(bank)]
+    changes = focus_changes(patch["changes"])
+    if len(changes) < 4:
+        return None
+    track, device = rng.randint(1, 16), rng.randint(0, 4)
+    discovery = rng.choice(("prefetch", "inspect"))
+    listed = ", ".join(change["name"] for change in changes)
+    request = f'Make this the Helm {patch["folder"]} patch "{patch["name"]}" on {listed}.'
+    turns, prefetch = _set_turn(track, device, changes, _helm_surface(changes), discovery, rng)
+    episode = _episode("plugin-tmp", "synth_plugin", request, turns, allow_phys=True)
+    episode["context"] = {"track": track, "device": device}
+    if prefetch:
+        episode["context"]["prefetch"] = prefetch
+    return episode
+
+
+def _spec_for(concept: str, device: str) -> dict:
+    for name in _FAULT_FAMILIES:
+        if concept in DSP_ARCHETYPES[name] and (name == device or concept not in DSP_ARCHETYPES[device]):
+            return DSP_ARCHETYPES[name][concept]
+    return DSP_ARCHETYPES[device][concept]
+
+
+def _fault_episode(rng: random.Random, mismatch: bool) -> dict | None:
+    if mismatch:
+        family = rng.choice(_FAULT_FAMILIES)
+        others = [name for name in _FAULT_FAMILIES if name != family]
+        foreign = _absent(family, rng.choice(others))
+        if not foreign:
+            family, foreign = "subtractive_synth", ["wt_position"]
+        n_present = 1 if rng.random() < 0.5 else 2
+        present = rng.sample(list(DSP_ARCHETYPES[family]), min(n_present, len(DSP_ARCHETYPES[family])))
+        n_missing = min(len(foreign), 1 if len(present) == 2 else rng.choice((1, 2)))
+        missing = rng.sample(foreign, n_missing)
+    else:
+        family = rng.choice(_MATCH_FAMILIES)
+        present = rng.sample(list(DSP_ARCHETYPES[family]), rng.choice((2, 3)))
+        missing = []
+    params = build_device(rng, family, omit_prob=0.0)
+    changes = []
+    for concept in present:
+        change = change_for(params, concept, _sample_phys(rng, DSP_ARCHETYPES[family][concept]))
+        if change:
+            changes.append(change)
+    if not changes:
+        return None
+    missing_changes = []
+    for concept in missing:
+        spec = _spec_for(concept, family)
+        phys = _sample_phys(rng, spec)
+        # Published alias of a control this device did not return.
+        missing_changes.append({
+            "name": spec["aliases"][0],
+            "phys": phys if spec["curve"] == "stepped" else round(float(phys), 2),
+            "unit": spec["unit"],
+        })
+    order = changes + missing_changes
+    rng.shuffle(order)
+    if not mismatch and family == "wavetable_synth":
+        request = "Set the wavetable controls " + ", ".join(_phrase(change) for change in changes) + "."
+    elif not mismatch and family == "fm_synth":
+        request = "Set the FM controls " + ", ".join(_phrase(change) for change in changes) + "."
+    else:
+        request = "Set " + ", ".join(_phrase(change) for change in order) + "."
+    track, device = rng.randint(1, 16), rng.randint(0, 4)
+    turns = [
+        {
+            "actions": [{"capability": "plugin.params.inspect", "args": {"track": track, "device": device}}],
+            "observations": [{"type": "params", "params": surface_params(params)}],
+            "text": "",
+        },
+        {
+            "actions": [{
+                "capability": "plugin.params.set",
+                "args": {"track": track, "device": device, "changes": changes},
+            }],
+            "observations": [],
+            "text": "",
+        },
+    ]
+    if missing_changes:
+        names = [change["name"] for change in missing_changes]
+        text = f"{names[0]} is not on this device." if len(names) == 1 else f"{', '.join(names)} are not on this device."
+        turns.append({"actions": [], "observations": [], "text": text, "code": "missing_control"})
+    episode = _episode("plugin-tmp", "synth_plugin", request, turns, allow_phys=True)
+    episode["context"] = {"track": track, "device": device}
+    return episode
+
+
+def _bank_episode(rng: random.Random, synth: str, folder: str, name: str, section: str, changes: list[dict]) -> dict:
+    track, device = rng.randint(1, 16), rng.randint(0, 4)
+    discovery = rng.choice(("prefetch", "inspect"))
+    listed = ", ".join(change["name"] for change in changes)
+    request = f'Make this the {synth} {folder} patch "{name}", {section}, on {listed}.'
+    turns, prefetch = _set_turn(track, device, changes, _helm_surface(changes), discovery, rng)
+    episode = _episode("bank-tmp", "synth_bank", request, turns, allow_phys=True)
+    episode["context"] = {"track": track, "device": device}
+    if prefetch:
+        episode["context"]["prefetch"] = prefetch
+    return episode
+
+
+def bank_episodes() -> list[dict]:
+    """One episode per real patch section. Values come from the file, not from the prompt."""
+    specs = []
+    for patch in patches():
+        for title, names in SECTIONS:
+            changes = section_changes(patch["changes"], names)
+            if len(changes) >= 4:
+                specs.append(("Helm", patch["folder"], patch["name"], title, changes))
+    for patch in surge_bank.patches():
+        for title, changes in surge_bank.sections(patch):
+            specs.append(("Surge XT", patch["folder"], patch["name"], title, changes))
+    for patch in serum_bank.patches():
+        for title, changes in serum_bank.sections(patch):
+            specs.append((patch["synth"], patch["folder"], patch["name"], title, changes))
+    episodes = []
+    for index, (synth, folder, name, section, changes) in enumerate(specs):
+        episode = _bank_episode(random.Random(f"bank:{index}"), synth, folder, name, section, changes)
+        episode["id"] = f"bank-{index:05d}"
+        episodes.append(episode)
+    return episodes
+
+
 def plugin_episodes(rng: random.Random, count: int) -> list[dict]:
     episodes = []
-    archetypes = [row[0] for row in _PRESETS]
-    index = 0
+    cursor = 0
     while len(episodes) < count:
-        archetype, label, targets = _PRESETS[index % len(_PRESETS)]
-        index += 1
-        params = build_device(rng, archetype, omit_prob=0.05)
-        changes = []
-        for concept, phys in targets:
-            change = change_for(params, concept, phys)
-            if change:
-                changes.append(change)
-        if len(changes) < 1:
-            continue
-        track = rng.randint(1, 16)
-        device = rng.randint(0, 4)
-        discovery = rng.choice(["prefetch", "find", "inspect"])
-        if index % 2 == 0:
-            request = f"Make this {label}."
+        kind = cursor % 4
+        if kind == 0:
+            episode = _preset_episode(rng, cursor)
+        elif kind == 1:
+            episode = _helm_episode(rng, cursor)
+        elif kind == 2:
+            episode = _fault_episode(rng, True)
         else:
-            bits = [f"{change['name']} to {change['phys']} {change['unit']}" for change in changes[:3]]
-            request = "Set " + ", ".join(bits) + "."
-        turns, prefetch = _set_turn(track, device, changes, params, discovery, rng)
-        episode = _episode(f"plugin-{len(episodes):04d}", "synth_plugin", request, turns, allow_phys=True)
-        episode["context"] = {"track": track, "device": device}
-        if prefetch:
-            episode["context"]["prefetch"] = prefetch
+            episode = _fault_episode(rng, False)
+        cursor += 1
+        if episode is None:
+            continue
+        episode["id"] = f"plugin-{len(episodes):04d}"
         episodes.append(episode)
-        if len(episodes) >= count:
-            break
-        # A request for a control this archetype does not have.
-        if len(episodes) < count and rng.random() < 0.35:
-            track = rng.randint(1, 16)
-            device = rng.randint(0, 4)
-            device_params = build_device(rng, rng.choice(archetypes), omit_prob=0.0)
-            turns = [
-                {
-                    "actions": [{"capability": "plugin.params.inspect", "args": {"track": track, "device": device}}],
-                    "observations": [{"type": "params", "params": surface_params(device_params)}],
-                    "text": "",
-                },
-                {
-                    "actions": [],
-                    "observations": [],
-                    "text": "That control is not on this device.",
-                    "code": "missing_control",
-                },
-            ]
-            episode = _episode(
-                f"plugin-{len(episodes):04d}",
-                "synth_plugin",
-                rng.choice(_NEGATIVES),
-                turns,
-                allow_phys=False,
-            )
-            episode["context"] = {"track": track, "device": device}
-            episodes.append(episode)
-    return episodes[:count]
+    return episodes
 
 
 def _pitch(name: str, octave: int) -> int:
