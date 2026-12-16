@@ -1,0 +1,24 @@
+{
+  "eq_hz": [60, 230, 910, 3600, 14000],
+  "eq_q": 96,
+  "eq": [
+    {"name": "Normal", "db": [3, 0, 0, 0, 3]},
+    {"name": "Classical", "db": [5, 3, -2, 4, 4]},
+    {"name": "Dance", "db": [6, 0, 2, 4, 1]},
+    {"name": "Flat", "db": [0, 0, 0, 0, 0]},
+    {"name": "Folk", "db": [3, 0, 0, 2, -1]},
+    {"name": "Heavy Metal", "db": [4, 1, 9, 3, 0]},
+    {"name": "Hip Hop", "db": [5, 3, 0, 1, 3]},
+    {"name": "Jazz", "db": [4, 2, -2, 2, 5]},
+    {"name": "Pop", "db": [-1, 2, 5, 1, -2]},
+    {"name": "Rock", "db": [5, 3, -1, 3, 5]}
+  ],
+  "reverb": [
+    {"name": "SmallRoom", "room_level_mb": -400, "room_hf_level_mb": -600, "decay_ms": 1100, "decay_hf_ratio_pm": 830, "reflections_level_mb": -400, "reflections_delay_ms": 5, "reverb_level_mb": 500, "reverb_delay_ms": 10, "diffusion_pm": 1000, "density_pm": 1000},
+    {"name": "MediumRoom", "room_level_mb": -400, "room_hf_level_mb": -600, "decay_ms": 1300, "decay_hf_ratio_pm": 830, "reflections_level_mb": -1000, "reflections_delay_ms": 20, "reverb_level_mb": -200, "reverb_delay_ms": 20, "diffusion_pm": 1000, "density_pm": 1000},
+    {"name": "LargeRoom", "room_level_mb": -400, "room_hf_level_mb": -600, "decay_ms": 1500, "decay_hf_ratio_pm": 830, "reflections_level_mb": -1600, "reflections_delay_ms": 5, "reverb_level_mb": -1000, "reverb_delay_ms": 40, "diffusion_pm": 1000, "density_pm": 1000},
+    {"name": "MediumHall", "room_level_mb": -400, "room_hf_level_mb": -600, "decay_ms": 1800, "decay_hf_ratio_pm": 700, "reflections_level_mb": -1300, "reflections_delay_ms": 15, "reverb_level_mb": -800, "reverb_delay_ms": 30, "diffusion_pm": 1000, "density_pm": 1000},
+    {"name": "LargeHall", "room_level_mb": -400, "room_hf_level_mb": -600, "decay_ms": 1800, "decay_hf_ratio_pm": 700, "reflections_level_mb": -2000, "reflections_delay_ms": 30, "reverb_level_mb": -1400, "reverb_delay_ms": 60, "diffusion_pm": 1000, "density_pm": 1000},
+    {"name": "Plate", "room_level_mb": -400, "room_hf_level_mb": -200, "decay_ms": 1300, "decay_hf_ratio_pm": 900, "reflections_level_mb": 0, "reflections_delay_ms": 2, "reverb_level_mb": 0, "reverb_delay_ms": 10, "diffusion_pm": 1000, "density_pm": 750}
+  ]
+}

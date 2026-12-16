@@ -1,0 +1,1 @@
+Android Open Source Project equalizer and preset-reverb tables, Apache-2.0, https://android.googlesource.com/platform/frameworks/av/+/refs/heads/main/media/libeffects/lvm/wrapper/
