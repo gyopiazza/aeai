@@ -169,6 +169,41 @@ def episode_from_record(record: dict, episode_id: str) -> dict | None:
     }
 
 
+def _direct_episode(record: dict, episode_id: str) -> dict | None:
+    request = record.get("request")
+    turns = record.get("turns")
+    if not isinstance(request, str) or not request.strip() or not isinstance(turns, list) or not turns:
+        return None
+    kind = record.get("note_kind") or "none"
+    if kind not in ("tonal", "drum", "none"):
+        return None
+    for turn in turns:
+        if not isinstance(turn, dict) or not isinstance(turn.get("actions", []), list):
+            return None
+        for action in turn.get("actions") or []:
+            if not isinstance(action, dict) or "capability" not in action or "args" not in action:
+                return None
+    tempo = record.get("tempo")
+    if tempo is not None and not isinstance(tempo, (int, float)):
+        return None
+    meter = record.get("meter") or [4, 4]
+    if not isinstance(meter, list) or len(meter) != 2:
+        return None
+    return {
+        "id": record.get("id") or episode_id,
+        "source": "daw",
+        "request": request.strip(),
+        "context": record.get("context") if isinstance(record.get("context"), dict) else {},
+        "turns": turns,
+        "meter": meter,
+        "tempo": tempo,
+        "note_kind": kind,
+        "allow_phys": bool(record.get("allow_phys")),
+        "preserve_time": bool(record.get("preserve_time")),
+        "split_override": record.get("split_override"),
+    }
+
+
 def load_daw_episodes(directory: Path) -> tuple[list[dict], int]:
     episodes = []
     skipped = 0
@@ -180,7 +215,12 @@ def load_daw_episodes(directory: Path) -> tuple[list[dict], int]:
             line = line.strip()
             if not line:
                 continue
-            episode = episode_from_record(json.loads(line), f"daw-{index:04d}")
+            record = json.loads(line)
+            episode_id = f"daw-{index:04d}"
+            if "turns" in record:
+                episode = _direct_episode(record, episode_id)
+            else:
+                episode = episode_from_record(record, episode_id)
             if episode is None:
                 skipped += 1
             else:

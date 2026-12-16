@@ -2,3001 +2,5130 @@
   {
     "category": "device_edit",
     "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and add a touch of resonance so the lead cuts through."
+    "kind": "device",
+    "prompt": "Set the oscillator 1 wave to Sine.",
+    "ops": [
+      {
+        "concept": "osc1_wave",
+        "mode": "absolute",
+        "phys": "Sine"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "subtractive_synth",
-    "prompt": "Drop the oscillator octave and soften the attack for a warmer bass."
+    "kind": "device",
+    "prompt": "Set the oscillator 1 wave to Triangle.",
+    "ops": [
+      {
+        "concept": "osc1_wave",
+        "mode": "absolute",
+        "phys": "Triangle"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "subtractive_synth",
-    "prompt": "Detune the second oscillator slightly for a wider pad."
+    "kind": "device",
+    "prompt": "Set the oscillator 1 wave to Saw.",
+    "ops": [
+      {
+        "concept": "osc1_wave",
+        "mode": "absolute",
+        "phys": "Saw"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the pluck doesn't ring into the next note."
+    "kind": "device",
+    "prompt": "Set the oscillator 1 wave to Square.",
+    "ops": [
+      {
+        "concept": "osc1_wave",
+        "mode": "absolute",
+        "phys": "Square"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 wave to Sine.",
+    "ops": [
+      {
+        "concept": "osc2_wave",
+        "mode": "absolute",
+        "phys": "Sine"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 wave to Triangle.",
+    "ops": [
+      {
+        "concept": "osc2_wave",
+        "mode": "absolute",
+        "phys": "Triangle"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 wave to Saw.",
+    "ops": [
+      {
+        "concept": "osc2_wave",
+        "mode": "absolute",
+        "phys": "Saw"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 wave to Square.",
+    "ops": [
+      {
+        "concept": "osc2_wave",
+        "mode": "absolute",
+        "phys": "Square"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 tune down to -12 semitones.",
+    "ops": [
+      {
+        "concept": "osc2_semi",
+        "mode": "absolute",
+        "phys": -12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 tune down to -7 semitones.",
+    "ops": [
+      {
+        "concept": "osc2_semi",
+        "mode": "absolute",
+        "phys": -7
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 tune to 5 semitones.",
+    "ops": [
+      {
+        "concept": "osc2_semi",
+        "mode": "absolute",
+        "phys": 5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 tune to 12 semitones.",
+    "ops": [
+      {
+        "concept": "osc2_semi",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator mix to 20 percent.",
+    "ops": [
+      {
+        "concept": "osc_mix",
+        "mode": "absolute",
+        "phys": 20
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator mix to 50 percent.",
+    "ops": [
+      {
+        "concept": "osc_mix",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator mix to 75 percent.",
+    "ops": [
+      {
+        "concept": "osc_mix",
+        "mode": "absolute",
+        "phys": 75
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the unison detune to 12 percent.",
+    "ops": [
+      {
+        "concept": "unison_detune",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the unison detune to 28 percent.",
+    "ops": [
+      {
+        "concept": "unison_detune",
+        "mode": "absolute",
+        "phys": 28
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the unison detune to 45 percent.",
+    "ops": [
+      {
+        "concept": "unison_detune",
+        "mode": "absolute",
+        "phys": 45
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the noise level to 8 percent.",
+    "ops": [
+      {
+        "concept": "noise_level",
+        "mode": "absolute",
+        "phys": 8
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the noise level to 25 percent.",
+    "ops": [
+      {
+        "concept": "noise_level",
+        "mode": "absolute",
+        "phys": 25
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the noise level to 50 percent.",
+    "ops": [
+      {
+        "concept": "noise_level",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the glide time to 40 ms.",
+    "ops": [
+      {
+        "concept": "glide",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the glide time to 120 ms.",
+    "ops": [
+      {
+        "concept": "glide",
+        "mode": "absolute",
+        "phys": 120
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the glide time to 300 ms.",
+    "ops": [
+      {
+        "concept": "glide",
+        "mode": "absolute",
+        "phys": 300
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter type to LPF.",
+    "ops": [
+      {
+        "concept": "filter_type",
+        "mode": "absolute",
+        "phys": "LPF"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter type to BPF.",
+    "ops": [
+      {
+        "concept": "filter_type",
+        "mode": "absolute",
+        "phys": "BPF"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter type to HPF.",
+    "ops": [
+      {
+        "concept": "filter_type",
+        "mode": "absolute",
+        "phys": "HPF"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter slope to 12dB.",
+    "ops": [
+      {
+        "concept": "filter_slope",
+        "mode": "absolute",
+        "phys": "12dB"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter slope to 24dB.",
+    "ops": [
+      {
+        "concept": "filter_slope",
+        "mode": "absolute",
+        "phys": "24dB"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the cutoff to 150 Hz.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 150
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the cutoff to 400 Hz.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 400
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the cutoff to 800 Hz.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 800
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the cutoff to 1500 Hz.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 1500
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the cutoff to 3200 Hz.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 3200
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the cutoff to 6400 Hz.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 6400
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the resonance to 12 percent.",
+    "ops": [
+      {
+        "concept": "resonance",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the resonance to 28 percent.",
+    "ops": [
+      {
+        "concept": "resonance",
+        "mode": "absolute",
+        "phys": 28
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the resonance to 45 percent.",
+    "ops": [
+      {
+        "concept": "resonance",
+        "mode": "absolute",
+        "phys": 45
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the resonance to 70 percent.",
+    "ops": [
+      {
+        "concept": "resonance",
+        "mode": "absolute",
+        "phys": 70
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter envelope amount down to -40 percent.",
+    "ops": [
+      {
+        "concept": "filter_env_amt",
+        "mode": "absolute",
+        "phys": -40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter envelope amount to 15 percent.",
+    "ops": [
+      {
+        "concept": "filter_env_amt",
+        "mode": "absolute",
+        "phys": 15
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter envelope amount to 40 percent.",
+    "ops": [
+      {
+        "concept": "filter_env_amt",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp attack to 5 ms.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "absolute",
+        "phys": 5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp attack to 40 ms.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp attack to 200 ms.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "absolute",
+        "phys": 200
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp attack to 900 ms.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "absolute",
+        "phys": 900
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp decay to 90 ms.",
+    "ops": [
+      {
+        "concept": "amp_decay",
+        "mode": "absolute",
+        "phys": 90
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp decay to 220 ms.",
+    "ops": [
+      {
+        "concept": "amp_decay",
+        "mode": "absolute",
+        "phys": 220
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp decay to 700 ms.",
+    "ops": [
+      {
+        "concept": "amp_decay",
+        "mode": "absolute",
+        "phys": 700
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp sustain to 0 percent.",
+    "ops": [
+      {
+        "concept": "amp_sustain",
+        "mode": "absolute",
+        "phys": 0
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp sustain to 35 percent.",
+    "ops": [
+      {
+        "concept": "amp_sustain",
+        "mode": "absolute",
+        "phys": 35
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp sustain to 80 percent.",
+    "ops": [
+      {
+        "concept": "amp_sustain",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp release to 60 ms.",
+    "ops": [
+      {
+        "concept": "amp_release",
+        "mode": "absolute",
+        "phys": 60
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp release to 180 ms.",
+    "ops": [
+      {
+        "concept": "amp_release",
+        "mode": "absolute",
+        "phys": 180
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp release to 600 ms.",
+    "ops": [
+      {
+        "concept": "amp_release",
+        "mode": "absolute",
+        "phys": 600
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp release to 2400 ms.",
+    "ops": [
+      {
+        "concept": "amp_release",
+        "mode": "absolute",
+        "phys": 2400
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter attack to 10 ms.",
+    "ops": [
+      {
+        "concept": "filter_attack",
+        "mode": "absolute",
+        "phys": 10
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter attack to 80 ms.",
+    "ops": [
+      {
+        "concept": "filter_attack",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter attack to 300 ms.",
+    "ops": [
+      {
+        "concept": "filter_attack",
+        "mode": "absolute",
+        "phys": 300
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter decay to 80 ms.",
+    "ops": [
+      {
+        "concept": "filter_decay",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter decay to 250 ms.",
+    "ops": [
+      {
+        "concept": "filter_decay",
+        "mode": "absolute",
+        "phys": 250
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter decay to 900 ms.",
+    "ops": [
+      {
+        "concept": "filter_decay",
+        "mode": "absolute",
+        "phys": 900
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter sustain to 15 percent.",
+    "ops": [
+      {
+        "concept": "filter_sustain",
+        "mode": "absolute",
+        "phys": 15
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter sustain to 45 percent.",
+    "ops": [
+      {
+        "concept": "filter_sustain",
+        "mode": "absolute",
+        "phys": 45
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the filter sustain to 70 percent.",
+    "ops": [
+      {
+        "concept": "filter_sustain",
+        "mode": "absolute",
+        "phys": 70
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO wave to Sine.",
+    "ops": [
+      {
+        "concept": "lfo1_wave",
+        "mode": "absolute",
+        "phys": "Sine"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO wave to Triangle.",
+    "ops": [
+      {
+        "concept": "lfo1_wave",
+        "mode": "absolute",
+        "phys": "Triangle"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO wave to Saw.",
+    "ops": [
+      {
+        "concept": "lfo1_wave",
+        "mode": "absolute",
+        "phys": "Saw"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO wave to Square.",
+    "ops": [
+      {
+        "concept": "lfo1_wave",
+        "mode": "absolute",
+        "phys": "Square"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO wave to S&H.",
+    "ops": [
+      {
+        "concept": "lfo1_wave",
+        "mode": "absolute",
+        "phys": "S&H"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO rate to 0.25 Hz.",
+    "ops": [
+      {
+        "concept": "lfo1_rate",
+        "mode": "absolute",
+        "phys": 0.25
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO rate to 1.5 Hz.",
+    "ops": [
+      {
+        "concept": "lfo1_rate",
+        "mode": "absolute",
+        "phys": 1.5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO rate to 4 Hz.",
+    "ops": [
+      {
+        "concept": "lfo1_rate",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO rate to 8 Hz.",
+    "ops": [
+      {
+        "concept": "lfo1_rate",
+        "mode": "absolute",
+        "phys": 8
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO depth to 10 percent.",
+    "ops": [
+      {
+        "concept": "lfo1_depth",
+        "mode": "absolute",
+        "phys": 10
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO depth to 25 percent.",
+    "ops": [
+      {
+        "concept": "lfo1_depth",
+        "mode": "absolute",
+        "phys": 25
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the LFO depth to 50 percent.",
+    "ops": [
+      {
+        "concept": "lfo1_depth",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB around 300 Hz on the vocal to clear the mud."
+    "kind": "device",
+    "prompt": "Set the high-pass enable to Off.",
+    "ops": [
+      {
+        "concept": "hpf_active",
+        "mode": "absolute",
+        "phys": "Off"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "parametric_eq",
-    "prompt": "Boost the air band above 10 kHz gently on the overheads."
+    "kind": "device",
+    "prompt": "Set the high-pass enable to On.",
+    "ops": [
+      {
+        "concept": "hpf_active",
+        "mode": "absolute",
+        "phys": "On"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "parametric_eq",
-    "prompt": "High-pass the guitar at 80 Hz and leave the rest alone."
+    "kind": "device",
+    "prompt": "Set the high-pass frequency to 40 Hz.",
+    "ops": [
+      {
+        "concept": "hpf_freq",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "parametric_eq",
-    "prompt": "Notch out the 2.5 kHz ring on the snare with a narrow Q."
+    "kind": "device",
+    "prompt": "Set the high-pass frequency to 80 Hz.",
+    "ops": [
+      {
+        "concept": "hpf_freq",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-pass frequency to 120 Hz.",
+    "ops": [
+      {
+        "concept": "hpf_freq",
+        "mode": "absolute",
+        "phys": 120
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-pass frequency to 200 Hz.",
+    "ops": [
+      {
+        "concept": "hpf_freq",
+        "mode": "absolute",
+        "phys": 200
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf frequency to 80 Hz.",
+    "ops": [
+      {
+        "concept": "low_shelf_freq",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf frequency to 120 Hz.",
+    "ops": [
+      {
+        "concept": "low_shelf_freq",
+        "mode": "absolute",
+        "phys": 120
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf frequency to 180 Hz.",
+    "ops": [
+      {
+        "concept": "low_shelf_freq",
+        "mode": "absolute",
+        "phys": 180
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf gain down to -4 dB.",
+    "ops": [
+      {
+        "concept": "low_shelf_gain",
+        "mode": "absolute",
+        "phys": -4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf gain down to -2 dB.",
+    "ops": [
+      {
+        "concept": "low_shelf_gain",
+        "mode": "absolute",
+        "phys": -2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf gain to 2 dB.",
+    "ops": [
+      {
+        "concept": "low_shelf_gain",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-shelf gain to 4 dB.",
+    "ops": [
+      {
+        "concept": "low_shelf_gain",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid frequency to 200 Hz.",
+    "ops": [
+      {
+        "concept": "low_mid_freq",
+        "mode": "absolute",
+        "phys": 200
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid frequency to 300 Hz.",
+    "ops": [
+      {
+        "concept": "low_mid_freq",
+        "mode": "absolute",
+        "phys": 300
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid frequency to 500 Hz.",
+    "ops": [
+      {
+        "concept": "low_mid_freq",
+        "mode": "absolute",
+        "phys": 500
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid gain down to -5 dB.",
+    "ops": [
+      {
+        "concept": "low_mid_gain",
+        "mode": "absolute",
+        "phys": -5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid gain down to -3 dB.",
+    "ops": [
+      {
+        "concept": "low_mid_gain",
+        "mode": "absolute",
+        "phys": -3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid gain to 2 dB.",
+    "ops": [
+      {
+        "concept": "low_mid_gain",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid gain to 3 dB.",
+    "ops": [
+      {
+        "concept": "low_mid_gain",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid Q to 0.7 Q.",
+    "ops": [
+      {
+        "concept": "low_mid_q",
+        "mode": "absolute",
+        "phys": 0.7
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid Q to 1.4 Q.",
+    "ops": [
+      {
+        "concept": "low_mid_q",
+        "mode": "absolute",
+        "phys": 1.4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid Q to 4 Q.",
+    "ops": [
+      {
+        "concept": "low_mid_q",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid frequency to 2000 Hz.",
+    "ops": [
+      {
+        "concept": "high_mid_freq",
+        "mode": "absolute",
+        "phys": 2000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid frequency to 3500 Hz.",
+    "ops": [
+      {
+        "concept": "high_mid_freq",
+        "mode": "absolute",
+        "phys": 3500
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid frequency to 5000 Hz.",
+    "ops": [
+      {
+        "concept": "high_mid_freq",
+        "mode": "absolute",
+        "phys": 5000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid gain down to -3 dB.",
+    "ops": [
+      {
+        "concept": "high_mid_gain",
+        "mode": "absolute",
+        "phys": -3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid gain down to -1.5 dB.",
+    "ops": [
+      {
+        "concept": "high_mid_gain",
+        "mode": "absolute",
+        "phys": -1.5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid gain to 2 dB.",
+    "ops": [
+      {
+        "concept": "high_mid_gain",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid gain to 4 dB.",
+    "ops": [
+      {
+        "concept": "high_mid_gain",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid Q to 0.8 Q.",
+    "ops": [
+      {
+        "concept": "high_mid_q",
+        "mode": "absolute",
+        "phys": 0.8
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid Q to 1.6 Q.",
+    "ops": [
+      {
+        "concept": "high_mid_q",
+        "mode": "absolute",
+        "phys": 1.6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid Q to 6 Q.",
+    "ops": [
+      {
+        "concept": "high_mid_q",
+        "mode": "absolute",
+        "phys": 6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf frequency to 8000 Hz.",
+    "ops": [
+      {
+        "concept": "high_shelf_freq",
+        "mode": "absolute",
+        "phys": 8000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf frequency to 10000 Hz.",
+    "ops": [
+      {
+        "concept": "high_shelf_freq",
+        "mode": "absolute",
+        "phys": 10000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf frequency to 12000 Hz.",
+    "ops": [
+      {
+        "concept": "high_shelf_freq",
+        "mode": "absolute",
+        "phys": 12000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf gain down to -3 dB.",
+    "ops": [
+      {
+        "concept": "high_shelf_gain",
+        "mode": "absolute",
+        "phys": -3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf gain to 1.5 dB.",
+    "ops": [
+      {
+        "concept": "high_shelf_gain",
+        "mode": "absolute",
+        "phys": 1.5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf gain to 2 dB.",
+    "ops": [
+      {
+        "concept": "high_shelf_gain",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf gain to 4 dB.",
+    "ops": [
+      {
+        "concept": "high_shelf_gain",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-pass frequency to 5000 Hz.",
+    "ops": [
+      {
+        "concept": "lpf_freq",
+        "mode": "absolute",
+        "phys": 5000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-pass frequency to 8000 Hz.",
+    "ops": [
+      {
+        "concept": "lpf_freq",
+        "mode": "absolute",
+        "phys": 8000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-pass frequency to 12000 Hz.",
+    "ops": [
+      {
+        "concept": "lpf_freq",
+        "mode": "absolute",
+        "phys": 12000
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "compressor",
-    "prompt": "Set a medium ratio and catch the vocal peaks around -18 dB."
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -12 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -12
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "compressor",
-    "prompt": "Slow the attack so the kick transient still punches through."
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -18 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -18
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "compressor",
-    "prompt": "Add a few dB of makeup gain after compressing the bass."
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -24 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -24
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "compressor",
-    "prompt": "Tighten the drum bus with a fast release and about 4 dB of gain reduction."
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -30 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -30
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -36 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -36
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -48 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -48
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the ratio to 2:1.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the ratio to 3:1.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the ratio to 4:1.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the ratio to 6:1.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the ratio to 8:1.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 8
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the ratio to 12:1.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor attack to 3 ms.",
+    "ops": [
+      {
+        "concept": "attack",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor attack to 10 ms.",
+    "ops": [
+      {
+        "concept": "attack",
+        "mode": "absolute",
+        "phys": 10
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor attack to 25 ms.",
+    "ops": [
+      {
+        "concept": "attack",
+        "mode": "absolute",
+        "phys": 25
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor attack to 60 ms.",
+    "ops": [
+      {
+        "concept": "attack",
+        "mode": "absolute",
+        "phys": 60
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor release to 40 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor release to 100 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 100
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor release to 180 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 180
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor release to 500 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 500
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor knee to 3 dB.",
+    "ops": [
+      {
+        "concept": "knee",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor knee to 6 dB.",
+    "ops": [
+      {
+        "concept": "knee",
+        "mode": "absolute",
+        "phys": 6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor knee to 12 dB.",
+    "ops": [
+      {
+        "concept": "knee",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the sidechain high-pass to 50 Hz.",
+    "ops": [
+      {
+        "concept": "sc_hpf",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the sidechain high-pass to 80 Hz.",
+    "ops": [
+      {
+        "concept": "sc_hpf",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the sidechain high-pass to 120 Hz.",
+    "ops": [
+      {
+        "concept": "sc_hpf",
+        "mode": "absolute",
+        "phys": 120
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the sidechain high-pass to 200 Hz.",
+    "ops": [
+      {
+        "concept": "sc_hpf",
+        "mode": "absolute",
+        "phys": 200
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the makeup gain to 1 dB.",
+    "ops": [
+      {
+        "concept": "makeup",
+        "mode": "absolute",
+        "phys": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the makeup gain to 2 dB.",
+    "ops": [
+      {
+        "concept": "makeup",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the makeup gain to 3 dB.",
+    "ops": [
+      {
+        "concept": "makeup",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the makeup gain to 6 dB.",
+    "ops": [
+      {
+        "concept": "makeup",
+        "mode": "absolute",
+        "phys": 6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor mix to 25 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 25
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor mix to 50 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor mix to 80 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "reverb",
-    "prompt": "Shorten the decay to under a second for a tight room on the snare."
+    "kind": "device",
+    "prompt": "Set the reverb decay to 0.5 s.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 0.5
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "reverb",
-    "prompt": "Push the pre-delay to about 40 ms so the vocal stays upfront."
+    "kind": "device",
+    "prompt": "Set the reverb decay to 0.8 s.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 0.8
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "reverb",
-    "prompt": "Darken the reverb tail and drop the wet mix to 15 percent."
+    "kind": "device",
+    "prompt": "Set the reverb decay to 1.6 s.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 1.6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb decay to 2.4 s.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 2.4
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb decay to 5 s.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the pre-delay to 15 ms.",
+    "ops": [
+      {
+        "concept": "predelay",
+        "mode": "absolute",
+        "phys": 15
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the pre-delay to 40 ms.",
+    "ops": [
+      {
+        "concept": "predelay",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the pre-delay to 70 ms.",
+    "ops": [
+      {
+        "concept": "predelay",
+        "mode": "absolute",
+        "phys": 70
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the pre-delay to 120 ms.",
+    "ops": [
+      {
+        "concept": "predelay",
+        "mode": "absolute",
+        "phys": 120
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the room size to 20 percent.",
+    "ops": [
+      {
+        "concept": "room_size",
+        "mode": "absolute",
+        "phys": 20
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the room size to 45 percent.",
+    "ops": [
+      {
+        "concept": "room_size",
+        "mode": "absolute",
+        "phys": 45
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the room size to 75 percent.",
+    "ops": [
+      {
+        "concept": "room_size",
+        "mode": "absolute",
+        "phys": 75
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb damping to 2500 Hz.",
+    "ops": [
+      {
+        "concept": "damping",
+        "mode": "absolute",
+        "phys": 2500
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb damping to 4000 Hz.",
+    "ops": [
+      {
+        "concept": "damping",
+        "mode": "absolute",
+        "phys": 4000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb damping to 7000 Hz.",
+    "ops": [
+      {
+        "concept": "damping",
+        "mode": "absolute",
+        "phys": 7000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb damping to 12000 Hz.",
+    "ops": [
+      {
+        "concept": "damping",
+        "mode": "absolute",
+        "phys": 12000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb bass trim to 60 Hz.",
+    "ops": [
+      {
+        "concept": "low_cut",
+        "mode": "absolute",
+        "phys": 60
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb bass trim to 100 Hz.",
+    "ops": [
+      {
+        "concept": "low_cut",
+        "mode": "absolute",
+        "phys": 100
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb bass trim to 180 Hz.",
+    "ops": [
+      {
+        "concept": "low_cut",
+        "mode": "absolute",
+        "phys": 180
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb mix to 12 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb mix to 18 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 18
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb mix to 28 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 28
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb mix to 40 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "delay",
-    "prompt": "Set a dotted-eighth delay synced to the tempo with low feedback."
+    "kind": "device",
+    "prompt": "Set the delay sync to Free_ms.",
+    "ops": [
+      {
+        "concept": "sync_mode",
+        "mode": "absolute",
+        "phys": "Free_ms"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "delay",
-    "prompt": "Filter the repeats so they get darker each time."
+    "kind": "device",
+    "prompt": "Set the delay sync to Tempo_Sync.",
+    "ops": [
+      {
+        "concept": "sync_mode",
+        "mode": "absolute",
+        "phys": "Tempo_Sync"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "delay",
-    "prompt": "Ping-pong the delay and keep the mix subtle behind the lead."
+    "kind": "device",
+    "prompt": "Set the delay time to 80 ms.",
+    "ops": [
+      {
+        "concept": "delay_time",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay time to 150 ms.",
+    "ops": [
+      {
+        "concept": "delay_time",
+        "mode": "absolute",
+        "phys": 150
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay time to 250 ms.",
+    "ops": [
+      {
+        "concept": "delay_time",
+        "mode": "absolute",
+        "phys": 250
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay time to 480 ms.",
+    "ops": [
+      {
+        "concept": "delay_time",
+        "mode": "absolute",
+        "phys": 480
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay division to 1/16.",
+    "ops": [
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/16"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay division to 1/8.",
+    "ops": [
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/8"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay division to 1/8D.",
+    "ops": [
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/8D"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay division to 1/4.",
+    "ops": [
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/4"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay division to 1/4D.",
+    "ops": [
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/4D"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay division to 1/2.",
+    "ops": [
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/2"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay feedback to 12 percent.",
+    "ops": [
+      {
+        "concept": "feedback",
+        "mode": "absolute",
+        "phys": 12
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay feedback to 25 percent.",
+    "ops": [
+      {
+        "concept": "feedback",
+        "mode": "absolute",
+        "phys": 25
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay feedback to 40 percent.",
+    "ops": [
+      {
+        "concept": "feedback",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay feedback to 55 percent.",
+    "ops": [
+      {
+        "concept": "feedback",
+        "mode": "absolute",
+        "phys": 55
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay cutoff to 1200 Hz.",
+    "ops": [
+      {
+        "concept": "filter_cutoff",
+        "mode": "absolute",
+        "phys": 1200
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay cutoff to 2500 Hz.",
+    "ops": [
+      {
+        "concept": "filter_cutoff",
+        "mode": "absolute",
+        "phys": 2500
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay cutoff to 5000 Hz.",
+    "ops": [
+      {
+        "concept": "filter_cutoff",
+        "mode": "absolute",
+        "phys": 5000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay cutoff to 9000 Hz.",
+    "ops": [
+      {
+        "concept": "filter_cutoff",
+        "mode": "absolute",
+        "phys": 9000
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the ping-pong to Off.",
+    "ops": [
+      {
+        "concept": "ping_pong",
+        "mode": "absolute",
+        "phys": "Off"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the ping-pong to On.",
+    "ops": [
+      {
+        "concept": "ping_pong",
+        "mode": "absolute",
+        "phys": "On"
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay mix to 15 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 15
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay mix to 22 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 22
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay mix to 35 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 35
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the saturator just enough to add harmonics on the bass."
+    "kind": "device",
+    "prompt": "Set the drive to 3 dB.",
+    "ops": [
+      {
+        "concept": "drive",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Soften the high end of the saturation so the hats don't get harsh."
+    "kind": "device",
+    "prompt": "Set the drive to 6 dB.",
+    "ops": [
+      {
+        "concept": "drive",
+        "mode": "absolute",
+        "phys": 6
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Blend in parallel saturation at about 30 percent on the drum bus."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dB and catch only the loudest peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Ease the limiter gain so we're not hitting more than 2 dB of reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Turn on true-peak limiting before I bounce the master."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor, half notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a syncopated bassline in E minor following the kick."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat at 122 BPM with hats on the offbeats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in D Dorian using mostly the pentatonic tones."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize these notes to 1/16 and leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chorus chords higher and add the 7ths."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Drop the bass an octave on the downbeats of each bar."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Replace the straight hats with a trap-style roll into bar 8."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Transpose the hook up a minor third and keep it in F# minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Humanize the chord velocities so the top note is a bit louder."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Lengthen the sustained pads to fill the gaps between stabs."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add ghost snares on the e of 2 and the a of 4."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "spectral_edit",
-    "prompt": "Paint out the hiss between vocal phrases with the spectral editor."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution",
-    "prompt": "Load my cathedral impulse response into the reverb."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain this compressor to the kick on track 4."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "wavetable",
-    "prompt": "Scan the wavetable position with an LFO synced to 1/4 notes."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "mpe",
-    "prompt": "Enable MPE so slide on each finger bends only that note."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "mid_side",
-    "prompt": "Widen only the side channel above 4 kHz and keep the mid mono."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "arpeggiator",
-    "prompt": "Turn on the arp, up-down pattern, two octaves, 1/16 rate."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Freeze a grain from the sample and spray it with random position."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Close the filter halfway, slow the filter envelope, and drop osc 2 an octave."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "Set a 4:1 ratio, 10 ms attack, 80 ms release, and match the output level."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, cut 250 Hz by 2 dB, and add a small 8 kHz shelf."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Set a 1.8 s decay, 25 ms pre-delay, and roll off the tail below 200 Hz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note time, 30 percent feedback, high cut at 4 kHz, and 20 percent wet."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Short amp decay, high filter resonance, and a little noise for the hat-like blip."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and add a touch of resonance so the lead cuts."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Drop the oscillator octave and switch the waveform to a saw."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the pluck doesn't ring into the next note."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Detune the second oscillator slightly for a wider pad."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB around 300 Hz on the bass to clear the mud."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Add a gentle high shelf above 8 kHz on the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out that ringing around 2.5 kHz on the snare."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the guitar at 80 Hz so it stops fighting the kick."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Tighten the vocal with a 3:1 ratio and a medium attack."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set a fast attack on the drum bus so the transients sit back a little."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Raise the makeup gain until the compressed bass matches the dry level."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the release on the piano compressor so it breathes with the chords."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the reverb tail on the snare to about a second."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Pull the vocal reverb pre-delay up so the words stay in front."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Darken the plate on the backing vocals, it's too bright."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and bring the feedback down."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Filter the delay repeats so they don't clash with the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Ping-pong the guitar delay and keep the mix fairly low."
+    "kind": "device",
+    "prompt": "Set the drive to 10 dB.",
+    "ops": [
+      {
+        "concept": "drive",
+        "mode": "absolute",
+        "phys": 10
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the bass a little so the low mids come forward on small speakers."
+    "kind": "device",
+    "prompt": "Set the drive to 16 dB.",
+    "ops": [
+      {
+        "concept": "drive",
+        "mode": "absolute",
+        "phys": 16
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Add soft saturation on the drum bus, nothing crunchy."
+    "kind": "device",
+    "prompt": "Set the saturation mode to Tape.",
+    "ops": [
+      {
+        "concept": "curve_type",
+        "mode": "absolute",
+        "phys": "Tape"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Back off the drive on the vocal saturator, it's getting harsh."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Catch the master peaks with the limiter and leave about 1 dB of headroom."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Raise the limiter ceiling to -0.3 dB so it isn't slamming as hard."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Ease the input into the limiter until gain reduction stays under 2 dB."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am F C G progression in A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple root-note bassline in E minor, eighth notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat at 122 BPM, kick on every beat."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch a sparse melody in D major using the pentatonic scale."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chorus chords in C major with the third on top."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize this hi-hat clip to 1/16 and leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Make the bass follow the kick, syncopated, in F minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Drop the snare on 2 and 4 and add a clap layered on the backbeat."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Transpose the lead up a fifth and keep it in G mixolydian."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the verse into sustained whole-note chords in B flat major."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Humanize the velocity on this piano clip so it isn't so even."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Write a halftime trap hat pattern with rolls into the snare."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "arpeggiator",
-    "prompt": "Turn on the arpeggiator and set it to up-down at 1/16."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain the pad to the kick with a quick duck."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "wavetable",
-    "prompt": "Scan the wavetable position with an LFO synced to the bar."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Freeze a slice of the vocal and granulate it into a texture."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "midi_fx",
-    "prompt": "Add a chord MIDI effect that stacks a minor seventh on every note."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution",
-    "prompt": "Load a cathedral impulse response on the reverb."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "multiband",
-    "prompt": "Compress only the low band of the bass, leave the highs alone."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "step_sequencer",
-    "prompt": "Draw a 16-step pitch sequence on the synth and loop it."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "On the synth, close the filter halfway, lengthen the filter envelope decay, and drop osc 2 an octave."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "On the vocal compressor, set 4:1, a 15 ms attack, and bring the threshold down until you see 4 dB of reduction."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "On the EQ, high-pass at 100 Hz, cut 2 dB at 400 Hz, and add a small boost around 3 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to 1/8, feedback around 30%, and roll off the highs on the repeats."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Give the vocal a short hall, low decay, and a darker tone so it stays out of the way."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Make the bass patch mono, tighten the amp envelope, and add a little filter drive."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch the oscillator to a saw and detune it slightly."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the notes don't hang."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Add a little filter resonance, just enough to whistle."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut 3 dB around 250 Hz, that low-mid mud."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the track at 80 Hz with a gentle slope."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost 4 kHz a couple dB for more presence."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out the ring at 2.4 kHz, keep the Q tight."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set the threshold so the gain reduction sits around 4 dB."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the attack so the transient still punches through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Use a 4:1 ratio and a medium release."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Raise the makeup gain to match the bypassed level."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the decay to about 1.2 seconds."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Pull the wet mix down to 18%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Darken the reverb tail, roll off the highs."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Add a bit of pre-delay so the vocal stays in front."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay time to a dotted eighth."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Drop the feedback so it only repeats twice."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "High-pass the delay repeats around 400 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Ping-pong the delay and keep the mix subtle."
+    "kind": "device",
+    "prompt": "Set the saturation mode to Tube.",
+    "ops": [
+      {
+        "concept": "curve_type",
+        "mode": "absolute",
+        "phys": "Tube"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the saturator until the peaks just round off."
+    "kind": "device",
+    "prompt": "Set the saturation mode to SoftClip.",
+    "ops": [
+      {
+        "concept": "curve_type",
+        "mode": "absolute",
+        "phys": "SoftClip"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Switch to tape saturation and ease the drive back."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dB and catch only the peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Pull the limiter threshold down until you see 2 dB of reduction."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple eighth-note bassline in G dorian following the roots."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a boom-bap kick and snare at 92 BPM."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in D major pentatonic, mostly quarter notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize this clip to 1/16 and leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chords as close triads in the middle register."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add closed hats on every 16th and open the hat on the offbeats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Make the bass syncopated and lock it to F minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Transpose the clip up a fifth and stay in E mixolydian."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Humanize the velocities so the downbeats are stronger."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the last chord into a Cmaj7 and hold it for two bars."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Drop a clap on 2 and 4 and a ghost snare before the 3."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Enable the sidechain input on this compressor from the kick."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Load the vintage plate impulse from the factory library."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Turn on the wavetable oscillator and scan the position with an LFO."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Switch the EQ to mid/side and cut the side low end."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Engage the lookahead on the limiter and set it to 5 ms."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Route the delay feedback through the built-in filter module."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Add a second band of multiband compression on the highs."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Open the modulation matrix and assign velocity to filter cutoff."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Saw wave, cutoff around 1.2 kHz, short decay, and a touch of resonance."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, cut 2 dB at 300 Hz, and a small shelf up at 8 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "3:1 ratio, 15 ms attack, auto release, and makeup so the level matches."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "1.8 s decay, 25 ms pre-delay, darker tone, wet at 20%."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, two repeats, low-pass the echoes, mix at 15%."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Square sub an octave down, filter envelope opening on the attack, release around 400 ms."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 1.2 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch osc 2 to a saw and detune it +7 cents."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release to about 180 ms."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Turn the filter resonance up to about 45%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut 3 dB around 250 Hz with a medium Q."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Add a high shelf of +2 dB starting at 8 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the track at 80 Hz, 12 dB/oct."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out the ring at 3.4 kHz, narrow Q."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set the threshold to -18 dB and the ratio to 4:1."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the attack to 30 ms so the transient gets through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Bring the release down to about 80 ms."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Add 4 dB of makeup gain."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Set the decay to 1.8 seconds."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Pull the wet mix down to 18%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "High-pass the reverb tail at 200 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay time to a dotted eighth."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Drop the feedback to about 25%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Low-pass the repeats around 4 kHz."
+    "kind": "device",
+    "prompt": "Set the saturation mode to HardClip.",
+    "ops": [
+      {
+        "concept": "curve_type",
+        "mode": "absolute",
+        "phys": "HardClip"
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Push the drive to about 6 dB."
+    "kind": "device",
+    "prompt": "Set the saturation tone down to -30 percent.",
+    "ops": [
+      {
+        "concept": "tone",
+        "mode": "absolute",
+        "phys": -30
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Switch the saturation to a tape curve."
+    "kind": "device",
+    "prompt": "Set the saturation tone down to -10 percent.",
+    "ops": [
+      {
+        "concept": "tone",
+        "mode": "absolute",
+        "phys": -10
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Mix the saturation back to 40% wet."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dBTP."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Raise the limiter gain until peaks sit around -8 LUFS short-term."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Turn on true peak limiting."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar loop of Am\u2013F\u2013C\u2013G in the key of A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a syncopated bassline in D dorian, mostly roots and fifths."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a house kick on every beat and offbeat hats at 122 BPM."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in E minor pentatonic, sparse on the downbeats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chords as close triads in C major, no notes below C3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize the clip to 1/16 and leave a little swing, about 58%."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Put a snare on 2 and 4 and a clap layered an 1/16 late."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Make the bass follow the chord roots in F# minor, eighth notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Constrain the piano roll to G mixolydian."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn bar 3 into a sus2 and resolve it on beat 3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Duplicate the phrase up an octave for the last two bars."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add a tom fill in the last beat of bar 8, 16th notes."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "wavetable",
-    "prompt": "Load a wavetable and scan the position with an LFO."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain this compressor to the kick bus."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution",
-    "prompt": "Load a convolution impulse of a medium hall."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "multiband",
-    "prompt": "Split the compressor into three bands and only squeeze the low mids."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Granular-freeze the sample and spray grains at 40 ms."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "mid_side",
-    "prompt": "EQ the side channel only and boost 10 kHz by 2 dB."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "arp",
-    "prompt": "Turn on the arpeggiator, up pattern, 1/16 rate."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "pitch_correction",
-    "prompt": "Autotune the vocal to C major with a fast retune."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Saw osc, low-pass at 800 Hz, short decay, no sustain."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Square wave, filter envelope amount +40, cutoff 2 kHz, resonance 30."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "HPF at 100 Hz, cut 2 dB at 400 Hz, shelf +1.5 dB at 10 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "Threshold -16 dB, ratio 3:1, attack 10 ms, release 120 ms, 2 dB makeup."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "1/8 note delay, 30% feedback, 20% wet, high cut at 5 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Plate, 2.2 s decay, pre-delay 20 ms, wet 15%, damp the highs."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch the oscillator to a saw and detune it slightly."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp attack so the note hits immediately."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Add a little filter resonance, nothing squeaky."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB around 300 Hz, the mud is sitting there."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost the air band gently above 10 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass this track at 80 Hz with a gentle slope."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out the ring at 2.5 kHz, keep the Q tight."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set a 4:1 ratio and aim for about 3 dB of gain reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the attack so the transient still punches through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Bring the release down so the vocal doesn't pump."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Lower the threshold until the quiet phrases sit with the loud ones."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the decay to under a second, this room is too big."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Roll off the reverb highs so it sits behind the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Push the pre-delay to about 40 ms so the dry vocal stays clear."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and keep the feedback low."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Filter the repeats so they get darker each time."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Turn the mix down to around 15 percent, just a slap."
+    "kind": "device",
+    "prompt": "Set the saturation tone to 15 percent.",
+    "ops": [
+      {
+        "concept": "tone",
+        "mode": "absolute",
+        "phys": 15
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the saturator until the snare has a little hair."
+    "kind": "device",
+    "prompt": "Set the saturation tone to 40 percent.",
+    "ops": [
+      {
+        "concept": "tone",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Soften the drive, it's breaking up too hard on the bass."
+    "kind": "device",
+    "prompt": "Set the saturator output down to -6 dB.",
+    "ops": [
+      {
+        "concept": "output_gain",
+        "mode": "absolute",
+        "phys": -6
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Add even-order warmth and leave the high end clean."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dB and catch only the peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Ease the limiter gain so we're not slamming the ceiling."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Lookahead on, and keep gain reduction under 2 dB."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple eighth-note bassline locked to the root of each chord."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic kick-snare pattern at 96 BPM with hats on the offbeats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch a pentatonic melody in D minor, mostly stepwise, two bars."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice these chords with the third on top and keep them in one octave."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize the hi-hats to a 1/16 grid but leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Drop the bass an octave on the downbeats of bars 1 and 3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add a ghost snare on the 'e' of beat 2 and keep it quiet."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Constrain the lead to C major and avoid the fourth on strong beats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the sustained pads into stabs on beats 2 and 4."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Transpose the hook up a fifth and shorten the last note."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Humanize the velocities so the accents land on 1 and 3."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain the pad to the kick with a fast release."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "automation",
-    "prompt": "Automate the filter cutoff to open across the last eight bars."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "modulation",
-    "prompt": "Route an LFO to the delay time for a slow wow."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "midi_fx",
-    "prompt": "Add an arpeggiator on the chord track, 1/16 notes, two octaves up."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "spectral",
-    "prompt": "Use a spectral EQ to pull the vocal out of the reverb tail."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Freeze a slice of the vocal and granulate it into a pad."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "multiband",
-    "prompt": "Multiband-compress the low end only, leave the mids alone."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution",
-    "prompt": "Load a plate impulse and blend it under the snare."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Saw wave, cutoff near 1.2 kHz, medium resonance, and a slow filter envelope."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, dip 2 dB at 400 Hz, and a small shelf up at 8 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "Ratio 3:1, attack around 20 ms, release near 150 ms, and make up the lost gain."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Decay about 1.4 s, pre-delay 25 ms, and darken the tail with a high cut."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, feedback around 30 percent, and a low-pass on the repeats."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Square sub an octave down, short amp decay, and close the filter for a pluck."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 1.2 kHz so the lead sits behind the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch oscillator 2 to a saw one octave down and pull its level to about 40%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release to 180 ms so the pluck doesn't hang into the next hit."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Add a slow LFO to the filter cutoff, around 0.3 Hz, with a shallow depth."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB at 280 Hz with a medium Q to clear the mud on the guitar bus."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost 4 kHz by 2 dB, wide bell, so the vocal cuts through the chorus."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the kick send at 40 Hz and leave everything above it alone."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Shelf off 1.5 dB above 10 kHz on the overheads, they're a little hissy."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set the compressor to a 4:1 ratio, threshold around -18 dB, and a medium attack so the snare still cracks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the release to about 250 ms so the bass doesn't pump on every note."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Aim for 3 to 4 dB of gain reduction on the vocal and make up the level."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Use a fast attack on the room mic so the cymbal wash stays controlled."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the reverb decay to 1.1 seconds and darken the tail a little."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Push the pre-delay to 35 ms so the vocal stays upfront before the room hits."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Drop the wet mix to 18% on the snare plate."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and keep the feedback around 25%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "High-pass the delay repeats at 400 Hz so they don't clutter the low end."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Ping-pong the delay and pull the mix down until it's just a hint on the ad-libs."
+    "kind": "device",
+    "prompt": "Set the saturator output down to -2 dB.",
+    "ops": [
+      {
+        "concept": "output_gain",
+        "mode": "absolute",
+        "phys": -2
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the saturator until the bass has a bit of edge, then back the output so the level doesn't jump."
+    "kind": "device",
+    "prompt": "Set the saturator output to 0 dB.",
+    "ops": [
+      {
+        "concept": "output_gain",
+        "mode": "absolute",
+        "phys": 0
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Switch to a tape-style saturation and keep it subtle on the drum bus, maybe 2 dB of extra harmonics."
+    "kind": "device",
+    "prompt": "Set the saturator output to 3 dB.",
+    "ops": [
+      {
+        "concept": "output_gain",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Soften the drive on the synth stab, it's clipping the transient too hard."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the limiter ceiling to -1 dB and only catch the loudest peaks on the master."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Raise the limiter input until you're getting about 1.5 dB of gain reduction on the chorus."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Lengthen the limiter release so the kick doesn't duck the whole mix."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "key",
-    "prompt": "Transpose this MIDI clip up to F minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "key",
-    "prompt": "Move the whole phrase down a fifth so it sits in A."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Quantize the melody notes to D dorian and leave the rhythm as it is."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Rewrite the topline so every note stays inside C# minor pentatonic."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Turn this pad chord into straight eighth-note stabs."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Swing the hi-hat pattern to about 58% and keep the kick on the grid."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Lay down a four-bar loop of Am, F, C, G in the mid register."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Add a sus2 voicing on the last chord and hold it for two beats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Write a simple root-note bassline in E minor that follows the kick."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Octave-jump the bass on beat 3 of every other bar."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat at 122 bpm: kick on every beat, claps on 2 and 4, offbeat hats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add a ghost snare on the 'e' of 3 and pull its velocity down to around 40."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "wavetable",
-    "prompt": "Load a wavetable oscillator and scan the table position with an envelope."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Granularize the vocal sample and spray the grains across the stereo field."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain the pad compressor to the kick so it ducks on every hit."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution",
-    "prompt": "Load my cathedral impulse response into the reverb."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "multiband",
-    "prompt": "Compress only the low band of the drum bus and leave the mids and highs alone."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "mpe",
-    "prompt": "Enable MPE so slide on the controller bends each note independently."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "spectral",
-    "prompt": "Freeze the spectrum of the last chord and turn it into a pad."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "resampling",
-    "prompt": "Bounce this synth to audio and reverse the second bar."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "On the synth, set both oscillators to saws, close the filter to 800 Hz with a little resonance, and give the filter envelope a short decay."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 80 Hz, cut 2 dB at 350 Hz, and add a gentle 8 kHz shelf on the vocal."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "Ratio 3:1, threshold -16 dB, attack 12 ms, release 120 ms, and match the output level."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Plate reverb, 1.6 s decay, 25 ms pre-delay, high cut at 6 kHz, wet at 20%."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, 30% feedback, low cut at 300 Hz, and mix at 15%."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "limiter",
-    "prompt": "Ceiling at -0.8 dB, a touch more input gain, and a slower release so the master doesn't pump."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and add a touch of resonance so the lead cuts through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Drop the oscillator octave and detune the second osc slightly for a wider bass."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp envelope decay so the pluck doesn't ring into the next note."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch the filter to low-pass 24 dB and pull the cutoff down around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB around 300 Hz on the vocal to clear the mud."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Add a gentle high shelf from 8 kHz to bring the hi-hat air back."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out the 2.5 kHz ring on the snare with a narrow Q."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the guitar bus at 80 Hz so it stops fighting the kick."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set a medium ratio and a slower attack so the kick transient still punches."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Tighten the vocal compressor release so the tail doesn't pump with the bass."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Lower the threshold until you're getting about 4 dB of gain reduction on the chorus."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Use a fast attack on the drum bus compressor to glue the overheads."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the plate decay to about 1.2 seconds on the snare."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Roll off the reverb highs so the vocal tail sits behind the lead."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Increase the pre-delay a little so the dry vocal stays intelligible."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and keep the feedback low."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "High-pass the delay repeats so they don't muddy the low end."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Pull the delay mix down to a subtle slap on the guitar."
+    "kind": "device",
+    "prompt": "Set the saturation mix to 30 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 30
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the saturator just enough to add harmonics on the bass without fuzz."
+    "kind": "device",
+    "prompt": "Set the saturation mix to 50 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Soften the saturation type toward tape and back off the output so the level stays even."
+    "kind": "device",
+    "prompt": "Set the saturation mix to 100 percent.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 100
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter threshold down to -3 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -3
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter threshold down to -6 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -6
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter threshold down to -9 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -9
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter threshold down to -14 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -14
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter ceiling down to -0.5 dB.",
+    "ops": [
+      {
+        "concept": "ceiling",
+        "mode": "absolute",
+        "phys": -0.5
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter ceiling down to -1 dB.",
+    "ops": [
+      {
+        "concept": "ceiling",
+        "mode": "absolute",
+        "phys": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter ceiling down to -2 dB.",
+    "ops": [
+      {
+        "concept": "ceiling",
+        "mode": "absolute",
+        "phys": -2
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter release to 20 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 20
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter release to 45 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 45
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter release to 90 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 90
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter release to 180 ms.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 180
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -18 dB, the ratio to 4:1, the compressor attack to 15 ms, the compressor release to 120 ms, and the makeup gain to 3 dB.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -18
+      },
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 4
+      },
+      {
+        "concept": "attack",
+        "mode": "absolute",
+        "phys": 15
+      },
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 120
+      },
+      {
+        "concept": "makeup",
+        "mode": "absolute",
+        "phys": 3
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the compressor threshold down to -24 dB, the ratio to 6:1, the compressor knee to 6 dB, and the compressor mix to 40 percent at 122 BPM.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -24
+      },
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 6
+      },
+      {
+        "concept": "knee",
+        "mode": "absolute",
+        "phys": 6
+      },
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 40
+      }
+    ],
+    "tempo": 122
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the low-mid frequency to 300 Hz, the low-mid gain down to -3 dB, and the low-mid Q to 1.4 Q.",
+    "ops": [
+      {
+        "concept": "low_mid_freq",
+        "mode": "absolute",
+        "phys": 300
+      },
+      {
+        "concept": "low_mid_gain",
+        "mode": "absolute",
+        "phys": -3
+      },
+      {
+        "concept": "low_mid_q",
+        "mode": "absolute",
+        "phys": 1.4
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-pass enable to On and the high-pass frequency to 80 Hz.",
+    "ops": [
+      {
+        "concept": "hpf_active",
+        "mode": "absolute",
+        "phys": "On"
+      },
+      {
+        "concept": "hpf_freq",
+        "mode": "absolute",
+        "phys": 80
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-shelf frequency to 10000 Hz and the high-shelf gain to 2 dB.",
+    "ops": [
+      {
+        "concept": "high_shelf_freq",
+        "mode": "absolute",
+        "phys": 10000
+      },
+      {
+        "concept": "high_shelf_gain",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Set the high-mid frequency to 3500 Hz, the high-mid gain down to -2 dB, and the high-mid Q to 2 Q.",
+    "ops": [
+      {
+        "concept": "high_mid_freq",
+        "mode": "absolute",
+        "phys": 3500
+      },
+      {
+        "concept": "high_mid_gain",
+        "mode": "absolute",
+        "phys": -2
+      },
+      {
+        "concept": "high_mid_q",
+        "mode": "absolute",
+        "phys": 2
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 1 wave to Saw, the cutoff to 2200 Hz, and the resonance to 28 percent.",
+    "ops": [
+      {
+        "concept": "osc1_wave",
+        "mode": "absolute",
+        "phys": "Saw"
+      },
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 2200
+      },
+      {
+        "concept": "resonance",
+        "mode": "absolute",
+        "phys": 28
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the amp attack to 800 ms, the amp release to 2000 ms, the cutoff to 1400 Hz, and the unison detune to 18 percent.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "absolute",
+        "phys": 800
+      },
+      {
+        "concept": "amp_release",
+        "mode": "absolute",
+        "phys": 2000
+      },
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 1400
+      },
+      {
+        "concept": "unison_detune",
+        "mode": "absolute",
+        "phys": 18
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Set the oscillator 2 tune down to -12 semitones, the cutoff to 180 Hz, and the amp sustain to 75 percent.",
+    "ops": [
+      {
+        "concept": "osc2_semi",
+        "mode": "absolute",
+        "phys": -12
+      },
+      {
+        "concept": "cutoff",
+        "mode": "absolute",
+        "phys": 180
+      },
+      {
+        "concept": "amp_sustain",
+        "mode": "absolute",
+        "phys": 75
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb decay to 0.8 s, the pre-delay to 40 ms, and the reverb mix to 15 percent.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 0.8
+      },
+      {
+        "concept": "predelay",
+        "mode": "absolute",
+        "phys": 40
+      },
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 15
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Set the reverb decay to 2.4 s, the reverb damping to 4000 Hz, the reverb bass trim to 120 Hz, and the reverb mix to 18 percent.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "absolute",
+        "phys": 2.4
+      },
+      {
+        "concept": "damping",
+        "mode": "absolute",
+        "phys": 4000
+      },
+      {
+        "concept": "low_cut",
+        "mode": "absolute",
+        "phys": 120
+      },
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 18
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay sync to Tempo_Sync, the delay division to 1/8D, the delay feedback to 28 percent, and the delay mix to 18 percent.",
+    "ops": [
+      {
+        "concept": "sync_mode",
+        "mode": "absolute",
+        "phys": "Tempo_Sync"
+      },
+      {
+        "concept": "sync_div",
+        "mode": "absolute",
+        "phys": "1/8D"
+      },
+      {
+        "concept": "feedback",
+        "mode": "absolute",
+        "phys": 28
+      },
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 18
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Set the delay sync to Free_ms, the delay time to 180 ms, the delay feedback to 22 percent, and the delay cutoff to 3500 Hz.",
+    "ops": [
+      {
+        "concept": "sync_mode",
+        "mode": "absolute",
+        "phys": "Free_ms"
+      },
+      {
+        "concept": "delay_time",
+        "mode": "absolute",
+        "phys": 180
+      },
+      {
+        "concept": "feedback",
+        "mode": "absolute",
+        "phys": 22
+      },
+      {
+        "concept": "filter_cutoff",
+        "mode": "absolute",
+        "phys": 3500
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "saturator",
+    "kind": "device",
+    "prompt": "Set the saturation mode to Tape, the drive to 6 dB, the saturation mix to 40 percent, and the saturator output down to -2 dB.",
+    "ops": [
+      {
+        "concept": "curve_type",
+        "mode": "absolute",
+        "phys": "Tape"
+      },
+      {
+        "concept": "drive",
+        "mode": "absolute",
+        "phys": 6
+      },
+      {
+        "concept": "mix",
+        "mode": "absolute",
+        "phys": 40
+      },
+      {
+        "concept": "output_gain",
+        "mode": "absolute",
+        "phys": -2
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Set the limiter threshold down to -6 dB, the limiter ceiling down to -1 dB, and the limiter release to 50 ms.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -6
+      },
+      {
+        "concept": "ceiling",
+        "mode": "absolute",
+        "phys": -1
+      },
+      {
+        "concept": "release",
+        "mode": "absolute",
+        "phys": 50
+      }
+    ]
+  },
+  {
+    "category": "compound_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Set the sidechain high-pass to 90 Hz, the compressor threshold down to -20 dB, and the ratio to 4:1 at 110 BPM.",
+    "ops": [
+      {
+        "concept": "sc_hpf",
+        "mode": "absolute",
+        "phys": 90
+      },
+      {
+        "concept": "threshold",
+        "mode": "absolute",
+        "phys": -20
+      },
+      {
+        "concept": "ratio",
+        "mode": "absolute",
+        "phys": 4
+      }
+    ],
+    "tempo": 110
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Open the cutoff a bit so the lead gets brighter.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Close the cutoff so the pad sits further back.",
+    "ops": [
+      {
+        "concept": "cutoff",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the resonance until the filter starts to bite.",
+    "ops": [
+      {
+        "concept": "resonance",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the resonance so the lead is less peaky.",
+    "ops": [
+      {
+        "concept": "resonance",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Shorten the amp release so notes do not ring.",
+    "ops": [
+      {
+        "concept": "amp_release",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lengthen the amp release for a longer tail.",
+    "ops": [
+      {
+        "concept": "amp_release",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lengthen the amp attack for a slower fade in.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Shorten the amp attack so the bass speaks faster.",
+    "ops": [
+      {
+        "concept": "amp_attack",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the amp sustain so the note holds.",
+    "ops": [
+      {
+        "concept": "amp_sustain",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the amp sustain for a shorter body.",
+    "ops": [
+      {
+        "concept": "amp_sustain",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Shorten the amp decay for a tighter pluck.",
+    "ops": [
+      {
+        "concept": "amp_decay",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lengthen the amp decay.",
+    "ops": [
+      {
+        "concept": "amp_decay",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the noise level.",
+    "ops": [
+      {
+        "concept": "noise_level",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the noise level a little.",
+    "ops": [
+      {
+        "concept": "noise_level",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the unison detune for a wider pad.",
+    "ops": [
+      {
+        "concept": "unison_detune",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the unison detune for a tighter voice.",
+    "ops": [
+      {
+        "concept": "unison_detune",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Shorten the glide time.",
+    "ops": [
+      {
+        "concept": "glide",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lengthen the glide time.",
+    "ops": [
+      {
+        "concept": "glide",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the filter envelope amount.",
+    "ops": [
+      {
+        "concept": "filter_env_amt",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the filter envelope amount.",
+    "ops": [
+      {
+        "concept": "filter_env_amt",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the LFO rate.",
+    "ops": [
+      {
+        "concept": "lfo1_rate",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the LFO rate.",
+    "ops": [
+      {
+        "concept": "lfo1_rate",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the LFO depth.",
+    "ops": [
+      {
+        "concept": "lfo1_depth",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the LFO depth.",
+    "ops": [
+      {
+        "concept": "lfo1_depth",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the oscillator mix.",
+    "ops": [
+      {
+        "concept": "osc_mix",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lower the oscillator mix.",
+    "ops": [
+      {
+        "concept": "osc_mix",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Lengthen the filter attack.",
+    "ops": [
+      {
+        "concept": "filter_attack",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Shorten the filter decay.",
+    "ops": [
+      {
+        "concept": "filter_decay",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "subtractive_synth",
+    "kind": "device",
+    "prompt": "Raise the filter sustain.",
+    "ops": [
+      {
+        "concept": "filter_sustain",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Cut the low-mid gain to clear the mud.",
+    "ops": [
+      {
+        "concept": "low_mid_gain",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Boost the high-shelf gain a little.",
+    "ops": [
+      {
+        "concept": "high_shelf_gain",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Raise the high-pass frequency a bit.",
+    "ops": [
+      {
+        "concept": "hpf_freq",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Lower the low-pass frequency to take the edge off.",
+    "ops": [
+      {
+        "concept": "lpf_freq",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Cut the high-mid gain so the vocal is less harsh.",
+    "ops": [
+      {
+        "concept": "high_mid_gain",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Boost the low-shelf gain a little.",
+    "ops": [
+      {
+        "concept": "low_shelf_gain",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Cut the high-shelf gain to darken the top.",
+    "ops": [
+      {
+        "concept": "high_shelf_gain",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Lower the low-mid frequency.",
+    "ops": [
+      {
+        "concept": "low_mid_freq",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "parametric_eq",
+    "kind": "device",
+    "prompt": "Raise the high-mid frequency.",
+    "ops": [
+      {
+        "concept": "high_mid_freq",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Lower the compressor threshold so it works harder.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Raise the compressor threshold so only the peaks get caught.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Raise the ratio for denser compression.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Lower the ratio to ease the compression.",
+    "ops": [
+      {
+        "concept": "ratio",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Lengthen the compressor attack so the transient still punches.",
+    "ops": [
+      {
+        "concept": "attack",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Shorten the compressor attack to catch the click.",
+    "ops": [
+      {
+        "concept": "attack",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Shorten the compressor release so it recovers faster.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Lengthen the compressor release for a smoother recovery.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Raise the makeup gain a little.",
+    "ops": [
+      {
+        "concept": "makeup",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Raise the compressor mix.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Raise the compressor knee.",
+    "ops": [
+      {
+        "concept": "knee",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "compressor",
+    "kind": "device",
+    "prompt": "Raise the sidechain high-pass.",
+    "ops": [
+      {
+        "concept": "sc_hpf",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Shorten the reverb decay for a tighter room.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Lengthen the reverb decay for a bigger hall.",
+    "ops": [
+      {
+        "concept": "decay_time",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Darken the reverb damping.",
+    "ops": [
+      {
+        "concept": "damping",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Brighten the reverb damping.",
+    "ops": [
+      {
+        "concept": "damping",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Lower the reverb mix.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Lengthen the pre-delay.",
+    "ops": [
+      {
+        "concept": "predelay",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Raise the reverb bass trim.",
+    "ops": [
+      {
+        "concept": "low_cut",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Raise the room size.",
+    "ops": [
+      {
+        "concept": "room_size",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "reverb",
+    "kind": "device",
+    "prompt": "Lower the room size.",
+    "ops": [
+      {
+        "concept": "room_size",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Lower the delay feedback.",
+    "ops": [
+      {
+        "concept": "feedback",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Raise the delay feedback.",
+    "ops": [
+      {
+        "concept": "feedback",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Darken the delay cutoff.",
+    "ops": [
+      {
+        "concept": "filter_cutoff",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Lower the delay mix.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Shorten the delay time.",
+    "ops": [
+      {
+        "concept": "delay_time",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "delay",
+    "kind": "device",
+    "prompt": "Lengthen the delay time.",
+    "ops": [
+      {
+        "concept": "delay_time",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Add a little warmth on the drum bus, nothing crunchy."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the limiter ceiling to -1 dB and catch only the loudest peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Ease the limiter gain down so the master isn't constantly hitting the ceiling."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Use a slower release on the limiter so the chorus doesn't pump."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor, whole notes, octave 3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple eighth-note bassline in G minor that follows the root of each chord."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat: kick on every beat, claps on 2 and 4, hats on eighths."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in D dorian, mostly stepwise, sitting in the upper octave."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Quantize this clip to 1/16 and constrain the notes to C major pentatonic."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Turn the chord stabs into a syncopated off-beat pattern for two bars."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add ghost snares on the e of 2 and the a of 4 in this drum clip."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chorus chords as close triads around middle C in F major."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Write a walking bass in Bb major, quarter notes, one chorus long."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Transpose the hook up a fifth and keep it inside E minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Humanize the hi-hat velocities so the off-beats are a bit quieter."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Drop a four-on-the-floor kick and a closed hat on every 16th for 8 bars at 124 BPM."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "wavetable_osc",
-    "prompt": "Load a wavetable oscillator and scan the table position with an LFO."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain this compressor to the kick so the bass ducks on every hit."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Freeze the vocal and spray it as a granular cloud with a long grain size."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "mid_side",
-    "prompt": "EQ only the side channel above 6 kHz and leave the mid untouched."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution",
-    "prompt": "Load an impulse response of a tiled stairwell on the reverb."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "multiband",
-    "prompt": "Compress just the low band of the drum bus and leave the highs alone."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "arp",
-    "prompt": "Turn this chord into an up-down arpeggio at 1/16 with two octaves."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "fm_synth",
-    "prompt": "Switch the lead to a 2-operator FM patch and raise the modulator index."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "On the synth, drop cutoff to 1 kHz, set filter envelope decay to 400 ms, and detune osc 2 by 8 cents."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "On the vocal compressor, set ratio 4:1, attack 15 ms, release 80 ms, and makeup so the output matches the bypass level."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "On the EQ, high-pass at 100 Hz, cut 2 dB at 400 Hz, and add a wide boost around 3 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "On the reverb, set decay to 2.4 s, pre-delay to 30 ms, and darken the high damp."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "On the delay, use 1/8 note time, 25% feedback, and a low-pass on the repeats around 4 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "limiter",
-    "prompt": "On the limiter, set ceiling to -0.8 dB, raise input until GR peaks near 2 dB, and keep the release medium."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Turn the resonance up so the filter starts to whistle."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch osc 2 to a saw and detune it about 8 cents."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the notes don't hang."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut 3 dB around 250 Hz, fairly wide."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Add a gentle high shelf from 8 kHz, about +2 dB."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out that ring at 3.2 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the track at 80 Hz with a 12 dB slope."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set the threshold so the kick just kisses the gain reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Faster attack, around 5 ms, and a medium release."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Use a 4:1 ratio and about 4 dB of makeup gain."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Soften the knee so the compression isn't so grabby."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Short room, decay under a second, mostly early reflections."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Push the decay to about 3.5 seconds and roll off the highs."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Pre-delay around 40 ms and pull the wet mix down to 20%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, two repeats, low feedback."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Dotted eighth on the right, ping-pong, feedback around 35%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Darken the repeats with a low-pass in the feedback path."
+    "kind": "device",
+    "prompt": "Raise the drive.",
+    "ops": [
+      {
+        "concept": "drive",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive it just enough to add even harmonics, then trim the output."
+    "kind": "device",
+    "prompt": "Lower the drive.",
+    "ops": [
+      {
+        "concept": "drive",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Switch to tape and push the drive until the snare rounds off."
+    "kind": "device",
+    "prompt": "Darken the saturation tone.",
+    "ops": [
+      {
+        "concept": "tone",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Keep the dry signal and blend in about 30% saturation."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Ceiling at -1 dB and catch only the loudest peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Bring the input up until you're seeing about 2 dB of limiting."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Slow the release so the limiter doesn't pump on the kick."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar loop of Am7, Fmaj7, C, G in the key of A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple root-note bassline in D dorian, eighth notes, one octave down."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a boom-bap kick and snare at 92 BPM, hats on the offbeats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in E minor pentatonic, mostly quarter notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chords closer together and drop the bass note an octave."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize this clip to 1/16 but leave about 20% of the swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add a clap on 2 and 4 and a ghost snare before the 3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Make the bass follow the chord roots with a short octave jump on beat 4."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Transpose the clip up a minor third and stay in F# minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the triads into sus2 chords and hold them for a whole bar each."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Humanize the velocities so the downbeats are louder than the pickups."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Stretch the hi-hat pattern to 16th notes and mute every fourth hit."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "compressor",
-    "prompt": "Sidechain this compressor to the kick so the bass ducks on every hit."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "parametric_eq",
-    "prompt": "Switch this band to mid-side and cut 2 dB from the sides at 400 Hz."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "reverb",
-    "prompt": "Load a convolution impulse of a tiled stairwell."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "subtractive_synth",
-    "prompt": "Turn on the arpeggiator, up pattern, 1/16 rate, two octaves."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "limiter",
-    "prompt": "Enable true-peak limiting with 5 ms of lookahead."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "delay",
-    "prompt": "Set the delay time to the song tempo and lock it to dotted eighths."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "saturator",
-    "prompt": "Split the saturation into three bands and only drive the low mids."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "parametric_eq",
-    "prompt": "Match the EQ curve of the reference track automatically."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Saw on osc 1, low-pass at 1.2 kHz, medium resonance, short decay, long filter release."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "Ratio 3:1, threshold -18 dB, attack 10 ms, release 120 ms, 3 dB makeup."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Hall, 2.2 s decay, 25 ms pre-delay, high cut at 6 kHz, wet at 18%."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, cut 2 dB at 300 Hz, boost 1.5 dB at 4 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "1/8 note, feedback 40%, low-pass the repeats at 3 kHz, mix at 25%."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "saturator",
-    "prompt": "Tape mode, drive at 6 dB, tone rolled toward the lows, output trimmed 3 dB."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and add a touch of resonance so the lead cuts through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Detune the second oscillator slightly for a wider pad."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp envelope decay so the pluck dies faster."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Drop the filter cutoff and slow the envelope attack for a softer bass."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut a couple dB around 300 Hz on the vocal to clear the mud."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost the air band above 10 kHz, gently, on the overheads."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the guitar at about 80 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out that ringing around 2.5 kHz on the snare."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Tighten the drum bus with a 4:1 ratio and a medium attack."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Add a few dB of makeup gain after the vocal compressor."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the release so the bass doesn't pump."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Lower the threshold until you're getting about 3 dB of gain reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the hall decay to around 1.2 seconds."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Roll off the reverb highs so the vocal sits further back."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Increase pre-delay a little so the snare transient stays dry."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and bring the feedback down."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Darken the delay repeats with the tone control."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Ping-pong the delay and keep the mix around 20 percent."
+    "kind": "device",
+    "prompt": "Lower the saturation mix.",
+    "ops": [
+      {
+        "concept": "mix",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
   },
   {
     "category": "device_edit",
     "archetype": "saturator",
-    "prompt": "Drive the saturator just enough to add harmonics on the bass."
+    "kind": "device",
+    "prompt": "Lower the saturator output.",
+    "ops": [
+      {
+        "concept": "output_gain",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
   },
   {
     "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Lower the limiter threshold.",
+    "ops": [
+      {
+        "concept": "threshold",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Lower the limiter ceiling.",
+    "ops": [
+      {
+        "concept": "ceiling",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Shorten the limiter release.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "relative",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "category": "device_edit",
+    "archetype": "limiter",
+    "kind": "device",
+    "prompt": "Lengthen the limiter release.",
+    "ops": [
+      {
+        "concept": "release",
+        "mode": "relative",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 house drums at 122 BPM.",
+    "pattern": "house",
+    "bars": 2,
+    "tempo": 122,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 house drums at 124 BPM.",
+    "pattern": "house",
+    "bars": 4,
+    "tempo": 124,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 house drums.",
+    "pattern": "house",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 1 bars of 4/4 house drums at 128 BPM.",
+    "pattern": "house",
+    "bars": 1,
+    "tempo": 128,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 1 bars of 4/4 techno drums at 132 BPM.",
+    "pattern": "techno",
+    "bars": 1,
+    "tempo": 132,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 techno drums at 136 BPM.",
+    "pattern": "techno",
+    "bars": 2,
+    "tempo": 136,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 techno drums.",
+    "pattern": "techno",
+    "bars": 2,
+    "tempo": null,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 swung boom-bap drums at 92 BPM.",
+    "pattern": "boom",
+    "bars": 2,
+    "tempo": 92,
+    "note_kind": "drum",
+    "swing": true
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 swung boom-bap drums at 96 BPM.",
+    "pattern": "boom",
+    "bars": 4,
+    "tempo": 96,
+    "note_kind": "drum",
+    "swing": true
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 swung boom-bap drums at 88 BPM.",
+    "pattern": "boom",
+    "bars": 4,
+    "tempo": 88,
+    "note_kind": "drum",
+    "swing": true
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 trap drums at 140 BPM.",
+    "pattern": "trap",
+    "bars": 2,
+    "tempo": 140,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 trap drums at 150 BPM.",
+    "pattern": "trap",
+    "bars": 4,
+    "tempo": 150,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 trap drums.",
+    "pattern": "trap",
+    "bars": 2,
+    "tempo": null,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 backbeat drums at 100 BPM.",
+    "pattern": "backbeat",
+    "bars": 2,
+    "tempo": 100,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 backbeat drums.",
+    "pattern": "backbeat",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "drum"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Add ghost snares across 1 bars of 4/4.",
+    "pattern": "ghost",
+    "bars": 1,
+    "tempo": null,
+    "note_kind": "drum",
+    "clip_mode": "merge"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Add ghost snares across 2 bars of 4/4.",
+    "pattern": "ghost",
+    "bars": 2,
+    "tempo": null,
+    "note_kind": "drum",
+    "clip_mode": "merge"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Add ghost snares across 4 bars of 4/4.",
+    "pattern": "ghost",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "drum",
+    "clip_mode": "merge"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 eighth notes in A minor at 122 BPM.",
+    "pattern": "melody",
+    "bars": 4,
+    "tempo": 122,
+    "note_kind": "tonal",
+    "root": "A",
+    "scale": "minor",
+    "rhythm": "eighth",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 swung eighth notes in A minor at 96 BPM.",
+    "pattern": "melody",
+    "bars": 2,
+    "tempo": 96,
+    "note_kind": "tonal",
+    "root": "A",
+    "scale": "minor",
+    "rhythm": "eighth",
+    "swing": true
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 eighth notes in D dorian.",
+    "pattern": "melody",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "tonal",
+    "root": "D",
+    "scale": "dorian",
+    "rhythm": "eighth",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 swung quarter notes in D dorian at 110 BPM.",
+    "pattern": "melody",
+    "bars": 2,
+    "tempo": 110,
+    "note_kind": "tonal",
+    "root": "D",
+    "scale": "dorian",
+    "rhythm": "quarter",
+    "swing": true
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 quarter notes in C major at 120 BPM.",
+    "pattern": "melody",
+    "bars": 4,
+    "tempo": 120,
+    "note_kind": "tonal",
+    "root": "C",
+    "scale": "major",
+    "rhythm": "quarter",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 eighth notes in E phrygian.",
+    "pattern": "melody",
+    "bars": 2,
+    "tempo": null,
+    "note_kind": "tonal",
+    "root": "E",
+    "scale": "phrygian",
+    "rhythm": "eighth",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 eighth notes in F# minor at 128 BPM.",
+    "pattern": "melody",
+    "bars": 4,
+    "tempo": 128,
+    "note_kind": "tonal",
+    "root": "F#",
+    "scale": "minor",
+    "rhythm": "eighth",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 quarter notes in G mixolydian.",
+    "pattern": "melody",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "tonal",
+    "root": "G",
+    "scale": "mixolydian",
+    "rhythm": "quarter",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 eighth notes in Bb major at 104 BPM.",
+    "pattern": "melody",
+    "bars": 2,
+    "tempo": 104,
+    "note_kind": "tonal",
+    "root": "Bb",
+    "scale": "major",
+    "rhythm": "eighth",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 8 bars of 4/4 quarter notes in F lydian at 118 BPM.",
+    "pattern": "melody",
+    "bars": 8,
+    "tempo": 118,
+    "note_kind": "tonal",
+    "root": "F",
+    "scale": "lydian",
+    "rhythm": "quarter",
+    "swing": false
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 swung eighth notes in E minor.",
+    "pattern": "melody",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "tonal",
+    "root": "E",
+    "scale": "minor",
+    "rhythm": "eighth",
+    "swing": true
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 bass notes in A minor at 122 BPM.",
+    "pattern": "bass",
+    "bars": 4,
+    "tempo": 122,
+    "note_kind": "tonal",
+    "root": "A",
+    "scale": "minor"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 bass notes in D dorian.",
+    "pattern": "bass",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "tonal",
+    "root": "D",
+    "scale": "dorian"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 bass notes in F# minor at 130 BPM.",
+    "pattern": "bass",
+    "bars": 2,
+    "tempo": 130,
+    "note_kind": "tonal",
+    "root": "F#",
+    "scale": "minor"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 bass notes in C major at 100 BPM.",
+    "pattern": "bass",
+    "bars": 4,
+    "tempo": 100,
+    "note_kind": "tonal",
+    "root": "C",
+    "scale": "major"
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 in A minor. A minor chord starting at beat 0, F major chord starting at beat 4, C major chord starting at beat 8, G major chord starting at beat 12 at 96 BPM.",
+    "pattern": "chords",
+    "bars": 4,
+    "tempo": 96,
+    "note_kind": "tonal",
+    "root": "A",
+    "scale": "minor",
+    "chords": [
+      [
+        "A",
+        "minor",
+        0
+      ],
+      [
+        "F",
+        "major",
+        4
+      ],
+      [
+        "C",
+        "major",
+        8
+      ],
+      [
+        "G",
+        "major",
+        12
+      ]
+    ]
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 in D dorian. D minor chord starting at beat 0, F major chord starting at beat 4, C major chord starting at beat 8, G major chord starting at beat 12.",
+    "pattern": "chords",
+    "bars": 4,
+    "tempo": null,
+    "note_kind": "tonal",
+    "root": "D",
+    "scale": "dorian",
+    "chords": [
+      [
+        "D",
+        "minor",
+        0
+      ],
+      [
+        "F",
+        "major",
+        4
+      ],
+      [
+        "C",
+        "major",
+        8
+      ],
+      [
+        "G",
+        "major",
+        12
+      ]
+    ]
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 in C major. C major chord starting at beat 0, G major chord starting at beat 4, A minor chord starting at beat 8, F major chord starting at beat 12 at 120 BPM.",
+    "pattern": "chords",
+    "bars": 4,
+    "tempo": 120,
+    "note_kind": "tonal",
+    "root": "C",
+    "scale": "major",
+    "chords": [
+      [
+        "C",
+        "major",
+        0
+      ],
+      [
+        "G",
+        "major",
+        4
+      ],
+      [
+        "A",
+        "minor",
+        8
+      ],
+      [
+        "F",
+        "major",
+        12
+      ]
+    ]
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 2 bars of 4/4 in E minor. E minor chord starting at beat 0, C major chord starting at beat 4 at 110 BPM.",
+    "pattern": "chords",
+    "bars": 2,
+    "tempo": 110,
+    "note_kind": "tonal",
+    "root": "E",
+    "scale": "minor",
+    "chords": [
+      [
+        "E",
+        "minor",
+        0
+      ],
+      [
+        "C",
+        "major",
+        4
+      ]
+    ]
+  },
+  {
+    "category": "midi_edit",
+    "archetype": null,
+    "kind": "midi",
+    "prompt": "Write 4 bars of 4/4 in F# minor. F# minor chord starting at beat 0, D major chord starting at beat 4, A major chord starting at beat 8, E major chord starting at beat 12 at 124 BPM.",
+    "pattern": "chords",
+    "bars": 4,
+    "tempo": 124,
+    "note_kind": "tonal",
+    "root": "F#",
+    "scale": "minor",
+    "chords": [
+      [
+        "F#",
+        "minor",
+        0
+      ],
+      [
+        "D",
+        "major",
+        4
+      ],
+      [
+        "A",
+        "major",
+        8
+      ],
+      [
+        "E",
+        "major",
+        12
+      ]
+    ]
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Quantize the clip to 1/16.",
+    "op": "quantize",
+    "amount": "1/16"
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Quantize the clip to 1/8.",
+    "op": "quantize",
+    "amount": "1/8"
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Quantize the clip to 1/4.",
+    "op": "quantize",
+    "amount": "1/4"
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Humanize the clip to depth 0.15.",
+    "op": "humanize",
+    "amount": 0.15
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Humanize the clip to depth 0.35.",
+    "op": "humanize",
+    "amount": 0.35
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Humanize the clip to depth 0.55.",
+    "op": "humanize",
+    "amount": 0.55
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Transpose the clip by 3 semitones.",
+    "op": "transpose",
+    "amount": 3
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Transpose the clip down by -5 semitones.",
+    "op": "transpose",
+    "amount": -5
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Transpose the clip by 12 semitones.",
+    "op": "transpose",
+    "amount": 12
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Transpose the clip down by -12 semitones.",
+    "op": "transpose",
+    "amount": -12
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Scale velocities by 1.15.",
+    "op": "velocity",
+    "amount": 1.15
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Scale velocities by 0.8.",
+    "op": "velocity",
+    "amount": 0.8
+  },
+  {
+    "category": "note_edit",
+    "archetype": null,
+    "kind": "edit",
+    "prompt": "Scale velocities by 1.3.",
+    "op": "velocity",
+    "amount": 1.3
+  },
+  {
+    "category": "automation",
+    "archetype": "subtractive_synth",
+    "kind": "automation",
+    "prompt": "Automate the cutoff from 400 Hz to 4000 Hz across 4 bars.",
+    "concept": "cutoff",
+    "start": 400,
+    "end": 4000,
+    "bars": 4,
+    "tempo": null
+  },
+  {
+    "category": "automation",
+    "archetype": "subtractive_synth",
+    "kind": "automation",
+    "prompt": "Automate the cutoff from 180 Hz to 2200 Hz across 8 bars.",
+    "concept": "cutoff",
+    "start": 180,
+    "end": 2200,
+    "bars": 8,
+    "tempo": null
+  },
+  {
+    "category": "automation",
+    "archetype": "subtractive_synth",
+    "kind": "automation",
+    "prompt": "Automate the cutoff from 300 Hz to 3000 Hz across 4 bars at 120 BPM.",
+    "concept": "cutoff",
+    "start": 300,
+    "end": 3000,
+    "bars": 4,
+    "tempo": 120
+  },
+  {
+    "category": "automation",
+    "archetype": "subtractive_synth",
+    "kind": "automation",
+    "prompt": "Automate the resonance from 10 percent to 60 percent across 4 bars.",
+    "concept": "resonance",
+    "start": 10,
+    "end": 60,
+    "bars": 4,
+    "tempo": null
+  },
+  {
+    "category": "automation",
+    "archetype": "parametric_eq",
+    "kind": "automation",
+    "prompt": "Automate the high-shelf gain from -2 dB to 3 dB across 4 bars.",
+    "concept": "high_shelf_gain",
+    "start": -2,
+    "end": 3,
+    "bars": 4,
+    "tempo": null
+  },
+  {
+    "category": "automation",
+    "archetype": "reverb",
+    "kind": "automation",
+    "prompt": "Automate the reverb mix from 8 percent to 30 percent across 4 bars.",
+    "concept": "mix",
+    "start": 8,
+    "end": 30,
+    "bars": 4,
+    "tempo": null
+  },
+  {
+    "category": "automation",
+    "archetype": "delay",
+    "kind": "automation",
+    "prompt": "Automate the delay feedback from 12 percent to 45 percent across 2 bars.",
+    "concept": "feedback",
+    "start": 12,
+    "end": 45,
+    "bars": 2,
+    "tempo": null
+  },
+  {
+    "category": "automation",
     "archetype": "saturator",
-    "prompt": "Soften the drive and raise the output so the level stays the same."
+    "kind": "automation",
+    "prompt": "Automate the drive from 2 dB to 14 dB across 4 bars.",
+    "concept": "drive",
+    "start": 2,
+    "end": 14,
+    "bars": 4,
+    "tempo": null
   },
   {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Push the even harmonics a bit on the drum room mic."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the limiter ceiling to -1 dB."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Ease off the limiter gain so you're only catching the loudest peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Turn on true peak limiting and keep the output at -1 dBTP."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor, whole notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice the chorus chords in close position around middle C."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple eighth-note bassline in G minor following the root."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Syncopate the bass on the offbeats for bars 5 through 8."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch a pentatonic melody in D major over two bars."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Transpose the lead up an octave and quantize it to 1/16."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Humanize the hi-hat velocities so they aren't all the same."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat: kick on every beat, claps on 2 and 4."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add a 16th-note closed hat pattern and open the hat on the upbeats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Constrain the piano clip to C Dorian."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the block chords into an arpeggio at 1/8 notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Lengthen the last note of each bar so it ties into the next."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "wavetable_synth",
-    "prompt": "Load a wavetable and scan the position with an LFO."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sampler",
-    "prompt": "Slice this loop to transients and map the slices across the keyboard."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "sidechain",
-    "prompt": "Sidechain the pad to the kick with a fast release."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "granular",
-    "prompt": "Granular-freeze the vocal tail and spray the grains."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "convolution_reverb",
-    "prompt": "Load a convolution impulse of a tiled stairwell."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "pitch_correction",
-    "prompt": "Autotune the vocal hard to the nearest note in F# minor."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "fm_synth",
-    "prompt": "Set operator 2 as a modulator at a 3:1 ratio."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "multiband_compressor",
-    "prompt": "Compress only the low band of the mix bus."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "On the synth, drop cutoff, raise resonance, and lengthen the filter envelope decay."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch osc 1 to a square, detune osc 2 by 8 cents, and shorten the amp release."
-  },
-  {
-    "category": "compound_edit",
+    "category": "automation",
     "archetype": "compressor",
-    "prompt": "Set the compressor to 3:1, 15 ms attack, and auto release, then match the output level."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, cut 2 dB at 400 Hz, and add a small shelf at 8 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to 1/8, feedback to 30 percent, and low-pass the repeats around 4 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Use a short room, 20 ms pre-delay, and damp the high end of the tail."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch oscillator 1 to a saw and detune it slightly sharp."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the notes don't hang."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Add a little filter resonance, maybe 25 percent."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut 3 dB around 250 Hz to clean up the mud."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost the air band gently above 10 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out the ring at 3.2 kHz with a narrow Q."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass this track at 80 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set the ratio to 4:1 and aim for about 4 dB of gain reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Slow the attack so the transient still punches through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Bring the threshold down until the verse is sitting evenly."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Use a fast release and make up the lost gain."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the decay to about 1.2 seconds."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Roll off the reverb highs so it sits behind the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Push the pre-delay to 40 ms so the dry vocal stays upfront."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Switch to a small room and drop the wet mix to 15 percent."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and keep the feedback low."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "High-pass the delay repeats around 400 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Ping-pong the repeats and turn the mix down to a whisper."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Drive the saturator just enough to add harmonics on the chorus."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Switch to tape mode and back the drive off a touch."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dB and catch only the loudest peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Raise the limiter input until we're hitting about 2 dB of reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Lengthen the release so the limiter stops pumping on the kick."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice these chords tighter and move the bass note down an octave."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple eighth-note bassline in G minor following the root."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Syncopate the bass so it hits just ahead of beat 3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in D Dorian, mostly stepwise."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Transpose the hook up a fifth and keep it in C major."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat at 122 BPM with kick on every beat."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Add offbeat closed hats and a clap on 2 and 4."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize this clip to 1/16 but leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Humanize the velocities so the hi-hats aren't all the same."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Constrain the piano clip to E minor pentatonic."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the sustained pad into a ii\u2013V\u2013I in F major."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Turn on the wavetable oscillator and scan the position with an LFO."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Enable mid/side mode on the EQ and cut the sides below 200 Hz."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Put the compressor in multiband and only squeeze 2\u20135 kHz."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Load a convolution impulse of a tiled hallway."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Switch the delay to granular freeze and capture the last bar."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Engage the saturator's cabinet IR and mic it off-axis."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Set the limiter to true-peak and show the LUFS meter."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Open the synth's modulation matrix and route aftertouch to filter cutoff."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "On the synth, use a square wave, close the filter to 1 kHz, and give the filter envelope a slow attack."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, dip 2 dB at 400 Hz, and add a small shelf at 8 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "Set a 3:1 ratio, 10 ms attack, 120 ms release, and makeup so the output matches the bypass level."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Medium hall, 1.8 s decay, 30 ms pre-delay, and darken the tail."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, 30 percent feedback, low-pass the repeats at 4 kHz, and mix at 20 percent."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Detune two saws slightly, open the filter with velocity, and shorten the amp decay for a pluck."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch oscillator 1 to a saw and detune it slightly sharp."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the notes don't ring out."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Add a little filter resonance, nothing whistly."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB around 250 Hz, the mud is sitting there."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the vocal at 80 Hz with a gentle slope."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost the presence around 4 kHz by a couple of dB."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Tame the harshness near 7 kHz with a narrow cut."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set a 4:1 ratio and grab about 3 dB of gain reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Speed up the attack so the transients punch through."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Lengthen the release until the pumping settles."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Lower the threshold until the vocal sits more even."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the decay to about one second, this room is too big."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Roll off the reverb highs so it sits behind the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Push the pre-delay to around 40 ms."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Dry the send down, the tail is washing out the snare."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth and keep the feedback low."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "High-pass the repeats so they don't muddy the low end."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Drop the mix to about 15 percent, just a hint of echo."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Drive the saturator until the bass gets a little grit."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Ease off the drive, it's clipping the top of the snare."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dB and catch the peaks."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Back the limiter off, we're losing too much punch."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Raise the input gain until we're kissing the limiter."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Lay down a four-bar Am\u2013F\u2013C\u2013G progression in A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice those chords tighter, keep them in the middle register."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Write a simple root-note bassline in E minor, eighth notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a passing note into the downbeat of bar 3."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch an 8-bar melody in D dorian, mostly stepwise."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Quantize the melody to 1/16 but leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat, kick on every beat, offbeat hats."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Open the hat on the last eighth of each bar."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Turn the chord stabs into a syncopated 16th pattern."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "key_scale",
-    "prompt": "Transpose the clip up a minor third and stay in F# minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "velocity",
-    "prompt": "Soften the velocities on the ghost notes."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "clip",
-    "prompt": "Duplicate the two-bar loop out to eight bars."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Load the factory analog brass preset and tweak from there."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Freeze the track so I can free up some CPU."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Sidechain the pad to the kick with a ducking envelope."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Turn on the arpeggiator and set it to 1/8 up."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Record automation for the filter while I play."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Switch the synth to wavetable mode and scan the table."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Add a second delay tap panned hard right."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Enable mid/side EQ and cut the sides below 200 Hz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Saw on osc 1, low-pass around 1.2 kHz, short decay, no release."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Square wave, filter envelope opening on the attack, moderate resonance."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 100 Hz, dip 300 Hz, small shelf up above 8 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "2:1, medium attack, auto release, makeup so the level matches."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "Plate, 1.8 s decay, pre-delay 25 ms, darken the tail."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, 30% feedback, filter the repeats, mix at 20%."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Open the filter a bit and drop the cutoff to around 800 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Switch the oscillator to a saw and detune it slightly."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Shorten the amp release so the notes don't ring out."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Add a little filter resonance, nothing harsh."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Cut about 3 dB around 300 Hz on this track."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass the bass below 40 Hz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Boost the air band gently above 10 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "parametric_eq",
-    "prompt": "Notch out that ring around 2.5 kHz."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Set a 4:1 ratio and a medium attack so the transients stay."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Pull the threshold down until you're getting about 4 dB of gain reduction."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Speed up the release so the compressor breathes with the groove."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "compressor",
-    "prompt": "Make up the gain so the level matches the bypassed sound."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Shorten the decay to about 1.2 seconds."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Roll off the reverb highs so it sits behind the vocal."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Push the pre-delay to around 30 ms."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "reverb",
-    "prompt": "Drop the wet mix to roughly 15 percent."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Set the delay to a dotted eighth."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Turn the feedback down so it only repeats twice."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "delay",
-    "prompt": "Filter the repeats so they get darker."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Drive the saturator just enough to thicken the mids."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Switch to a tape-style curve and ease off the drive."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "saturator",
-    "prompt": "Add a touch of even harmonics without raising the level."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Set the ceiling to -1 dB."
-  },
-  {
-    "category": "device_edit",
-    "archetype": "limiter",
-    "prompt": "Raise the limiter input until the peaks just kiss the ceiling."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Write a four-bar Am\u2013F\u2013C\u2013G progression in A minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Add a simple eighth-note bassline in G minor following the root."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Program a basic house beat at 122 BPM with kick on every beat."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Sketch a sparse pentatonic melody in D major over eight bars."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Voice these chords with the third on top and keep them in one octave."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Quantize this clip to 1/16 and leave a little swing."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "drums",
-    "prompt": "Put a closed hat on the offbeats and open the hat on the last eighth."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "bassline",
-    "prompt": "Make the bass syncopated and leave beat 1 of bar 4 empty."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "scale",
-    "prompt": "Transpose the clip up a fifth and stay in F# minor."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "chords",
-    "prompt": "Turn the triads into minor 7ths and humanize the velocities."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "melody",
-    "prompt": "Double the melody an octave up and shorten those notes to eighths."
-  },
-  {
-    "category": "midi_edit",
-    "archetype": "rhythm",
-    "prompt": "Stretch this two-bar loop to four bars and repeat the phrase."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Freeze this track in place from the plugin."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Turn on the wavetable position modulation."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Enable the sidechain input from the kick."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Load the vintage concert hall impulse from the factory library."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Switch the EQ to mid-side and solo the side band."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Print the MIDI to audio through the external instrument."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Open the spectral editor and paint out the hiss."
-  },
-  {
-    "category": "negative_case",
-    "archetype": "missing_feature",
-    "prompt": "Engage the lookahead brickwall mode with true-peak metering."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Saw wave, low-pass around 1.2 kHz, short decay, and a slow filter envelope."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "parametric_eq",
-    "prompt": "High-pass at 80 Hz, cut 2 dB at 400 Hz, and a small shelf at 8 kHz."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "compressor",
-    "prompt": "3:1, 10 ms attack, 100 ms release, and makeup so the output stays even."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "reverb",
-    "prompt": "1.8 s decay, 20 ms pre-delay, dark highs, and wet at 20 percent."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "delay",
-    "prompt": "Quarter-note delay, two repeats, a low-pass on the feedback, and ping-pong if it's there."
-  },
-  {
-    "category": "compound_edit",
-    "archetype": "subtractive_synth",
-    "prompt": "Square sub an octave down, filter almost closed, and a little drive on the output."
+    "kind": "automation",
+    "prompt": "Automate the compressor threshold from -30 dB to -12 dB across 4 bars at 128 BPM.",
+    "concept": "threshold",
+    "start": -30,
+    "end": -12,
+    "bars": 4,
+    "tempo": 128
   }
 ]

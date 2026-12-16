@@ -57,13 +57,13 @@ docker compose run --rm train python -m aeai.train --dry-run
 
 ## Add DAW episodes
 
-`data/raw/daw/daw_mcp_train.jsonl` is one training source. From the repo root, append more episodes:
+`data/raw/daw/daw_mcp_train.jsonl` is one training source. From the repo root, regenerate it offline. Values are computed from the device curves and rejected if they do not match the command:
 
 ```bash
 python data/raw/daw/generate_dataset.py
 ```
 
-The `grok` CLI must be on your PATH. The script resumes from `data/raw/daw/progress_state.json`. Ctrl+C is safe: the checkpoint is written after every attempt.
+`--teacher` reads one JSON object (`concept` and `phys`) from stdin and refuses a normalized float. The default run does not call a model.
 
 Rebuild the splits so the new lines are included:
 
