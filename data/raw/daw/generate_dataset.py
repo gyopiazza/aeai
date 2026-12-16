@@ -1,10 +1,13 @@
 import os
+import sys
 import json
 import uuid
 import time
 import random
 import subprocess
-from mock_vst_parameter_map import build_realistic_mock_device
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mock_vst_parameter_map import DSP_ARCHETYPES, build_realistic_mock_device
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SEED_FILE = os.path.join(BASE, "seed_prompts.json")
@@ -39,6 +42,51 @@ SEARCH_SYNONYMS = {
     "delay": ["time", "sync", "div", "feedback", "regen", "ping", "mix"],
     "saturation": ["drive", "sat", "mode", "color", "tilt", "trim", "mix"],
     "limiter": ["thresh", "ceiling", "rel", "gain"],
+}
+
+# A follow-up search may use one of these only when it is a substring of the
+# control's real name. The set call then copies a name the search returned.
+SEARCH_KEYWORDS = sorted(
+    {word for words in SEARCH_SYNONYMS.values() for word in words}
+    | {
+        "attack", "release", "sustain", "decay", "feedback", "emphasis", "resonance",
+        "cutoff", "filter", "frequency", "gain", "threshold", "ratio", "makeup",
+        "ceiling", "drive", "mix", "wet", "time", "sync", "ping", "wave", "detune",
+        "noise", "glide", "slope", "shelf", "band", "predelay", "size", "damp",
+        "tone", "color", "knee", "output", "trim", "level", "semi", "coarse",
+        "porta", "unison", "spread", "shape", "width",
+    },
+    key=len,
+    reverse=True,
+)
+
+# Negative seeds name features these devices do not have. Host them on a real
+# archetype so the teacher can refuse instead of the script crashing.
+ARCHETYPE_HOST = {
+    "sidechain": "compressor",
+    "convolution": "reverb",
+    "convolution_reverb": "reverb",
+    "spectral": "parametric_eq",
+    "spectral_edit": "parametric_eq",
+    "wavetable": "subtractive_synth",
+    "wavetable_osc": "subtractive_synth",
+    "wavetable_synth": "subtractive_synth",
+    "mpe": "subtractive_synth",
+    "granular": "delay",
+    "mid_side": "parametric_eq",
+    "multiband": "compressor",
+    "multiband_compressor": "compressor",
+    "arpeggiator": "subtractive_synth",
+    "arp": "subtractive_synth",
+    "sampler": "subtractive_synth",
+    "fm_synth": "subtractive_synth",
+    "pitch_correction": "parametric_eq",
+    "automation": "subtractive_synth",
+    "modulation": "subtractive_synth",
+    "resampling": "saturator",
+    "step_sequencer": "subtractive_synth",
+    "midi_fx": "subtractive_synth",
+    "missing_feature": "subtractive_synth",
 }
 
 TEACHER_SYSTEM_PROMPT = (
@@ -140,6 +188,42 @@ def build_randomized_mcp_env():
     return tools, names
 
 
+def resolve_archetype(name):
+    if name in DSP_ARCHETYPES:
+        return name
+    return ARCHETYPE_HOST.get(name, "subtractive_synth")
+
+
+def keyword_for(param_name, tried):
+    """Longest plain DSP word that this control's name actually contains."""
+    lowered = param_name.lower()
+    for word in SEARCH_KEYWORDS:
+        if word not in tried and word in lowered:
+            return word
+    return None
+
+
+def string_field(obj):
+    for value in obj.values():
+        if isinstance(value, str):
+            return value
+    return None
+
+
+def list_field(obj):
+    for value in obj.values():
+        if isinstance(value, list):
+            return value
+    return None
+
+
+def match_names(payload):
+    matches = payload.get("matches") or payload.get("parameters") or {}
+    if isinstance(matches, dict):
+        return set(matches)
+    return set()
+
+
 def filter_mock_params(mock_params, query):
     """Simulates case-insensitive substring parameter search on a VST plugin."""
     q = query.lower().strip()
@@ -212,8 +296,35 @@ Return ONLY valid raw JSON with no markdown or commentary:
     return seeds
 
 
+def append_search(messages, names, track_num, device_num, query, mock_params):
+    payload = filter_mock_params(mock_params, query)
+    call_id = f"call_{uuid.uuid4().hex[:12]}"
+    messages.append({
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [{
+            "id": call_id,
+            "type": "function",
+            "function": {
+                "name": names["search_fn"],
+                "arguments": json.dumps({
+                    names["track"]: track_num,
+                    names["device"]: device_num,
+                    names["search"]: query,
+                }),
+            },
+        }],
+    })
+    messages.append({
+        "role": "tool",
+        "tool_call_id": call_id,
+        "content": json.dumps(payload),
+    })
+    return set(payload["matches"])
+
+
 def run_device_episode(seed_item):
-    archetype = seed_item.get("archetype", "subtractive_synth")
+    archetype = resolve_archetype(seed_item.get("archetype", "subtractive_synth"))
     user_prompt = seed_item["prompt"]
     mock_params = build_realistic_mock_device(archetype)
     tools, names = build_randomized_mcp_env()
@@ -227,7 +338,7 @@ def run_device_episode(seed_item):
 You are a silent DAW actuator. Given a user request and a mock VST plugin's full parameter list:
 1. Choose 1 to 3 concise lowercase DSP search keywords (like "cutoff", "env", "ratio", "freq", "decay", "mix") that a user-facing search tool would query to discover the needed parameters.
 2. Decide the exact parameter updates using ONLY parameter names present in `parameters`, computing accurate normalized 0.0-1.0 values from `display` and `range` curve hints.
-3. If the plugin lacks the control needed for the request, set "action" to "refuse" with a one-sentence reason.
+3. If the plugin lacks the control needed for the request, set "action" to "refuse" with a one-sentence reason. Refuse when the request needs sidechain, an impulse response, a wavetable, spectral editing, MPE, or freeze. Do not substitute a different control.
 
 Return ONLY raw JSON with no markdown:
 {{
@@ -241,7 +352,13 @@ User request: {user_prompt}
 Plugin ({archetype}) parameters: {json.dumps(mock_params)}
 """
     decision = json.loads(call_grok_cli(cli_prompt, effort="low"))
-    queries = [q.strip().lower() for q in decision.get("search_queries", []) if q.strip()][:3]
+    queries = []
+    for query in decision.get("search_queries", []):
+        text = str(query).strip().lower()
+        if text and text not in queries:
+            queries.append(text)
+        if len(queries) == 3:
+            break
     if not queries:
         queries = ["freq"]
 
@@ -250,77 +367,71 @@ Plugin ({archetype}) parameters: {json.dumps(mock_params)}
         {"role": "user", "content": f"[Track {track_num}, Device {device_num}] {user_prompt}"}
     ]
 
-    # Simulate Turn 1: Parallel search tool calls + filtered tool responses
+    # First turn: the teacher's own searches, in parallel.
     search_tool_calls = []
     search_tool_responses = []
-    any_hit = False
-
-    for q in queries:
-        cid = f"call_{uuid.uuid4().hex[:12]}"
-        res_payload = filter_mock_params(mock_params, q)
-        if res_payload["matches"]:
-            any_hit = True
+    visible = set()
+    tried = set(queries)
+    for query in queries:
+        payload = filter_mock_params(mock_params, query)
+        visible |= set(payload["matches"])
+        call_id = f"call_{uuid.uuid4().hex[:12]}"
         search_tool_calls.append({
-            "id": cid,
+            "id": call_id,
             "type": "function",
             "function": {
                 "name": names["search_fn"],
                 "arguments": json.dumps({
                     names["track"]: track_num,
                     names["device"]: device_num,
-                    names["search"]: q
-                })
-            }
+                    names["search"]: query,
+                }),
+            },
         })
         search_tool_responses.append({
             "role": "tool",
-            "tool_call_id": cid,
-            "content": json.dumps(res_payload)
+            "tool_call_id": call_id,
+            "content": json.dumps(payload),
         })
-
     messages.append({"role": "assistant", "content": "", "tool_calls": search_tool_calls})
     messages.extend(search_tool_responses)
 
-    # If the initial search missed completely (e.g., searched "cutoff" on "VCF1_Freq"),
-    # inject a fallback broad search turn so MiniCPM5-2B learns search-miss recovery!
-    if not any_hit and decision.get("action") == "set_parameters":
-        fallback_kw = random.choice(["vcf", "freq", "env", "band", "gain", "time", "mix"])
-        fb_id = f"call_{uuid.uuid4().hex[:12]}"
-        fb_res = filter_mock_params(mock_params, fallback_kw)
-        messages.append({
-            "role": "assistant",
-            "content": "",
-            "tool_calls": [{
-                "id": fb_id,
-                "type": "function",
-                "function": {
-                    "name": names["search_fn"],
-                    "arguments": json.dumps({
-                        names["track"]: track_num,
-                        names["device"]: device_num,
-                        names["search"]: fallback_kw
-                    })
-                }
-            }]
-        })
-        messages.append({
-            "role": "tool",
-            "tool_call_id": fb_id,
-            "content": json.dumps(fb_res)
-        })
-
-    # Final Turn: Apply verified parameter updates OR concise refusal
+    # A control may be set only after a search result has shown its exact name.
     if decision.get("action") == "set_parameters":
         raw_updates = decision.get("updates", [])
         if not raw_updates:
             return None
-        formatted_updates = []
+        pending = []
         for upd in raw_updates:
-            p_name = upd.get("param")
-            val = float(upd.get("value", -1))
-            if p_name not in mock_params or not (0.0 <= val <= 1.0):
-                return None
-            formatted_updates.append({names["param"]: p_name, names["val"]: round(val, 4)})
+            param_name = upd.get("param")
+            try:
+                value = float(upd.get("value", -1))
+            except (TypeError, ValueError):
+                continue
+            if param_name not in mock_params or not (0.0 <= value <= 1.0):
+                continue
+            pending.append((param_name, round(value, 4)))
+        if not pending:
+            return None
+
+        # One recovery search per still-hidden control, using a DSP word that
+        # really occurs in that control's name. Anything still hidden is dropped.
+        for param_name, _value in pending:
+            if param_name in visible:
+                continue
+            query = keyword_for(param_name, tried)
+            if query is None:
+                continue
+            tried.add(query)
+            visible |= append_search(messages, names, track_num, device_num, query, mock_params)
+
+        formatted_updates = [
+            {names["param"]: param_name, names["val"]: value}
+            for param_name, value in pending
+            if param_name in visible
+        ]
+        if not formatted_updates:
+            return None
 
         set_id = f"call_{uuid.uuid4().hex[:12]}"
         messages.append({
@@ -334,10 +445,10 @@ Plugin ({archetype}) parameters: {json.dumps(mock_params)}
                     "arguments": json.dumps({
                         names["track"]: track_num,
                         names["device"]: device_num,
-                        "updates": formatted_updates
-                    })
-                }
-            }]
+                        "updates": formatted_updates,
+                    }),
+                },
+            }],
         })
     elif decision.get("action") == "refuse":
         reason = decision.get("reason", "").strip()
@@ -348,6 +459,75 @@ Plugin ({archetype}) parameters: {json.dumps(mock_params)}
         return None
 
     return {"tools": tools, "messages": messages}
+
+
+def repair_record(record):
+    """Drop parameter writes whose names never appeared in a search result.
+
+    MIDI writes and refusals are unchanged. Saved episodes do not still hold
+    the full plugin, so a missing name cannot be recovered with a new search.
+    """
+    messages = []
+    visible = set()
+    changed = False
+    for message in record.get("messages") or []:
+        if message.get("role") == "tool":
+            try:
+                payload = json.loads(message.get("content") or "{}")
+            except json.JSONDecodeError:
+                payload = {}
+            visible |= match_names(payload)
+            messages.append(message)
+            continue
+        calls = message.get("tool_calls") or []
+        if message.get("role") == "assistant" and calls:
+            try:
+                args = json.loads(calls[0]["function"]["arguments"])
+            except (KeyError, json.JSONDecodeError):
+                return None
+            updates = list_field(args)
+            if updates and isinstance(updates[0], dict) and "pitch" not in updates[0]:
+                kept = [item for item in updates if string_field(item) in visible]
+                if len(kept) != len(updates):
+                    changed = True
+                if not kept:
+                    return None
+                for key, value in list(args.items()):
+                    if isinstance(value, list):
+                        args[key] = kept
+                calls[0]["function"]["arguments"] = json.dumps(args)
+                message = dict(message, tool_calls=calls)
+        messages.append(message)
+    if not changed:
+        return record
+    repaired = dict(record)
+    repaired["messages"] = messages
+    return repaired
+
+
+def repair_output_file():
+    if not os.path.exists(OUTPUT_FILE):
+        return
+    kept_lines = []
+    dropped = 0
+    trimmed = 0
+    with open(OUTPUT_FILE, encoding="utf-8") as handle:
+        for line in handle:
+            line = line.strip()
+            if not line:
+                continue
+            original = json.loads(line)
+            repaired = repair_record(original)
+            if repaired is None:
+                dropped += 1
+                continue
+            if repaired is not original:
+                trimmed += 1
+            kept_lines.append(json.dumps(repaired, ensure_ascii=False))
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as handle:
+        for line in kept_lines:
+            handle.write(line + "\n")
+    print(f"Repaired {OUTPUT_FILE}: kept {len(kept_lines)}, trimmed {trimmed}, dropped {dropped}.")
 
 
 def run_midi_episode(seed_item):
@@ -409,6 +589,8 @@ if __name__ == "__main__":
         with open(STATE_FILE, "r", encoding="utf-8") as sf:
             start_idx = json.load(sf).get("next_idx", 0)
         print(f"Resuming from task index {start_idx}/{total_tasks}...")
+
+    repair_output_file()
 
     saved_this_run = 0
     with open(OUTPUT_FILE, "a", encoding="utf-8") as fout:

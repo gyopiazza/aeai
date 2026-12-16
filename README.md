@@ -25,7 +25,7 @@ max_length = 1536
 
 Docker is the local path. You do not install Python packages on the host.
 
-Prepare is already done in this repo. Run it again only if you change `configs/prepare.toml`:
+Prepare is already done in this repo. Run it again after you add DAW episodes, or if you change `configs/prepare.toml`:
 
 ```bash
 docker compose build
@@ -54,6 +54,24 @@ A dry run prints the row counts and does not download weights:
 ```bash
 docker compose run --rm train python -m aeai.train --dry-run
 ```
+
+## Add DAW episodes
+
+`data/raw/daw/daw_mcp_train.jsonl` is one training source. From the repo root, append more episodes:
+
+```bash
+python data/raw/daw/generate_dataset.py
+```
+
+The `grok` CLI must be on your PATH. The script resumes from `data/raw/daw/progress_state.json`. Ctrl+C is safe: the checkpoint is written after every attempt.
+
+Rebuild the splits so the new lines are included:
+
+```bash
+PYTHONPATH=src python -m aeai.data.prepare
+```
+
+That rewrites `data/processed/train.jsonl`, `val.jsonl`, and `holdout.jsonl`. Training reads those files, not the raw JSONL. Inside Docker, `docker compose run --rm prepare` is the same rebuild.
 
 ## Change the model
 

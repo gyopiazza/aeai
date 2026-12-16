@@ -1,31 +1,31 @@
 {
   "seed": 17,
   "notes": [
-    "daw 251 skipped 0",
+    "daw 245 skipped 0",
     "groove episodes 480"
   ],
   "counts": {
-    "train": 10215,
-    "val": 564,
-    "holdout": 812
+    "train": 10164,
+    "val": 567,
+    "holdout": 814
   },
   "sources": {
     "train": {
-      "daw": 1149,
+      "daw": 1098,
       "synth_plugin": 3558,
       "synth_music": 2562,
       "synth_mix": 1746,
       "groove": 1200
     },
     "val": {
-      "daw": 42,
+      "daw": 45,
       "synth_plugin": 195,
       "synth_music": 153,
       "synth_mix": 54,
       "groove": 120
     },
     "holdout": {
-      "daw": 118,
+      "daw": 120,
       "synth_plugin": 274,
       "synth_music": 190,
       "synth_mix": 150,
