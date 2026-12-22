@@ -4,13 +4,14 @@
     "daw 414 skipped 0",
     "banks 2783",
     "engineer 500",
+    "compose 2490",
     "repertoire 800 (jsb cache hit)",
     "groove episodes 480"
   ],
   "counts": {
-    "train": 23730,
-    "val": 1383,
-    "holdout": 1954
+    "train": 35832,
+    "val": 2151,
+    "holdout": 3334
   },
   "sources": {
     "train": {
@@ -19,6 +20,7 @@
       "synth_bank": 10599,
       "synth_mix": 1746,
       "engineer": 1890,
+      "compose": 12102,
       "repertoire": 2055,
       "groove": 1200
     },
@@ -28,6 +30,7 @@
       "synth_bank": 666,
       "synth_mix": 54,
       "engineer": 96,
+      "compose": 768,
       "repertoire": 129,
       "groove": 120
     },
@@ -37,6 +40,7 @@
       "synth_bank": 904,
       "synth_mix": 150,
       "engineer": 180,
+      "compose": 1380,
       "repertoire": 144,
       "groove": 80
     }

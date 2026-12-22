@@ -11,6 +11,7 @@ music_episodes = 0
 mix_episodes = 600
 repertoire_episodes = 800
 engineer_episodes = 500
+compose_episodes = 2400
 groove = true
 groove_train = 400
 groove_validation = 40

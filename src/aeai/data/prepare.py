@@ -10,6 +10,7 @@ import tomllib
 from pathlib import Path
 
 from aeai.binding import sample_binding
+from aeai.compose import compose_episodes
 from aeai.engineer import engineer_episodes
 from aeai.groove import load_groove
 from aeai.daw_episodes import load_daw_episodes
@@ -35,6 +36,7 @@ def default_config() -> dict:
         "mix_episodes": 600,
         "repertoire_episodes": 800,
         "engineer_episodes": 500,
+        "compose_episodes": 2400,
         "groove": True,
         "groove_train": 400,
         "groove_validation": 40,
@@ -91,6 +93,10 @@ def collect_episodes(config: dict, root: Path) -> tuple[list[dict], list[str]]:
     if config.get("engineer_episodes", 0):
         produced = engineer_episodes(rng, config["engineer_episodes"])
         notes.append(f"engineer {len(produced)}")
+        episodes.extend(_cap(produced, config["max_per_source"]))
+    if config.get("compose_episodes", 0):
+        produced = compose_episodes(rng, config["compose_episodes"])
+        notes.append(f"compose {len(produced)}")
         episodes.extend(_cap(produced, config["max_per_source"]))
     if config.get("repertoire_episodes", 0):
         produced, note = repertoire_episodes(root / "data" / "cache", config["repertoire_episodes"])
